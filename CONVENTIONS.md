@@ -149,6 +149,7 @@ generic phrase in one locale and a name in another.
 | Name | What it covers |
 |---|---|
 | **TigerSync** | Everything the account syncs through the TigerDuck backend: timetable, assignment state, colours, custom names, settings. Key prefixes `cloud_sync_*`, `settings_sync_*`, `sync_*`, `onboarding_sync_*`. |
+| **TigerDuck Web** | The read-only web app a student signs in to with the phone app; key prefix `web_login_*`. |
 
 Write the surrounding sentence so the name works as an indeclinable foreign
 noun -- subject or object, never inflected, and never carrying an article that
@@ -258,6 +259,7 @@ before inventing a new one):
 | `tab_editor_` | Tab editor screen |
 | `update_` | In-app update prompt + "what's new" |
 | `watch_` | Watch-app surface (see *Surface prefixes* below) |
+| `web_login_` | Signing in to TigerDuck Web from the phone: the QR scanner and the approve page |
 | `weekday_*_caption` | Weekday in front of a time ("週二 08:10"); `weekday_*_short` is the column header form |
 | `weekday_*_short` | Short weekday labels |
 | `widget_` | Home-screen widgets |
