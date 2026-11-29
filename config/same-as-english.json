@@ -29,6 +29,27 @@
     "locales": "*"
   },
   {
+    "reason": "Taiwan is the place's name in these languages, as in English",
+    "keys": [
+      "shared.web_login_country_taiwan"
+    ],
+    "locales": ["ca", "da", "de", "et", "fi", "fil", "id", "it", "ms", "nl", "no", "pt-BR", "pt-PT", "ro", "sk", "sv"]
+  },
+  {
+    "reason": "Hong Kong is the place's name in these languages, as in English",
+    "keys": [
+      "shared.web_login_country_hong_kong"
+    ],
+    "locales": ["ca", "es", "fil", "fr", "hr", "id", "is", "it", "ms", "pt-BR", "pt-PT", "ro", "tr"]
+  },
+  {
+    "reason": "Macau is the place's name in these languages, as in English",
+    "keys": [
+      "shared.web_login_country_macau"
+    ],
+    "locales": ["ca", "et", "fil", "ms", "nl", "pt-BR", "pt-PT", "sv"]
+  },
+  {
     "reason": "Abbreviations and units every locale keeps: GPA, ID and dp",
     "keys": [
       "shared.a11y_rankings_trend_point",
@@ -101,13 +122,16 @@
       "shared.settings_section_display",
       "shared.settings_storage_title",
       "shared.tls_certificate_fingerprint",
-      "shared.tls_certificate_intermediate"
+      "shared.tls_certificate_intermediate",
+      "shared.web_login_device",
+      "shared.web_login_ip_address"
     ],
     "locales": ["fil"]
   },
   {
     "reason": "OK is the button's word in these languages",
     "keys": [
+      "shared.action_ok",
       "shared.browser_dialog_ok"
     ],
     "locales": ["bg", "cs", "da", "de", "el", "et", "fi", "fil", "fr", "hu", "id", "it", "ja", "kk", "ms", "nl", "no", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk", "sv", "uk", "vi"]
