@@ -162,6 +162,8 @@
     "browser_desktop_site": "Versão para computador",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ diz",
+    "browser_download_ask_message": "Vem de %1$@ e será guardado na pasta Transferências do telemóvel.",
+    "browser_download_ask_title": "Transferir este ficheiro?",
     "browser_download_cancel": "Cancelar transferência",
     "browser_download_canceled": "Transferência cancelada",
     "browser_download_done": "Transferido · %1$@",

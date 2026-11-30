@@ -161,6 +161,8 @@
   "browser_desktop_site": "ડેસ્કટૉપ સાઇટ",
   "browser_dialog_ok": "ઠીક છે",
   "browser_dialog_title": "%1$@નો સંદેશ",
+  "browser_download_ask_message": "તે %1$@ પરથી આવે છે અને તમારા ફોનના Downloads ફોલ્ડરમાં સેવ થશે.",
+  "browser_download_ask_title": "આ ફાઇલ ડાઉનલોડ કરવી છે?",
   "browser_download_cancel": "ડાઉનલોડ રદ કરો",
   "browser_download_canceled": "ડાઉનલોડ રદ થયું",
   "browser_download_done": "ડાઉનલોડ થયું · %1$@",

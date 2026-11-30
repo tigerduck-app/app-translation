@@ -161,6 +161,8 @@
   "browser_desktop_site": "Versiunea pentru computer",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ spune",
+  "browser_download_ask_message": "Provine de la %1$@ și va fi salvat în dosarul Descărcări al telefonului.",
+  "browser_download_ask_title": "Descărcați acest fișier?",
   "browser_download_cancel": "Anulați descărcarea",
   "browser_download_canceled": "Descărcare anulată",
   "browser_download_done": "Descărcat · %1$@",

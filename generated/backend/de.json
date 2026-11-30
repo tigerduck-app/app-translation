@@ -161,6 +161,8 @@
   "browser_desktop_site": "Desktopversion",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ meldet",
+  "browser_download_ask_message": "Sie stammt von %1$@ und wird im Download-Ordner Ihres Telefons gespeichert.",
+  "browser_download_ask_title": "Diese Datei herunterladen?",
   "browser_download_cancel": "Download abbrechen",
   "browser_download_canceled": "Download abgebrochen",
   "browser_download_done": "Heruntergeladen · %1$@",

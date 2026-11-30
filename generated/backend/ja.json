@@ -161,6 +161,8 @@
   "browser_desktop_site": "PC 版サイト",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ からのメッセージ",
+  "browser_download_ask_message": "%1$@ からのファイルで、スマートフォンの「ダウンロード」フォルダに保存されます。",
+  "browser_download_ask_title": "このファイルをダウンロードしますか？",
   "browser_download_cancel": "ダウンロードをキャンセル",
   "browser_download_canceled": "ダウンロードをキャンセルしました",
   "browser_download_done": "ダウンロード完了 · %1$@",

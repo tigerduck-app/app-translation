@@ -161,6 +161,8 @@
   "browser_desktop_site": "Version pour ordinateur",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ indique",
+  "browser_download_ask_message": "Il provient de %1$@ et sera enregistré dans le dossier Téléchargements de votre téléphone.",
+  "browser_download_ask_title": "Télécharger ce fichier ?",
   "browser_download_cancel": "Annuler le téléchargement",
   "browser_download_canceled": "Téléchargement annulé",
   "browser_download_done": "Téléchargé · %1$@",

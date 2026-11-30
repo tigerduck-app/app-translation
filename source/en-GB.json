@@ -162,6 +162,8 @@
     "browser_desktop_site": "Desktop site",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ says",
+    "browser_download_ask_message": "It comes from %1$@ and will be saved to your phone's Downloads folder.",
+    "browser_download_ask_title": "Download this file?",
     "browser_download_cancel": "Cancel download",
     "browser_download_canceled": "Download cancelled",
     "browser_download_done": "Downloaded · %1$@",

@@ -161,6 +161,8 @@
   "browser_desktop_site": "Trang web cho máy tính",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "Thông báo từ %1$@",
+  "browser_download_ask_message": "Tệp đến từ %1$@ và sẽ được lưu vào thư mục Tải xuống của điện thoại.",
+  "browser_download_ask_title": "Tải tệp này xuống?",
   "browser_download_cancel": "Hủy tải xuống",
   "browser_download_canceled": "Đã hủy tải xuống",
   "browser_download_done": "Đã tải xuống · %1$@",

@@ -162,6 +162,8 @@
     "browser_desktop_site": "Situs desktop",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "Pesan dari %1$@",
+    "browser_download_ask_message": "File ini berasal dari %1$@ dan akan disimpan di folder Download ponselmu.",
+    "browser_download_ask_title": "Unduh file ini?",
     "browser_download_cancel": "Batalkan download",
     "browser_download_canceled": "Download dibatalkan",
     "browser_download_done": "Terdownload · %1$@",

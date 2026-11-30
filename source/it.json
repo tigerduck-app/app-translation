@@ -162,6 +162,8 @@
     "browser_desktop_site": "Versione desktop",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ dice",
+    "browser_download_ask_message": "Proviene da %1$@ e verrà salvato nella cartella Download del telefono.",
+    "browser_download_ask_title": "Scaricare questo file?",
     "browser_download_cancel": "Annulla download",
     "browser_download_canceled": "Download annullato",
     "browser_download_done": "Scaricato · %1$@",

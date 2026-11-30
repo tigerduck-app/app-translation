@@ -162,6 +162,8 @@
     "browser_desktop_site": "ഡെസ്‌ക്‌ടോപ്പ് സൈറ്റ്",
     "browser_dialog_ok": "ശരി",
     "browser_dialog_title": "%1$@ സന്ദേശം",
+    "browser_download_ask_message": "ഇത് %1$@ എന്നതിൽ നിന്നാണ്, ഫോണിലെ Downloads ഫോൾഡറിൽ സേവ് ചെയ്യും.",
+    "browser_download_ask_title": "ഈ ഫയൽ ഡൗൺലോഡ് ചെയ്യണോ?",
     "browser_download_cancel": "ഡൗൺലോഡ് റദ്ദാക്കുക",
     "browser_download_canceled": "ഡൗൺലോഡ് റദ്ദാക്കി",
     "browser_download_done": "ഡൗൺലോഡ് ചെയ്തു · %1$@",

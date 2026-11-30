@@ -161,6 +161,8 @@
   "browser_desktop_site": "Različica za računalnik",
   "browser_dialog_ok": "V redu",
   "browser_dialog_title": "%1$@ sporoča",
+  "browser_download_ask_message": "Prihaja s spletnega mesta %1$@ in bo shranjena v mapo Prenosi v telefonu.",
+  "browser_download_ask_title": "Želite prenesti to datoteko?",
   "browser_download_cancel": "Prekliči prenos",
   "browser_download_canceled": "Prenos preklican",
   "browser_download_done": "Preneseno · %1$@",

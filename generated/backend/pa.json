@@ -161,6 +161,8 @@
   "browser_desktop_site": "ਡੈਸਕਟਾਪ ਸਾਈਟ",
   "browser_dialog_ok": "ਠੀਕ ਹੈ",
   "browser_dialog_title": "%1$@ ਦਾ ਸੁਨੇਹਾ",
+  "browser_download_ask_message": "ਇਹ %1$@ ਤੋਂ ਆਉਂਦੀ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੇ Downloads ਫੋਲਡਰ ਵਿੱਚ ਸੇਵ ਹੋਵੇਗੀ।",
+  "browser_download_ask_title": "ਕੀ ਇਹ ਫ਼ਾਈਲ ਡਾਊਨਲੋਡ ਕਰਨੀ ਹੈ?",
   "browser_download_cancel": "ਡਾਊਨਲੋਡ ਰੱਦ ਕਰੋ",
   "browser_download_canceled": "ਡਾਊਨਲੋਡ ਰੱਦ ਹੋ ਗਿਆ",
   "browser_download_done": "ਡਾਊਨਲੋਡ ਹੋ ਗਿਆ · %1$@",

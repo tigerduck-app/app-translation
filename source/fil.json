@@ -162,6 +162,8 @@
     "browser_desktop_site": "Desktop site",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "Mensahe mula sa %1$@",
+    "browser_download_ask_message": "Galing ito sa %1$@ at ise-save sa Downloads folder ng iyong phone.",
+    "browser_download_ask_title": "I-download ang file na ito?",
     "browser_download_cancel": "Kanselahin ang download",
     "browser_download_canceled": "Nakansela ang download",
     "browser_download_done": "Na-download · %1$@",

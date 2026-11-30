@@ -161,6 +161,8 @@
   "browser_desktop_site": "Компьютер нұсқасы",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ хабарлайды",
+  "browser_download_ask_message": "Ол %1$@ сайтынан келеді және телефонның «Жүктеулер» қалтасында сақталады.",
+  "browser_download_ask_title": "Бұл файлды жүктеп аласыз ба?",
   "browser_download_cancel": "Жүктеп алудан бас тарту",
   "browser_download_canceled": "Жүктеп алу тоқтатылды",
   "browser_download_done": "Жүктеп алынды · %1$@",

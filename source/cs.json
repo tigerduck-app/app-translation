@@ -162,6 +162,8 @@
     "browser_desktop_site": "Verze pro počítač",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ hlásí",
+    "browser_download_ask_message": "Pochází z %1$@ a uloží se do složky Stažené soubory v telefonu.",
+    "browser_download_ask_title": "Stáhnout tento soubor?",
     "browser_download_cancel": "Zrušit stahování",
     "browser_download_canceled": "Stahování zrušeno",
     "browser_download_done": "Staženo · %1$@",

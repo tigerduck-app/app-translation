@@ -161,6 +161,8 @@
   "browser_desktop_site": "டெஸ்க்டாப் தளம்",
   "browser_dialog_ok": "சரி",
   "browser_dialog_title": "%1$@ செய்தி",
+  "browser_download_ask_message": "இது %1$@ இலிருந்து வருகிறது, உங்கள் ஃபோனின் Downloads கோப்புறையில் சேமிக்கப்படும்.",
+  "browser_download_ask_title": "இந்தக் கோப்பைப் பதிவிறக்கவா?",
   "browser_download_cancel": "பதிவிறக்கத்தை ரத்துசெய்",
   "browser_download_canceled": "பதிவிறக்கம் ரத்துசெய்யப்பட்டது",
   "browser_download_done": "பதிவிறக்கப்பட்டது · %1$@",

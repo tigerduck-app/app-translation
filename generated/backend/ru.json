@@ -161,6 +161,8 @@
   "browser_desktop_site": "Версия для компьютера",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "Сообщение от %1$@",
+  "browser_download_ask_message": "Он с сайта %1$@ и будет сохранён в папке «Загрузки» на телефоне.",
+  "browser_download_ask_title": "Скачать этот файл?",
   "browser_download_cancel": "Отменить загрузку",
   "browser_download_canceled": "Загрузка отменена",
   "browser_download_done": "Загружено · %1$@",

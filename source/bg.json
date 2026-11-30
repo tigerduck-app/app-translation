@@ -162,6 +162,8 @@
     "browser_desktop_site": "Версия за компютър",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ съобщава",
+    "browser_download_ask_message": "Файлът е от %1$@ и ще бъде записан в папката „Изтегляния“ на телефона.",
+    "browser_download_ask_title": "Да се изтегли ли този файл?",
     "browser_download_cancel": "Отказ от изтеглянето",
     "browser_download_canceled": "Изтеглянето е отменено",
     "browser_download_done": "Изтеглено · %1$@",

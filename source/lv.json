@@ -162,6 +162,8 @@
     "browser_desktop_site": "Datora versija",
     "browser_dialog_ok": "Labi",
     "browser_dialog_title": "%1$@ ziņo",
+    "browser_download_ask_message": "Tas ir no %1$@ un tiks saglabāts tālruņa mapē Lejupielādes.",
+    "browser_download_ask_title": "Vai lejupielādēt šo failu?",
     "browser_download_cancel": "Atcelt lejupielādi",
     "browser_download_canceled": "Lejupielāde atcelta",
     "browser_download_done": "Lejupielādēts · %1$@",

@@ -161,6 +161,8 @@
   "browser_desktop_site": "Wersja na komputer",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ informuje",
+  "browser_download_ask_message": "Pochodzi z %1$@ i zostanie zapisany w folderze Pobrane w telefonie.",
+  "browser_download_ask_title": "Pobrać ten plik?",
   "browser_download_cancel": "Anuluj pobieranie",
   "browser_download_canceled": "Anulowano pobieranie",
   "browser_download_done": "Pobrano · %1$@",

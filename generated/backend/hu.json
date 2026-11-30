@@ -161,6 +161,8 @@
   "browser_desktop_site": "Asztali verzió",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ üzenete",
+  "browser_download_ask_message": "Forrása: %1$@. A telefon Letöltések mappájába kerül.",
+  "browser_download_ask_title": "Letöltöd ezt a fájlt?",
   "browser_download_cancel": "Letöltés megszakítása",
   "browser_download_canceled": "Letöltés megszakítva",
   "browser_download_done": "Letöltve · %1$@",

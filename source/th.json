@@ -162,6 +162,8 @@
     "browser_desktop_site": "เว็บไซต์เวอร์ชันคอมพิวเตอร์",
     "browser_dialog_ok": "ตกลง",
     "browser_dialog_title": "ข้อความจาก %1$@",
+    "browser_download_ask_message": "ไฟล์นี้มาจาก %1$@ และจะบันทึกไว้ในโฟลเดอร์ดาวน์โหลดของโทรศัพท์",
+    "browser_download_ask_title": "ดาวน์โหลดไฟล์นี้ไหม",
     "browser_download_cancel": "ยกเลิกการดาวน์โหลด",
     "browser_download_canceled": "ยกเลิกการดาวน์โหลดแล้ว",
     "browser_download_done": "ดาวน์โหลดแล้ว · %1$@",

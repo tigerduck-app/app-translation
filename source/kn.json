@@ -162,6 +162,8 @@
     "browser_desktop_site": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೈಟ್",
     "browser_dialog_ok": "ಸರಿ",
     "browser_dialog_title": "%1$@ ಸಂದೇಶ",
+    "browser_download_ask_message": "ಇದು %1$@ ನಿಂದ ಬರುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಫೋನ್‌ನ Downloads ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.",
+    "browser_download_ask_title": "ಈ ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕೆ?",
     "browser_download_cancel": "ಡೌನ್‌ಲೋಡ್ ರದ್ದುಮಾಡಿ",
     "browser_download_canceled": "ಡೌನ್‌ಲೋಡ್ ರದ್ದಾಗಿದೆ",
     "browser_download_done": "ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ · %1$@",

@@ -162,6 +162,8 @@
     "browser_desktop_site": "Έκδοση για υπολογιστή",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "Μήνυμα από %1$@",
+    "browser_download_ask_message": "Προέρχεται από το %1$@ και θα αποθηκευτεί στον φάκελο Λήψεις του τηλεφώνου σας.",
+    "browser_download_ask_title": "Λήψη αυτού του αρχείου;",
     "browser_download_cancel": "Ακύρωση λήψης",
     "browser_download_canceled": "Η λήψη ακυρώθηκε",
     "browser_download_done": "Λήφθηκε · %1$@",

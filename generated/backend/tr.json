@@ -161,6 +161,8 @@
   "browser_desktop_site": "Masaüstü sürümü",
   "browser_dialog_ok": "Tamam",
   "browser_dialog_title": "%1$@ diyor ki",
+  "browser_download_ask_message": "Dosya %1$@ kaynağından geliyor ve telefonunuzun İndirilenler klasörüne kaydedilecek.",
+  "browser_download_ask_title": "Bu dosya indirilsin mi?",
   "browser_download_cancel": "İndirmeyi iptal et",
   "browser_download_canceled": "İndirme iptal edildi",
   "browser_download_done": "İndirildi · %1$@",
