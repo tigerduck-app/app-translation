@@ -161,6 +161,8 @@
   "browser_desktop_site": "電腦版網站",
   "browser_dialog_ok": "確定",
   "browser_dialog_title": "%1$@ 顯示",
+  "browser_download_ask_message": "檔案嚟自 %1$@，會儲存喺手機嘅「下載」資料夾。",
+  "browser_download_ask_title": "要下載呢個檔案嗎？",
   "browser_download_cancel": "取消下載",
   "browser_download_canceled": "已取消下載",
   "browser_download_done": "已下載 · %1$@",

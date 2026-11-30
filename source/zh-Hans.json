@@ -162,6 +162,8 @@
     "browser_desktop_site": "电脑版网站",
     "browser_dialog_ok": "确定",
     "browser_dialog_title": "%1$@ 显示",
+    "browser_download_ask_message": "文件来自 %1$@，会保存到手机的“下载”文件夹。",
+    "browser_download_ask_title": "要下载这个文件吗？",
     "browser_download_cancel": "取消下载",
     "browser_download_canceled": "已取消下载",
     "browser_download_done": "已下载 · %1$@",

@@ -162,6 +162,8 @@
     "browser_desktop_site": "Arvutiversioon",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ teatab",
+    "browser_download_ask_message": "See pärineb saidilt %1$@ ja salvestatakse telefoni kausta Allalaadimised.",
+    "browser_download_ask_title": "Kas laadida see fail alla?",
     "browser_download_cancel": "Tühista allalaadimine",
     "browser_download_canceled": "Allalaadimine tühistati",
     "browser_download_done": "Alla laaditud · %1$@",

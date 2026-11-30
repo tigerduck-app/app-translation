@@ -162,6 +162,8 @@
     "browser_desktop_site": "Desktopsite",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ meldt",
+    "browser_download_ask_message": "Het komt van %1$@ en wordt opgeslagen in de map Downloads van je telefoon.",
+    "browser_download_ask_title": "Dit bestand downloaden?",
     "browser_download_cancel": "Download annuleren",
     "browser_download_canceled": "Download geannuleerd",
     "browser_download_done": "Gedownload · %1$@",

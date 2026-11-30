@@ -162,6 +162,8 @@
     "browser_desktop_site": "Laman desktop",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "Mesej daripada %1$@",
+    "browser_download_ask_message": "Fail ini daripada %1$@ dan akan disimpan dalam folder Muat Turun telefon anda.",
+    "browser_download_ask_title": "Muat turun fail ini?",
     "browser_download_cancel": "Batalkan muat turun",
     "browser_download_canceled": "Muat turun dibatalkan",
     "browser_download_done": "Dimuat turun · %1$@",

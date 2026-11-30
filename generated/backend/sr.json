@@ -161,6 +161,8 @@
   "browser_desktop_site": "Верзија за рачунар",
   "browser_dialog_ok": "У реду",
   "browser_dialog_title": "%1$@ поручује",
+  "browser_download_ask_message": "Долази са %1$@ и биће сачувана у фасцикли „Преузимања“ на телефону.",
+  "browser_download_ask_title": "Желите ли да преузмете ову датотеку?",
   "browser_download_cancel": "Откажи преузимање",
   "browser_download_canceled": "Преузимање је отказано",
   "browser_download_done": "Преузето · %1$@",

@@ -162,6 +162,8 @@
     "browser_desktop_site": "Tölvuútgáfa",
     "browser_dialog_ok": "Í lagi",
     "browser_dialog_title": "%1$@ segir",
+    "browser_download_ask_message": "Hún kemur frá %1$@ og verður vistuð í niðurhalsmöppu símans.",
+    "browser_download_ask_title": "Sækja þessa skrá?",
     "browser_download_cancel": "Hætta við niðurhal",
     "browser_download_canceled": "Hætt við niðurhal",
     "browser_download_done": "Sótt · %1$@",

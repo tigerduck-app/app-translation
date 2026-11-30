@@ -162,6 +162,8 @@
     "browser_desktop_site": "Datorversion",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ säger",
+    "browser_download_ask_message": "Den kommer från %1$@ och sparas i mappen Nedladdningar på telefonen.",
+    "browser_download_ask_title": "Ladda ned den här filen?",
     "browser_download_cancel": "Avbryt hämtning",
     "browser_download_canceled": "Hämtningen avbröts",
     "browser_download_done": "Hämtad · %1$@",

@@ -162,6 +162,8 @@
     "browser_desktop_site": "Verzia pre počítač",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ hlási",
+    "browser_download_ask_message": "Pochádza z %1$@ a uloží sa do priečinka Stiahnuté súbory v telefóne.",
+    "browser_download_ask_title": "Stiahnuť tento súbor?",
     "browser_download_cancel": "Zrušiť sťahovanie",
     "browser_download_canceled": "Sťahovanie zrušené",
     "browser_download_done": "Stiahnuté · %1$@",

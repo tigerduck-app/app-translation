@@ -162,6 +162,8 @@
     "browser_desktop_site": "Verzija za računalo",
     "browser_dialog_ok": "U redu",
     "browser_dialog_title": "%1$@ poručuje",
+    "browser_download_ask_message": "Dolazi s %1$@ i spremit će se u mapu Preuzimanja na telefonu.",
+    "browser_download_ask_title": "Preuzeti ovu datoteku?",
     "browser_download_cancel": "Otkaži preuzimanje",
     "browser_download_canceled": "Preuzimanje otkazano",
     "browser_download_done": "Preuzeto · %1$@",

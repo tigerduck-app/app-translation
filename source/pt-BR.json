@@ -162,6 +162,8 @@
     "browser_desktop_site": "Versão para computador",
     "browser_dialog_ok": "OK",
     "browser_dialog_title": "%1$@ diz",
+    "browser_download_ask_message": "Ele vem de %1$@ e será salvo na pasta Downloads do celular.",
+    "browser_download_ask_title": "Baixar este arquivo?",
     "browser_download_cancel": "Cancelar download",
     "browser_download_canceled": "Download cancelado",
     "browser_download_done": "Baixado · %1$@",

@@ -161,6 +161,8 @@
   "browser_desktop_site": "Tietokoneversio",
   "browser_dialog_ok": "OK",
   "browser_dialog_title": "%1$@ ilmoittaa",
+  "browser_download_ask_message": "Se tulee osoitteesta %1$@, ja se tallennetaan puhelimen Lataukset-kansioon.",
+  "browser_download_ask_title": "Ladataanko tämä tiedosto?",
   "browser_download_cancel": "Peruuta lataus",
   "browser_download_canceled": "Lataus peruttiin",
   "browser_download_done": "Ladattu · %1$@",
