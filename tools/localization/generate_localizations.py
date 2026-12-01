@@ -253,6 +253,14 @@ _RELATED_LOCALE_PAIRS: frozenset[frozenset[str]] = frozenset(
         ("de", "no"),
         # Kazakh / Ukrainian -- Kazakh's Russian loanwords such as Кафедра, Семестр
         ("kk", "uk"),
+        # Bulgarian / Kazakh -- Cyrillic words both share with Russian, such as Курс, Режим, Карта, Макао
+        ("bg", "kk"),
+        # Czech / Polish -- West Slavic words such as Semestr, Filtry, Mapa, Hongkong
+        ("cs", "pl"),
+        # Danish / Dutch -- Germanic words such as Afdeling, Alle, Niveau, Hongkong
+        ("da", "nl"),
+        # French / Italian -- Romance words such as Semestre, Lun, Mer, Macao
+        ("fr", "it"),
     )
 )
 
