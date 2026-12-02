@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Auta kehittämään TigerDuckia jakamalla anonyymejä sivuvierailuja ja widgetien käyttötietoja. Voit muuttaa tätä milloin tahansa Asetuksista.",
   "onboarding_analytics_label": "Käyttöanalytiikka (valinnainen)",
   "onboarding_custom_endpoint_button": "Käytä mukautettua API-päätepistettä",
-  "onboarding_permissions_subtitle": "Myönnä nämä luvat, jotta tehtävä- ja tuntimuistutukset saapuvat ajoissa myös sovelluksen ollessa suljettuna. Voit muuttaa niitä myöhemmin asetuksissa.",
+  "onboarding_permissions_subtitle": "Myönnä nämä luvat, jotta tehtävämuistutukset saapuvat ajoissa myös sovelluksen ollessa suljettuna. Voit muuttaa niitä myöhemmin asetuksissa.",
   "onboarding_permissions_title": "Ilmoitus- ja muistutusluvat",
   "onboarding_privacy_continue_hint": "Vahvista molemmat kohdat jatkaaksesi",
   "onboarding_privacy_delete_account_label": "Tilin poisto",

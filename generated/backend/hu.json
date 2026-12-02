@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Segíts fejleszteni a TigerDuck-ot névtelen adatok megosztásával a meglátogatott oldalakról és a widget-használatról. Ezt bármikor megváltoztathatod a Beállításokban.",
   "onboarding_analytics_label": "Használati analitika (nem kötelező)",
   "onboarding_custom_endpoint_button": "Egyéni API-végpont használata",
-  "onboarding_permissions_subtitle": "Adja meg ezeket az engedélyeket, hogy a házi feladat és az óra emlékeztetők akkor is időben megérkezzenek, amikor az alkalmazás be van zárva. Később a Beállításokban módosíthatja őket.",
+  "onboarding_permissions_subtitle": "Adja meg ezeket az engedélyeket, hogy a házi feladat emlékeztetők akkor is időben megérkezzenek, amikor az alkalmazás be van zárva. Később a Beállításokban módosíthatja őket.",
   "onboarding_permissions_title": "Értesítési és emlékeztető engedélyek",
   "onboarding_privacy_continue_hint": "Erősítsd meg mindkét elemet a folytatáshoz",
   "onboarding_privacy_delete_account_label": "Fiók törlése",

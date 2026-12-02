@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Bantu tingkatkan TigerDuck dengan berbagi data anonim tentang halaman yang dikunjungi dan penggunaan widget. Kamu bisa mengubah ini kapan saja di Pengaturan.",
   "onboarding_analytics_label": "Analitik penggunaan (opsional)",
   "onboarding_custom_endpoint_button": "Gunakan endpoint API kustom",
-  "onboarding_permissions_subtitle": "Berikan izin ini agar pengingat tugas dan kelas dapat tiba tepat waktu meskipun aplikasi ditutup. Kamu dapat mengubahnya nanti di Pengaturan.",
+  "onboarding_permissions_subtitle": "Berikan izin ini agar pengingat tugas dapat tiba tepat waktu meskipun aplikasi ditutup. Kamu dapat mengubahnya nanti di Pengaturan.",
   "onboarding_permissions_title": "Izin notifikasi & pengingat",
   "onboarding_privacy_continue_hint": "Konfirmasi kedua item untuk melanjutkan",
   "onboarding_privacy_delete_account_label": "Penghapusan akun",

@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Ajuda a melhorar o TigerDuck partilhando visitas a páginas e utilização de widgets de forma anónima. Podes alterar isto a qualquer momento nas Definições.",
   "onboarding_analytics_label": "Análise de utilização (opcional)",
   "onboarding_custom_endpoint_button": "Usar ponto de acesso de API personalizado",
-  "onboarding_permissions_subtitle": "Concede estas permissões para que os lembretes de trabalhos e aulas cheguem a tempo, mesmo com a aplicação fechada. Podes alterá-las mais tarde nas Definições.",
+  "onboarding_permissions_subtitle": "Concede estas permissões para que os lembretes de trabalhos cheguem a tempo, mesmo com a aplicação fechada. Podes alterá-las mais tarde nas Definições.",
   "onboarding_permissions_title": "Permissões de notificações e lembretes",
   "onboarding_privacy_continue_hint": "Confirme ambos os itens para continuar",
   "onboarding_privacy_delete_account_label": "Eliminação de conta",

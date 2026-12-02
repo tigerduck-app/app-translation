@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Ajuda a millorar TigerDuck compartint visites de pàgines i ús de widgets de manera anònima. Pots canviar-ho en qualsevol moment a Configuració.",
   "onboarding_analytics_label": "Anàlisi d'ús (opcional)",
   "onboarding_custom_endpoint_button": "Utilitza un punt final d'API personalitzat",
-  "onboarding_permissions_subtitle": "Concediu aquests permisos perquè els recordatoris de tasques i classes puguin arribar a temps fins i tot quan l'aplicació estigui tancada. Podeu canviar-los més tard a la configuració.",
+  "onboarding_permissions_subtitle": "Concediu aquests permisos perquè els recordatoris de tasques puguin arribar a temps fins i tot quan l'aplicació estigui tancada. Podeu canviar-los més tard a la configuració.",
   "onboarding_permissions_title": "Permisos de notificació i recordatoris",
   "onboarding_privacy_continue_hint": "Confirma els dos elements per continuar",
   "onboarding_privacy_delete_account_label": "Eliminació del compte",

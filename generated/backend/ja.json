@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "閲覧ページやウィジェットの使用状況に関する匿名データを共有して、TigerDuck の改善にご協力ください。設定からいつでも変更できます。",
   "onboarding_analytics_label": "利用状況の分析（任意）",
   "onboarding_custom_endpoint_button": "カスタム API エンドポイントを使用",
-  "onboarding_permissions_subtitle": "以下の権限を許可すると、アプリを閉じていても課題や授業開始のリマインダーを時間どおりに受け取れます。後から設定で変更できます。",
+  "onboarding_permissions_subtitle": "以下の権限を許可すると、アプリを閉じていても課題のリマインダーを時間どおりに受け取れます。後から設定で変更できます。",
   "onboarding_permissions_title": "通知とリマインダーの権限",
   "onboarding_privacy_continue_hint": "続けるには両方の項目を確認してください",
   "onboarding_privacy_delete_account_label": "アカウント削除",

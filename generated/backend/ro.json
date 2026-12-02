@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Ajută la îmbunătățirea TigerDuck prin partajarea datelor anonime despre paginile vizitate și utilizarea widget-urilor. Poți schimba asta oricând din Setări.",
   "onboarding_analytics_label": "Analiză utilizare (opțional)",
   "onboarding_custom_endpoint_button": "Folosește un punct final API personalizat",
-  "onboarding_permissions_subtitle": "Acordă aceste permisiuni pentru ca reminderele pentru teme și cursuri să ajungă la timp chiar și când aplicația este închisă. Le poți schimba mai târziu în Setări.",
+  "onboarding_permissions_subtitle": "Acordă aceste permisiuni pentru ca reminderele pentru teme să ajungă la timp chiar și când aplicația este închisă. Le poți schimba mai târziu în Setări.",
   "onboarding_permissions_title": "Permisiuni notificări și remindere",
   "onboarding_privacy_continue_hint": "Confirmă ambele elemente pentru a continua",
   "onboarding_privacy_delete_account_label": "Ștergerea contului",

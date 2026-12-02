@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Pomagaj izboljšati TigerDuck z deljenjem anonimnih podatkov o obiskanih straneh in uporabi widgetov. To lahko kadarkoli spremenite v Nastavitvah.",
   "onboarding_analytics_label": "Analitika uporabe (neobvezno)",
   "onboarding_custom_endpoint_button": "Uporabi končno točko API po meri",
-  "onboarding_permissions_subtitle": "Dodelite ta dovoljenja, da opomniki za naloge in ure prispejo pravočasno, tudi ko je aplikacija zaprta. Pozneje jih lahko spremenite v nastavitvah.",
+  "onboarding_permissions_subtitle": "Dodelite ta dovoljenja, da opomniki za naloge prispejo pravočasno, tudi ko je aplikacija zaprta. Pozneje jih lahko spremenite v nastavitvah.",
   "onboarding_permissions_title": "Dovoljenja za obvestila in opomnike",
   "onboarding_privacy_continue_hint": "Za nadaljevanje potrdite obe točki",
   "onboarding_privacy_delete_account_label": "Izbris računa",

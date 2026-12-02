@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Ziyaret edilen sayfalar ve widget kullanımına ilişkin anonim verileri paylaşarak TigerDuck'ı geliştirmeye yardımcı ol. Bunu istediğin zaman Ayarlar'dan değiştirebilirsin.",
   "onboarding_analytics_label": "Kullanım analitiği (isteğe bağlı)",
   "onboarding_custom_endpoint_button": "Özel API uç noktası kullan",
-  "onboarding_permissions_subtitle": "Bu izinleri verin ki ödev ve ders hatırlatıcıları uygulama kapalıyken bile zamanında ulaşsın. Daha sonra Ayarlar'dan değiştirebilirsiniz.",
+  "onboarding_permissions_subtitle": "Bu izinleri verin ki ödev hatırlatıcıları uygulama kapalıyken bile zamanında ulaşsın. Daha sonra Ayarlar'dan değiştirebilirsiniz.",
   "onboarding_permissions_title": "Bildirim ve hatırlatıcı izinleri",
   "onboarding_privacy_continue_hint": "Devam etmek için her iki maddeyi de onaylayın",
   "onboarding_privacy_delete_account_label": "Hesap silme",
