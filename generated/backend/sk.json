@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Pomôž nám vylepšiť TigerDuck zdieľaním anonymných údajov o navštívených stránkach a používaní widgetov. Kedykoľvek to môžeš zmeniť v Nastaveniach.",
   "onboarding_analytics_label": "Analytika používania (voliteľné)",
   "onboarding_custom_endpoint_button": "Použiť vlastný koncový bod API",
-  "onboarding_permissions_subtitle": "Udeľte tieto povolenia, aby pripomienky úloh a hodín mohli prichádzať včas aj keď je aplikácia zatvorená. Môžete ich neskôr zmeniť v Nastaveniach.",
+  "onboarding_permissions_subtitle": "Udeľte tieto povolenia, aby pripomienky úloh mohli prichádzať včas aj keď je aplikácia zatvorená. Môžete ich neskôr zmeniť v Nastaveniach.",
   "onboarding_permissions_title": "Povolenia notifikácií a pripomienok",
   "onboarding_privacy_continue_hint": "Pre pokračovanie potvrďte obe položky",
   "onboarding_privacy_delete_account_label": "Odstránenie účtu",

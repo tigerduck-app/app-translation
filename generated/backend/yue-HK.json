@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "分享匿名嘅頁面瀏覽同小工具使用資料，協助改善 TigerDuck。你可以隨時喺設定度更改。",
   "onboarding_analytics_label": "使用分析（可選）",
   "onboarding_custom_endpoint_button": "用其他 API 端點",
-  "onboarding_permissions_subtitle": "允許以下權限後，即使 App 關閉，作業與即將上課提醒也能準時送達。可之後在設定中調整。",
+  "onboarding_permissions_subtitle": "允許以下權限後，即使 App 關閉，作業提醒也能準時送達。可之後在設定中調整。",
   "onboarding_permissions_title": "需要權限",
   "onboarding_privacy_continue_hint": "請剔咗兩項先可以繼續",
   "onboarding_privacy_delete_account_label": "刪除帳戶",

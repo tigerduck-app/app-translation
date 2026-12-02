@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Hjælp med at forbedre TigerDuck ved at dele anonyme sidebesøg og brug af widgets. Du kan ændre dette til enhver tid i Indstillinger.",
   "onboarding_analytics_label": "Brugsanalyse (valgfrit)",
   "onboarding_custom_endpoint_button": "Brug brugerdefineret API-endepunkt",
-  "onboarding_permissions_subtitle": "Giv disse tilladelser, så opgave- og undervisningspåmindelser kan ankomme til tiden, selv når appen er lukket. Du kan ændre dem senere i Indstillinger.",
+  "onboarding_permissions_subtitle": "Giv disse tilladelser, så opgavepåmindelser kan ankomme til tiden, selv når appen er lukket. Du kan ændre dem senere i Indstillinger.",
   "onboarding_permissions_title": "Notifikations- og påmindelsestilladelser",
   "onboarding_privacy_continue_hint": "Bekræft begge punkter for at fortsætte",
   "onboarding_privacy_delete_account_label": "Sletning af konto",

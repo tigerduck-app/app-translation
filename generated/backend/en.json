@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Help improve TigerDuck by sharing anonymous page visits and widget usage. You can change this anytime in Settings.",
   "onboarding_analytics_label": "Usage analytics (optional)",
   "onboarding_custom_endpoint_button": "Use custom API endpoint",
-  "onboarding_permissions_subtitle": "Grant these permissions so assignment and class reminders can arrive on time even when the app is closed. You can change them later in Settings.",
+  "onboarding_permissions_subtitle": "Grant these permissions so assignment reminders can arrive on time even when the app is closed. You can change them later in Settings.",
   "onboarding_permissions_title": "Notification & reminder permissions",
   "onboarding_privacy_continue_hint": "Confirm both items to continue",
   "onboarding_privacy_delete_account_label": "Delete Account",

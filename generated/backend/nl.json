@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Help TigerDuck te verbeteren door anoniem paginabezoeken en widgetgebruik te delen. Je kunt dit altijd wijzigen in Instellingen.",
   "onboarding_analytics_label": "Gebruiksanalyse (optioneel)",
   "onboarding_custom_endpoint_button": "Aangepast API-eindpunt gebruiken",
-  "onboarding_permissions_subtitle": "Verleen deze machtigingen zodat opdracht- en lesherinneringen op tijd kunnen aankomen, ook als de app gesloten is. Je kunt ze later wijzigen in Instellingen.",
+  "onboarding_permissions_subtitle": "Verleen deze machtigingen zodat opdrachtherinneringen op tijd kunnen aankomen, ook als de app gesloten is. Je kunt ze later wijzigen in Instellingen.",
   "onboarding_permissions_title": "Machtigingen voor meldingen en herinneringen",
   "onboarding_privacy_continue_hint": "Bevestig beide items om door te gaan",
   "onboarding_privacy_delete_account_label": "Account verwijderen",

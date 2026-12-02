@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "বেনামী পেজ ভিজিট ও উইজেট ব্যবহারের তথ্য শেয়ার করে TigerDuck উন্নত করতে সাহায্য করুন। আপনি যেকোনো সময় সেটিংসে এটি পরিবর্তন করতে পারবেন।",
   "onboarding_analytics_label": "ব্যবহার বিশ্লেষণ (ঐচ্ছিক)",
   "onboarding_custom_endpoint_button": "কাস্টম API এন্ডপয়েন্ট ব্যবহার করুন",
-  "onboarding_permissions_subtitle": "এই অনুমতিগুলি দিন যাতে অ্যাপ বন্ধ থাকলেও অ্যাসাইনমেন্ট ও ক্লাসের স্মরণিকা সময়মতো আসে। পরে সেটিংসে পরিবর্তন করা যাবে।",
+  "onboarding_permissions_subtitle": "এই অনুমতিগুলি দিন যাতে অ্যাপ বন্ধ থাকলেও অ্যাসাইনমেন্টের স্মরণিকা সময়মতো আসে। পরে সেটিংসে পরিবর্তন করা যাবে।",
   "onboarding_permissions_title": "বিজ্ঞপ্তি ও স্মরণিকার অনুমতি",
   "onboarding_privacy_continue_hint": "চালিয়ে যেতে দুটি আইটেমই নিশ্চিত করুন",
   "onboarding_privacy_delete_account_label": "অ্যাকাউন্ট মুছে ফেলা",

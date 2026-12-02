@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Aide à améliorer TigerDuck en partageant de façon anonyme tes visites de pages et l'utilisation des widgets. Tu peux modifier ça à tout moment dans les Réglages.",
   "onboarding_analytics_label": "Analyse d'utilisation (facultatif)",
   "onboarding_custom_endpoint_button": "Utiliser un point de terminaison API personnalisé",
-  "onboarding_permissions_subtitle": "Accordez ces autorisations pour que les rappels de devoirs et de cours arrivent à temps, même lorsque l'application est fermée. Vous pouvez les modifier plus tard dans les Paramètres.",
+  "onboarding_permissions_subtitle": "Accordez ces autorisations pour que les rappels de devoirs arrivent à temps, même lorsque l'application est fermée. Vous pouvez les modifier plus tard dans les Paramètres.",
   "onboarding_permissions_title": "Autorisations de notifications et de rappels",
   "onboarding_privacy_continue_hint": "Confirmez les deux éléments pour continuer",
   "onboarding_privacy_delete_account_label": "Suppression du compte",

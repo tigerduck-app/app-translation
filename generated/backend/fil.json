@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Tulungan kaming mapabuti ang TigerDuck sa pamamagitan ng pagbabahagi ng iyong anonymous na mga page visit at paggamit ng widget. Maaari mong baguhin ito anumang oras sa Mga Setting.",
   "onboarding_analytics_label": "Analytics ng paggamit (opsyonal)",
   "onboarding_custom_endpoint_button": "Gamitin ang custom na API endpoint",
-  "onboarding_permissions_subtitle": "Ibigay ang mga pahintulot na ito para makarating sa tamang oras ang mga paalala sa takdang-aralin at klase kahit naka-close ang app. Maaari mong baguhin ito sa Settings.",
+  "onboarding_permissions_subtitle": "Ibigay ang mga pahintulot na ito para makarating sa tamang oras ang mga paalala sa takdang-aralin kahit naka-close ang app. Maaari mong baguhin ito sa Settings.",
   "onboarding_permissions_title": "Pahintulot sa notification at paalala",
   "onboarding_privacy_continue_hint": "Kumpirmahin ang dalawang item para magpatuloy",
   "onboarding_privacy_delete_account_label": "Pagtanggal ng account",

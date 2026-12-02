@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Palīdzi uzlabot TigerDuck, daloties ar anonīmiem datiem par apmeklētajām lapām un sīkrīku lietošanu. To var mainīt jebkurā laikā Iestatījumos.",
   "onboarding_analytics_label": "Lietošanas analītika (neobligāti)",
   "onboarding_custom_endpoint_button": "Izmantot pielāgotu API galapunktu",
-  "onboarding_permissions_subtitle": "Piešķiriet šīs atļaujas, lai uzdevumu un nodarbību atgādinājumi tiktu piegādāti laikā pat tad, kad lietotne ir aizvērta. Vēlāk var mainīt iestatījumos.",
+  "onboarding_permissions_subtitle": "Piešķiriet šīs atļaujas, lai uzdevumu atgādinājumi tiktu piegādāti laikā pat tad, kad lietotne ir aizvērta. Vēlāk var mainīt iestatījumos.",
   "onboarding_permissions_title": "Paziņojumu un atgādinājumu atļaujas",
   "onboarding_privacy_continue_hint": "Lai turpinātu, apstipriniet abus punktus",
   "onboarding_privacy_delete_account_label": "Konta dzēšana",

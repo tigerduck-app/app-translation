@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Padėk tobulinti TigerDuck dalindamasis anoniminiais duomenimis apie lankytus puslapius ir valdiklių naudojimą. Tai galite keisti bet kada Nustatymuose.",
   "onboarding_analytics_label": "Naudojimo analizė (neprivaloma)",
   "onboarding_custom_endpoint_button": "Naudoti pasirinktinį API galinį tašką",
-  "onboarding_permissions_subtitle": "Suteikite šiuos leidimus, kad užduočių ir paskaitų priminimai būtų pristatomi laiku net uždarius programą. Vėliau galite keisti nustatymuose.",
+  "onboarding_permissions_subtitle": "Suteikite šiuos leidimus, kad užduočių priminimai būtų pristatomi laiku net uždarius programą. Vėliau galite keisti nustatymuose.",
   "onboarding_permissions_title": "Pranešimų ir priminimų leidimai",
   "onboarding_privacy_continue_hint": "Kad galėtumėte tęsti, patvirtinkite abu punktus",
   "onboarding_privacy_delete_account_label": "Paskyros ištrynimas",

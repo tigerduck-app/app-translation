@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "ಅನಾಮಧೇಯ ಪುಟ ಭೇಟಿಗಳು ಮತ್ತು ವಿಜೆಟ್ ಬಳಕೆ ಹಂಚಿಕೊಂಡು TigerDuck ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡಿ. ನೀವು ಇದನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.",
   "onboarding_analytics_label": "ಬಳಕೆ ವಿಶ್ಲೇಷಣೆ (ಐಚ್ಛಿಕ)",
   "onboarding_custom_endpoint_button": "ಕಸ್ಟಮ್ API ಎಂಡ್‌ಪಾಯಿಂಟ್ ಬಳಸಿ",
-  "onboarding_permissions_subtitle": "ಈ ಅನುಮತಿಗಳನ್ನು ನೀಡಿ ಇದರಿಂದ ಅಪ್ಲಿಕೇಶನ್ ಮುಚ್ಚಿದ್ದರೂ ಕಾರ್ಯ ಮತ್ತು ತರಗತಿ ಜ್ಞಾಪನೆಗಳು ಸಮಯಕ್ಕೆ ತಲುಪುತ್ತವೆ. ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.",
+  "onboarding_permissions_subtitle": "ಈ ಅನುಮತಿಗಳನ್ನು ನೀಡಿ ಇದರಿಂದ ಅಪ್ಲಿಕೇಶನ್ ಮುಚ್ಚಿದ್ದರೂ ಕಾರ್ಯ ಜ್ಞಾಪನೆಗಳು ಸಮಯಕ್ಕೆ ತಲುಪುತ್ತವೆ. ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.",
   "onboarding_permissions_title": "ಅಧಿಸೂಚನೆ ಮತ್ತು ಜ್ಞಾಪನೆ ಅನುಮತಿಗಳು",
   "onboarding_privacy_continue_hint": "ಮುಂದುವರಿಸಲು ಎರಡೂ ಐಟಂಗಳನ್ನು ದೃಢೀಕರಿಸಿ",
   "onboarding_privacy_delete_account_label": "ಖಾತೆ ಅಳಿಸುವಿಕೆ",

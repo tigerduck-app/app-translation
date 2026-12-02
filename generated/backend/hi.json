@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "गुमनाम पेज विज़िट और विजेट उपयोग साझा करके TigerDuck को बेहतर बनाने में मदद करें। आप इसे कभी भी सेटिंग में बदल सकते हैं।",
   "onboarding_analytics_label": "उपयोग विश्लेषण (वैकल्पिक)",
   "onboarding_custom_endpoint_button": "कस्टम API एंडपॉइंट का उपयोग करें",
-  "onboarding_permissions_subtitle": "ये अनुमतियाँ दें ताकि असाइनमेंट और कक्षा अनुस्मारक ऐप बंद होने पर भी समय पर आ सकें। आप इन्हें बाद में सेटिंग में बदल सकते हैं।",
+  "onboarding_permissions_subtitle": "ये अनुमतियाँ दें ताकि असाइनमेंट अनुस्मारक ऐप बंद होने पर भी समय पर आ सकें। आप इन्हें बाद में सेटिंग में बदल सकते हैं।",
   "onboarding_permissions_title": "नोटिफिकेशन और अनुस्मारक अनुमतियाँ",
   "onboarding_privacy_continue_hint": "जारी रखने के लिए दोनों आइटम की पुष्टि करें",
   "onboarding_privacy_delete_account_label": "खाता हटाना",

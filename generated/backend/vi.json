@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Giúp cải thiện TigerDuck bằng cách chia sẻ lượt truy cập trang và sử dụng widget ẩn danh. Bạn có thể thay đổi điều này bất cứ lúc nào trong Cài đặt.",
   "onboarding_analytics_label": "Phân tích sử dụng (tùy chọn)",
   "onboarding_custom_endpoint_button": "Dùng điểm cuối API tùy chỉnh",
-  "onboarding_permissions_subtitle": "Cấp các quyền này để nhắc bài tập và nhắc lớp học có thể đến đúng giờ ngay cả khi ứng dụng đã đóng. Bạn có thể thay đổi sau trong Cài đặt.",
+  "onboarding_permissions_subtitle": "Cấp các quyền này để nhắc bài tập có thể đến đúng giờ ngay cả khi ứng dụng đã đóng. Bạn có thể thay đổi sau trong Cài đặt.",
   "onboarding_permissions_title": "Quyền thông báo và nhắc nhở",
   "onboarding_privacy_continue_hint": "Xác nhận cả hai mục để tiếp tục",
   "onboarding_privacy_delete_account_label": "Xóa tài khoản",

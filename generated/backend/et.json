@@ -897,7 +897,7 @@
   "onboarding_analytics_description": "Aita TigerDucki paremaks muuta, jagades anonüümseid andmeid külastatud lehtede ja vidinate kasutamise kohta. Saad seda igal ajal Seadetes muuta.",
   "onboarding_analytics_label": "Kasutusanalüütika (valikuline)",
   "onboarding_custom_endpoint_button": "Kasuta kohandatud API lõpp-punkti",
-  "onboarding_permissions_subtitle": "Andke need load, et ülesande ja tunni meeldetuletused jõuaksid õigel ajal kohale isegi siis, kui rakendus on suletud. Saate neid hiljem Seadetes muuta.",
+  "onboarding_permissions_subtitle": "Andke need load, et ülesande meeldetuletused jõuaksid õigel ajal kohale isegi siis, kui rakendus on suletud. Saate neid hiljem Seadetes muuta.",
   "onboarding_permissions_title": "Teavituste ja meeldetuletuste load",
   "onboarding_privacy_continue_hint": "Jätkamiseks kinnitage mõlemad punktid",
   "onboarding_privacy_delete_account_label": "Konto kustutamine",
