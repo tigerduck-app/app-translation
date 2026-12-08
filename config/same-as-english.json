@@ -675,5 +675,12 @@
       "shared.course_change_online"
     ],
     "locales": ["cs", "da", "de", "fil", "hr", "hu", "it", "nl", "pl", "pt-PT", "ro", "sk", "sv"]
+  },
+  {
+    "reason": "Scan is the Danish word, the imperative of scanne",
+    "keys": [
+      "shared.action_scan"
+    ],
+    "locales": ["da"]
   }
 ]
