@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "A TigerSync szinkronban tartja kurzusait, feladatait és beállításait minden eszközén. A TigerSync beállításaiban pontosan kiválaszthatja, mit szeretne szinkronizálni. A push értesítések és a Live Activity használatához TigerSync szükséges.",
     "onboarding_watchos_description": "A TigerDuck Apple Watch-kísérőalkalmazást is tartalmaz. Tekintsd meg a következő órádat és a gyors emlékeztetőket közvetlenül a csuklódon — a Watch TigerDuck az iPhone-odról szinkronizál.",
     "onboarding_watchos_title": "Apple Watch támogatás",
+    "pen_pal_unavailable_mac": "A Mac-alkalmazással nem lehet levelezőtársakat hozzáadni",
     "permission_camera_usage": "Az Önnel megosztott órarendek QR-kódjainak beolvasásához.",
     "permission_notifications_description": "Engedélyezze az alkalmazásnak az értesítések megjelenítését; ellenkező esetben az értesítések és a Live Activity nem jelenik meg.",
     "permission_photo_library_add_usage": "Az exportált órarendképek Fotókba mentéséhez.",

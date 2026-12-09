@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync menține cursurile, temele și setările sincronizate pe toate dispozitivele tale. Poți alege exact ce să sincronizezi în setările TigerSync. Notificările push și Live Activity necesită TigerSync.",
     "onboarding_watchos_description": "TigerDuck include o aplicație companion pentru Apple Watch. Vezi următoarea oră și mementouri rapide direct la încheietură — Watch TigerDuck se sincronizează de pe iPhone-ul tău.",
     "onboarding_watchos_title": "Suport pentru Apple Watch",
+    "pen_pal_unavailable_mac": "Aplicația pentru Mac nu poate adăuga prieteni de corespondență",
     "permission_camera_usage": "Pentru a scana codurile QR ale orarelor distribuite cu tine.",
     "permission_notifications_description": "Permite aplicației să afișeze notificări; altfel notificările și Live Activity nu vor apărea.",
     "permission_photo_library_add_usage": "Pentru a salva în Poze imaginile exportate ale orarului.",

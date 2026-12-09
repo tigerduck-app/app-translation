@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync আপনার সব ডিভাইসে আপনার কোর্স, অ্যাসাইনমেন্ট এবং সেটিংস সিঙ্ক রাখে। TigerSync সেটিংসে আপনি ঠিক কী সিঙ্ক করতে চান তা বেছে নিতে পারেন। পুশ নোটিফিকেশন এবং Live Activity-র জন্য TigerSync প্রয়োজন।",
     "onboarding_watchos_description": "TigerDuck-এ একটি Apple Watch কম্প্যানিয়ন অ্যাপ অন্তর্ভুক্ত রয়েছে। আপনার পরবর্তী ক্লাস এবং দ্রুত রিমাইন্ডার সরাসরি আপনার কব্জিতে দেখুন — Watch TigerDuck আপনার iPhone থেকে সিঙ্ক করে।",
     "onboarding_watchos_title": "Apple Watch সমর্থন",
+    "pen_pal_unavailable_mac": "Mac অ্যাপে পত্রমিত্র যোগ করা যায় না",
     "permission_camera_usage": "আপনার সাথে শেয়ার করা ক্লাস তালিকার QR Code স্ক্যান করতে।",
     "permission_notifications_description": "অ্যাপকে বিজ্ঞপ্তি দেখানোর অনুমতি দিন; না হলে বিজ্ঞপ্তি ও Live Activity প্রদর্শিত হবে না।",
     "permission_photo_library_add_usage": "রপ্তানি করা ক্লাস তালিকার ছবি ফটোজে সংরক্ষণ করতে।",

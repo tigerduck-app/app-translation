@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync heldur námskeiðum, verkefnum og stillingum þínum samstilltum á öllum tækjum þínum. Þú getur valið nákvæmlega hvað á að samstilla í stillingum TigerSync. Push-tilkynningar og Live Activity krefjast TigerSync.",
     "onboarding_watchos_description": "TigerDuck inniheldur Apple Watch fylgiforrit. Sjáðu næsta tíma og fljótlegar áminningar beint á úlnliðnum — Watch TigerDuck samstillir frá iPhone-tækinu þínu.",
     "onboarding_watchos_title": "Apple Watch stuðningur",
+    "pen_pal_unavailable_mac": "Ekki er hægt að bæta við pennavinum í Mac-forritinu",
     "permission_camera_usage": "Til að skanna QR-kóða með stundaskrám sem deilt er með þér.",
     "permission_notifications_description": "Leyfðu forritinu að sýna tilkynningar; annars munu tilkynningar og Live Activity ekki birtast.",
     "permission_photo_library_add_usage": "Til að vista útfluttar myndir af stundaskránni í Myndir.",

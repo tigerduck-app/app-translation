@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync holder dine kurser, opgaver og indstillinger synkroniseret på tværs af alle dine enheder. Du kan vælge præcis, hvad der skal synkroniseres, i TigerSync-indstillingerne. Push-notifikationer og Live Activity kræver TigerSync.",
     "onboarding_watchos_description": "TigerDuck indeholder en Apple Watch-ledsagerapp. Se din næste time og hurtige påmindelser direkte på dit håndled — Watch TigerDuck synkroniserer fra din iPhone.",
     "onboarding_watchos_title": "Apple Watch-understøttelse",
+    "pen_pal_unavailable_mac": "Mac-appen kan ikke tilføje pennevenner",
     "permission_camera_usage": "Til at scanne QR-koder med skemaer, der deles med dig.",
     "permission_notifications_description": "Tillad appen at vise notifikationer; ellers vises notifikationer og Live Activity ikke.",
     "permission_photo_library_add_usage": "Til at gemme eksporterede billeder af skemaet i Fotos.",
