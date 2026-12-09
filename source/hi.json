@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync आपके कोर्स, असाइनमेंट और सेटिंग्स को आपके सभी डिवाइस पर सिंक रखता है। आप TigerSync सेटिंग्स में ठीक से चुन सकते हैं कि क्या सिंक करना है। पुश नोटिफिकेशन और Live Activity के लिए TigerSync आवश्यक है।",
     "onboarding_watchos_description": "TigerDuck में Apple Watch कंपैनियन ऐप शामिल है। अपनी अगली क्लास और त्वरित रिमाइंडर सीधे अपनी कलाई पर देखें — Watch TigerDuck आपके iPhone से सिंक होता है।",
     "onboarding_watchos_title": "Apple Watch सपोर्ट",
+    "pen_pal_unavailable_mac": "Mac ऐप से पत्र-मित्र नहीं जोड़े जा सकते",
     "permission_camera_usage": "आपके साथ शेयर की गई कक्षा सारणियों के QR Code स्कैन करने के लिए।",
     "permission_notifications_description": "ऐप को नोटिफिकेशन दिखाने की अनुमति दें; अन्यथा नोटिफिकेशन और Live Activity दिखाई नहीं देगी।",
     "permission_photo_library_add_usage": "निर्यात की गई कक्षा सारणी की छवियाँ फ़ोटो में सहेजने के लिए।",

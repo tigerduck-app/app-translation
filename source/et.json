@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync hoiab teie kursused, ülesanded ja seaded kõigis seadmetes sünkroonis. Saate TigerSynci seadetes täpselt valida, mida sünkroonida. Tõuketeavitused ja Live Activity nõuavad TigerSynci.",
     "onboarding_watchos_description": "TigerDuck sisaldab Apple Watchi kaaslasrakendust. Vaata järgmist tundi ja kiireid meeldetuletusi otse oma randmelt — Watch TigerDuck sünkroonib su iPhone'ist.",
     "onboarding_watchos_title": "Apple Watchi tugi",
+    "pen_pal_unavailable_mac": "Maci rakenduses ei saa kirjasõpru lisada",
     "permission_camera_usage": "Teiega jagatud tunniplaanide QR-koodide skannimiseks.",
     "permission_notifications_description": "Lubage rakendusel teavitusi kuvada; muidu ei ilmu teavitused ega Live Activity.",
     "permission_photo_library_add_usage": "Eksporditud tunniplaani piltide salvestamiseks rakendusse Photos.",

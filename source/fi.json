@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync pitää kurssisi, tehtäväsi ja asetuksesi synkronoituina kaikilla laitteillasi. Voit valita tarkalleen, mitä synkronoidaan TigerSync -asetuksista. Push-ilmoitukset ja Live Activity edellyttävät TigerSync -palvelua.",
     "onboarding_watchos_description": "TigerDuck sisältää Apple Watch -kumppanisovelluksen. Katso seuraava tuntisi ja pikamuistutukset suoraan ranteestasi — Watch TigerDuck synkronoituu iPhonestasi.",
     "onboarding_watchos_title": "Apple Watch -tuki",
+    "pen_pal_unavailable_mac": "Mac-sovelluksessa ei voi lisätä kirjeystäviä",
     "permission_camera_usage": "Kanssasi jaettujen lukujärjestysten QR-koodien skannaamiseen.",
     "permission_notifications_description": "Salli sovelluksen näyttää ilmoituksia; muussa tapauksessa ilmoitukset ja Live Activity eivät näy.",
     "permission_photo_library_add_usage": "Vietyjen lukujärjestyskuvien tallentamiseen Kuviin.",

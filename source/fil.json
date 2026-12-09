@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "Pinapanatili ng TigerSync na naka-sync ang iyong mga kurso, assignment, at settings sa lahat ng iyong device. Maaari mong piliin nang eksakto kung ano ang isi-sync sa TigerSync settings. Kinakailangan ng TigerSync ang push notification at Live Activity.",
     "onboarding_watchos_description": "May kasamang Apple Watch companion app ang TigerDuck. Tingnan ang iyong susunod na klase at mabibilis na paalala mismo sa iyong pulso — nagsi-sync ang Watch TigerDuck mula sa iyong iPhone.",
     "onboarding_watchos_title": "Suporta sa Apple Watch",
+    "pen_pal_unavailable_mac": "Hindi makakapagdagdag ng pen pal ang Mac app",
     "permission_camera_usage": "Para i-scan ang mga QR Code ng iskedyul ng klase na ibinahagi sa iyo.",
     "permission_notifications_description": "Payagan ang app na magpakita ng mga notification; kung hindi, hindi lalabas ang mga notification at Live Activity.",
     "permission_photo_library_add_usage": "Para i-save sa Photos ang mga na-export na larawan ng iskedyul ng klase.",

@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync keeps your courses, assignments, and settings in sync across all your devices. You can choose exactly what to sync in TigerSync settings. Push notifications and Live Activity require TigerSync.",
     "onboarding_watchos_description": "TigerDuck includes an Apple Watch companion. View your next class and quick reminders right on your wrist — Watch TigerDuck syncs from your iPhone.",
     "onboarding_watchos_title": "Apple Watch support",
+    "pen_pal_unavailable_mac": "The Mac app can't add pen pals",
     "permission_camera_usage": "To scan class table QR codes shared with you.",
     "permission_notifications_description": "Allow the app to show notifications; otherwise notifications and Live Activity will not appear.",
     "permission_photo_library_add_usage": "To save exported class table images to Photos.",

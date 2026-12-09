@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync поддерживает синхронизацию курсов, заданий и настроек на всех ваших устройствах. Вы можете выбрать, что именно синхронизировать, в настройках TigerSync. Push-уведомления и Live Activity требуют TigerSync.",
     "onboarding_watchos_description": "TigerDuck включает приложение-компаньон для Apple Watch. Смотрите следующее занятие и быстрые напоминания прямо на запястье — Watch TigerDuck синхронизируется с вашим iPhone.",
     "onboarding_watchos_title": "Поддержка Apple Watch",
+    "pen_pal_unavailable_mac": "В приложении для Mac нельзя добавлять друзей по переписке",
     "permission_camera_usage": "Чтобы сканировать QR-коды с расписаниями, которыми с вами поделились.",
     "permission_notifications_description": "Разрешите приложению показывать уведомления, иначе уведомления и Live Activity не будут отображаться.",
     "permission_photo_library_add_usage": "Чтобы сохранять экспортированные изображения расписания в «Фото».",

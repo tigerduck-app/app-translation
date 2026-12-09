@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync 可以在你所有裝置間同步課表、作業和設定。你可以在 TigerSync 設定中選擇要同步的項目。推播通知和即時動態需要開啟 TigerSync。",
     "onboarding_watchos_description": "TigerDuck 內建 Apple Watch 隨身版本，可在手腕上查看下一堂課與快速提醒，Watch 端會自動從 iPhone 同步資料。",
     "onboarding_watchos_title": "Apple Watch 支援",
+    "pen_pal_unavailable_mac": "Mac 版無法新增筆友",
     "permission_camera_usage": "掃描別人分享的課表 QR Code。",
     "permission_notifications_description": "允許 App 顯示通知，否則所有通知與即時動態都不會出現",
     "permission_photo_library_add_usage": "將匯出的課表圖片儲存到「照片」。",

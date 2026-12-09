@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "O TigerSync mantém seus cursos, tarefas e configurações sincronizados em todos os seus dispositivos. Você pode escolher exatamente o que sincronizar nas configurações do TigerSync. As notificações push e o Live Activity exigem o TigerSync.",
     "onboarding_watchos_description": "O TigerDuck inclui um app complementar para Apple Watch. Veja sua próxima aula e lembretes rápidos diretamente no pulso — o Watch TigerDuck sincroniza a partir do seu iPhone.",
     "onboarding_watchos_title": "Suporte ao Apple Watch",
+    "pen_pal_unavailable_mac": "O app para Mac não pode adicionar amigos por correspondência",
     "permission_camera_usage": "Para escanear QR Codes de grades horárias compartilhadas com você.",
     "permission_notifications_description": "Permita que o app exiba notificações; caso contrário, as notificações e Live Activity não aparecerão.",
     "permission_photo_library_add_usage": "Para salvar no Fotos as imagens exportadas da grade horária.",

@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync จะซิงค์รายวิชา งานมอบหมาย และการตั้งค่าของคุณในทุกอุปกรณ์ คุณสามารถเลือกได้ว่าจะซิงค์อะไรในการตั้งค่า TigerSync การแจ้งเตือนแบบพุชและ Live Activity ต้องใช้ TigerSync",
     "onboarding_watchos_description": "TigerDuck มีแอปคู่หูสำหรับ Apple Watch ดูคาบเรียนถัดไปและการแจ้งเตือนด่วนได้บนข้อมือของคุณ — Watch TigerDuck จะซิงค์ข้อมูลจาก iPhone ของคุณ",
     "onboarding_watchos_title": "รองรับ Apple Watch",
+    "pen_pal_unavailable_mac": "แอป Mac เพิ่มเพื่อนทางจดหมายไม่ได้",
     "permission_camera_usage": "เพื่อสแกน QR Code ตารางเรียนที่ผู้อื่นแชร์ให้คุณ",
     "permission_notifications_description": "อนุญาตให้แอปแสดงการแจ้งเตือน มิฉะนั้นการแจ้งเตือนและ Live Activity จะไม่ปรากฏ",
     "permission_photo_library_add_usage": "เพื่อบันทึกภาพตารางเรียนที่ส่งออกลงในรูปภาพ",

@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync holder fagene, oppgavene og innstillingene dine synkronisert på tvers av alle enhetene dine. Du kan velge nøyaktig hva som skal synkroniseres i TigerSync-innstillingene. Push-varsler og Live Activity krever TigerSync.",
     "onboarding_watchos_description": "TigerDuck inkluderer en Apple Watch-følgeapp. Se neste time og raske påminnelser rett på håndleddet — Watch TigerDuck synkroniseres fra din iPhone.",
     "onboarding_watchos_title": "Apple Watch-støtte",
+    "pen_pal_unavailable_mac": "Mac-appen kan ikke legge til brevvenner",
     "permission_camera_usage": "For å skanne QR-koder med timeplaner som deles med deg.",
     "permission_notifications_description": "La appen vise varsler; ellers vil ikke varsler og Live Activity vises.",
     "permission_photo_library_add_usage": "For å arkivere eksporterte bilder av timeplanen i Bilder.",

@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync uztur jūsu kursus, uzdevumus un iestatījumus sinhronizētus visās jūsu ierīcēs. TigerSync iestatījumos varat precīzi izvēlēties, ko sinhronizēt. Push paziņojumiem un Live Activity nepieciešama TigerSync.",
     "onboarding_watchos_description": "TigerDuck ietver Apple Watch pavadošo lietotni. Apskati savu nākamo nodarbību un ātros atgādinājumus tieši uz plaukstas — Watch TigerDuck sinhronizējas no tava iPhone.",
     "onboarding_watchos_title": "Apple Watch atbalsts",
+    "pen_pal_unavailable_mac": "Mac lietotnē nevar pievienot vēstuļu draugus",
     "permission_camera_usage": "Lai skenētu stundu plānu QR kodus, kas kopīgoti ar jums.",
     "permission_notifications_description": "Atļaujiet lietotnei rādīt paziņojumus; pretējā gadījumā paziņojumi un Live Activity netiks rādīti.",
     "permission_photo_library_add_usage": "Lai saglabātu eksportētos stundu plāna attēlus lietotnē Photos.",

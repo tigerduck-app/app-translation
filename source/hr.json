@@ -1604,6 +1604,7 @@
     "onboarding_sync_subtitle": "TigerSync održava vaše kolegije, zadatke i postavke sinkroniziranima na svim vašim uređajima. Možete odabrati što točno želite sinkronizirati u postavkama TigerSync. Push obavijesti i Live Activity zahtijevaju TigerSync.",
     "onboarding_watchos_description": "TigerDuck uključuje pratećnu aplikaciju za Apple Watch. Pogledajte sljedeće predavanje i brze podsjetnike izravno na zapešću — Watch TigerDuck se sinkronizira s vašim iPhoneom.",
     "onboarding_watchos_title": "Podrška za Apple Watch",
+    "pen_pal_unavailable_mac": "Aplikacija za Mac ne može dodavati prijatelje za dopisivanje",
     "permission_camera_usage": "Za skeniranje QR kodova rasporeda koje drugi dijele s vama.",
     "permission_notifications_description": "Dopustite aplikaciji prikazivanje obavijesti; u protivnom obavijesti i Live Activity neće se prikazivati.",
     "permission_photo_library_add_usage": "Za spremanje izvezenih slika rasporeda u Fotografije.",
