@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlus, realmeలో, బ్యాటరీ వినియోగం తెరిచి TigerDuck బ్యాక్‌గ్రౌండ్ యాక్టివిటీని అనుమతించండి. లేకపోతే మీరు ఇతర యాప్‌లలో ఉన్నప్పుడు సిస్టమ్ దాని రిమైండర్‌లను, Live Updatesను ఆలస్యం చేస్తుంది.",
     "permission_battery_optimization_description_vivo": "vivoలో, TigerDuck బ్యాక్‌గ్రౌండ్‌లో పవర్ వాడుకోవడానికి అనుమతించండి. లేకపోతే యాప్ వదిలిన కొద్దిసేపటికే సిస్టమ్ దాని రిమైండర్‌లను, Live Updatesను ఆపేస్తుంది.",
     "permission_battery_optimization_name": "బ్యాక్‌గ్రౌండ్ యాక్టివిటీ పరిమితి",
-    "permission_battery_vendor_check": "ఈ ఫోన్‌లో తనిఖీ చేయలేము · సెట్టింగ్‌లు తెరవడానికి నొక్కండి",
     "permission_exact_alarm_description": "అసైన్‌మెంట్ మరియు తరగతి రిమైండర్లను ఖచ్చితమైన సమయానికి పంపించడానికి యాప్‌ను అనుమతించండి. నిష్క్రియం చేస్తే, రిమైండర్లు కొన్ని నిమిషాలు ఆలస్యం అవుతాయి.",
     "permission_exact_alarm_name": "ఖచ్చితమైన అలారంలు",
     "permission_notifications_description": "యాప్ నోటిఫికేషన్లు చూపించడానికి అనుమతించండి; లేకపోతే నోటిఫికేషన్లు మరియు Live Updates కనిపించవు.",

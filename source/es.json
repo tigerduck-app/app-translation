@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "En OPPO, OnePlus y realme, abre Uso de batería y permite la actividad en segundo plano de TigerDuck. Si no, el sistema retrasa sus recordatorios y Live Updates mientras usas otras apps.",
     "permission_battery_optimization_description_vivo": "En vivo, permite el uso de energía en segundo plano de TigerDuck. Si no, el sistema detiene sus recordatorios y Live Updates poco después de salir de la app.",
     "permission_battery_optimization_name": "Restricción de actividad en segundo plano",
-    "permission_battery_vendor_check": "No se puede comprobar en este teléfono · Toca para abrir la configuración",
     "permission_exact_alarm_description": "Permite que la app envíe recordatorios de tareas y de clases en horarios exactos. Si está deshabilitado, los recordatorios pueden retrasarse varios minutos.",
     "permission_exact_alarm_name": "Alarmas exactas",
     "permission_notifications_description": "Permite que la app muestre notificaciones; de lo contrario, las notificaciones y Live Updates no aparecerán.",

@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlus, realme ஆகியவற்றில், பேட்டரி பயன்பாட்டைத் திறந்து TigerDuck-இன் பின்னணிச் செயல்பாட்டை அனுமதியுங்கள். இல்லையெனில் நீங்கள் பிற ஆப்ஸில் இருக்கும்போது சிஸ்டம் அதன் நினைவூட்டல்களையும் Live Updates-ஐயும் தாமதப்படுத்தும்.",
     "permission_battery_optimization_description_vivo": "vivo-வில், TigerDuck பின்னணியில் மின்சக்தியைப் பயன்படுத்த அனுமதியுங்கள். இல்லையெனில் ஆப்ஸை விட்டு வெளியேறிய சிறிது நேரத்தில் சிஸ்டம் அதன் நினைவூட்டல்களையும் Live Updates-ஐயும் நிறுத்திவிடும்.",
     "permission_battery_optimization_name": "பின்னணி செயல்பாடு கட்டுப்பாடு",
-    "permission_battery_vendor_check": "இந்த ஃபோனில் சரிபார்க்க முடியாது · அமைப்புகளைத் திறக்கத் தட்டவும்",
     "permission_exact_alarm_description": "ஒப்படைப்பு மற்றும் வகுப்பு நினைவூட்டல்களை சரியான நேரத்தில் அனுப்ப App-ஐ அனுமதிக்கவும். முடக்கப்பட்டால், நினைவூட்டல்கள் சில நிமிடங்கள் தாமதமாகலாம்.",
     "permission_exact_alarm_name": "துல்லியமான அலாரங்கள்",
     "permission_notifications_description": "App-ஐ அறிவிப்புகள் காட்ட அனுமதிக்கவும்; இல்லையெனில் அறிவிப்புகள் மற்றும் Live Updates தோன்றாது.",

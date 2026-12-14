@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Na telefonach OPPO, OnePlus i realme otwórz Użycie baterii i zezwól TigerDuck na aktywność w tle. W przeciwnym razie system wstrzymuje jej przypomnienia i Live Updates, gdy korzystasz z innych aplikacji.",
     "permission_battery_optimization_description_vivo": "Na telefonie vivo zezwól TigerDuck na zużycie energii w tle. W przeciwnym razie system wkrótce po wyjściu z aplikacji zatrzymuje jej przypomnienia i Live Updates.",
     "permission_battery_optimization_name": "Ograniczenie aktywności w tle",
-    "permission_battery_vendor_check": "Nie można sprawdzić na tym telefonie · Dotknij, aby otworzyć ustawienia",
     "permission_exact_alarm_description": "Pozwolić aplikacji wysyłać przypomnienia o zadaniach i zajęciach o dokładnych porach. Po wyłączeniu przypomnienia mogą być opóźnione o kilka minut.",
     "permission_exact_alarm_name": "Dokładne alarmy",
     "permission_notifications_description": "Pozwolić aplikacji wyświetlać powiadomienia; w przeciwnym razie powiadomienia oraz Live Updates nie będą się pojawiać.",

@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Pe OPPO, OnePlus și realme, deschide Utilizarea bateriei și permite activitatea în fundal pentru TigerDuck. Altfel, sistemul îi întârzie mementourile și Live Updates cât timp folosești alte aplicații.",
     "permission_battery_optimization_description_vivo": "Pe vivo, permite consumul de energie în fundal pentru TigerDuck. Altfel, sistemul îi oprește mementourile și Live Updates la scurt timp după ce ieși din aplicație.",
     "permission_battery_optimization_name": "Restricție activitate în fundal",
-    "permission_battery_vendor_check": "Nu se poate verifica pe acest telefon · Atinge pentru a deschide setările",
     "permission_exact_alarm_description": "Permite aplicației să trimită remindere pentru teme și cursuri la ore exacte. Dacă este dezactivat, reminderele pot întârzia câteva minute.",
     "permission_exact_alarm_name": "Alarme exacte",
     "permission_notifications_description": "Permite aplicației să afișeze notificări; altfel notificările și Live Updates nu vor apărea.",

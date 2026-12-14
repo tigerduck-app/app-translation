@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlus ve realme'de Pil kullanımını açın ve TigerDuck'ın arka plan etkinliğine izin verin. Aksi halde sistem, başka uygulamalardayken hatırlatıcılarını ve Live Updates'i geciktirir.",
     "permission_battery_optimization_description_vivo": "vivo'da TigerDuck'ın arka planda güç kullanmasına izin verin. Aksi halde sistem, uygulamadan çıktıktan kısa süre sonra hatırlatıcılarını ve Live Updates'i durdurur.",
     "permission_battery_optimization_name": "Arka plan etkinliği kısıtlaması",
-    "permission_battery_vendor_check": "Bu telefonda kontrol edilemiyor · Ayarları açmak için dokunun",
     "permission_exact_alarm_description": "Uygulamanın ödev ve ders hatırlatıcılarını tam zamanında göndermesine izin verin. Devre dışı bırakılırsa hatırlatıcılar birkaç dakika gecikebilir.",
     "permission_exact_alarm_name": "Tam zamanlı alarmlar",
     "permission_notifications_description": "Uygulamanın bildirim göstermesine izin verin; aksi takdirde bildirimler ve Live Updates görünmez.",

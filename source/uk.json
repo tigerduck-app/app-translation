@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "На OPPO, OnePlus і realme відкрийте «Використання батареї» та дозвольте TigerDuck фонову активність. Інакше система затримує його нагадування та Live Updates, поки ви в інших застосунках.",
     "permission_battery_optimization_description_vivo": "На vivo дозвольте TigerDuck споживати енергію у фоні. Інакше система невдовзі після виходу з застосунку зупиняє його нагадування та Live Updates.",
     "permission_battery_optimization_name": "Обмеження фонової активності",
-    "permission_battery_vendor_check": "На цьому телефоні перевірити неможливо · Торкніться, щоб відкрити налаштування",
     "permission_exact_alarm_description": "Дозвольте застосунку надсилати нагадування про завдання та заняття точно вчасно. Якщо вимкнено, нагадування можуть запізнюватися на кілька хвилин.",
     "permission_exact_alarm_name": "Точні будильники",
     "permission_notifications_description": "Дозвольте застосунку показувати сповіщення; інакше сповіщення та Live Updates не з'являтимуться.",

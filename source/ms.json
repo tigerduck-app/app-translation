@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Pada OPPO, OnePlus dan realme, buka Penggunaan bateri dan benarkan aktiviti latar belakang TigerDuck. Jika tidak, sistem menahan peringatan dan Live Updates-nya semasa anda menggunakan aplikasi lain.",
     "permission_battery_optimization_description_vivo": "Pada vivo, benarkan penggunaan kuasa latar belakang TigerDuck. Jika tidak, sistem menghentikan peringatan dan Live Updates-nya sejurus selepas anda keluar dari aplikasi.",
     "permission_battery_optimization_name": "Sekatan aktiviti latar belakang",
-    "permission_battery_vendor_check": "Tidak dapat disemak pada telefon ini · Ketik untuk membuka tetapan",
     "permission_exact_alarm_description": "Benarkan aplikasi menghantar peringatan tugasan dan kelas pada masa yang tepat. Jika dilumpuhkan, peringatan mungkin tertunda beberapa minit.",
     "permission_exact_alarm_name": "Penggera tepat",
     "permission_notifications_description": "Benarkan aplikasi menunjukkan pemberitahuan; jika tidak, pemberitahuan dan Live Updates tidak akan muncul.",

@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlus અને realme પર, બૅટરી વપરાશ ખોલો અને TigerDuck ની બૅકગ્રાઉન્ડ એક્ટિવિટીને મંજૂરી આપો. નહીં તો તમે બીજી ઍપમાં હો ત્યારે સિસ્ટમ તેના રિમાઇન્ડર અને Live Updates મોડા કરે છે.",
     "permission_battery_optimization_description_vivo": "vivo પર, TigerDuck ને બૅકગ્રાઉન્ડમાં પાવર વાપરવાની મંજૂરી આપો. નહીં તો ઍપ છોડ્યા પછી થોડી વારમાં સિસ્ટમ તેના રિમાઇન્ડર અને Live Updates બંધ કરી દે છે.",
     "permission_battery_optimization_name": "બૅકગ્રાઉન્ડ એક્ટિવિટી પ્રતિબંધ",
-    "permission_battery_vendor_check": "આ ફોન પર તપાસી શકાતું નથી · સેટિંગ્સ ખોલવા ટૅપ કરો",
     "permission_exact_alarm_description": "App ને ચોક્કસ સમયે અસાઇનમેન્ટ અને ક્લાસ રિમાઇન્ડર મોકલવાની મંજૂરી આપો. બંધ કરવામાં આવે, તો રિમાઇન્ડર કેટલીક મિનિટ મોડા આવી શકે.",
     "permission_exact_alarm_name": "ચોક્કસ એલાર્મ",
     "permission_notifications_description": "App ને નોટિફિકેશન દર્શાવવાની મંજૂરી આપો; અન્યથા નોટિફિકેશન અને Live Updates દેખાશે નહીં.",

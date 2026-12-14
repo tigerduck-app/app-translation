@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlus және realme-де «Батареяны пайдалану» бөлімін ашып, TigerDuck-тың фондық белсенділігіне рұқсат беріңіз. Әйтпесе басқа қолданбаларды пайдаланған кезде жүйе оның еске салғыштары мен Live Updates-ін кешіктіреді.",
     "permission_battery_optimization_description_vivo": "vivo-да TigerDuck-қа фонда қуат пайдалануға рұқсат беріңіз. Әйтпесе қолданбадан шыққаннан кейін көп ұзамай жүйе оның еске салғыштары мен Live Updates-ін тоқтатады.",
     "permission_battery_optimization_name": "Фондық белсенділікті шектеу",
-    "permission_battery_vendor_check": "Бұл телефонда тексеру мүмкін емес · Параметрлерді ашу үшін түртіңіз",
     "permission_exact_alarm_description": "Қолданбаға тапсырма мен сабақ еске салуларын дәл уақытында жіберуге рұқсат беріңіз. Өшірілген жағдайда еске салулар бірнеше минутқа кешігуі мүмкін.",
     "permission_exact_alarm_name": "Дәл уақыттағы дабылдар",
     "permission_notifications_description": "Қолданбаға хабарландыруларды көрсетуге рұқсат беріңіз; болмаса хабарландырулар мен Live Updates пайда болмайды.",

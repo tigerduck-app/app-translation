@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "En OPPO, OnePlus i realme, obre Ús de la bateria i permet l'activitat en segon pla de TigerDuck. Si no, el sistema en retarda els recordatoris i les Live Updates mentre fas servir altres apps.",
     "permission_battery_optimization_description_vivo": "En vivo, permet l'ús d'energia en segon pla de TigerDuck. Si no, el sistema n'atura els recordatoris i les Live Updates poc després que surtis de l'app.",
     "permission_battery_optimization_name": "Restricció d'activitat en segon pla",
-    "permission_battery_vendor_check": "No es pot comprovar en aquest telèfon · Toca per obrir la configuració",
     "permission_exact_alarm_description": "Permet que l'aplicació enviï recordatoris de tasques i classes en moments exactes. Si està desactivat, els recordatoris poden arribar amb minuts de retard.",
     "permission_exact_alarm_name": "Alarmes exactes",
     "permission_notifications_description": "Permet que l'aplicació mostri notificacions; en cas contrari, les notificacions i Live Updates no apareixeran.",

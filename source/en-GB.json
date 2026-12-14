@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "On OPPO, OnePlus and realme, open Battery usage and allow TigerDuck's background activity. Otherwise the system holds back its reminders and Live Updates while you're in other apps.",
     "permission_battery_optimization_description_vivo": "On vivo, allow TigerDuck's background power usage. Otherwise the system stops its reminders and Live Updates soon after you leave the app.",
     "permission_battery_optimization_name": "Background activity restriction",
-    "permission_battery_vendor_check": "Can't be checked on this phone · Tap to open settings",
     "permission_exact_alarm_description": "Allow the app to send assignment and class reminders at exact times. If disabled, reminders may be delayed by several minutes.",
     "permission_exact_alarm_name": "Exact alarms",
     "permission_notifications_description": "Allow the app to show notifications; otherwise notifications and Live Updates will not appear.",

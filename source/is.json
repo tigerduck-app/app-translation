@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Á OPPO, OnePlus og realme skaltu opna Rafhlöðunotkun og leyfa bakgrunnsvirkni TigerDuck. Annars tefur kerfið áminningar þess og Live Updates á meðan þú ert í öðrum forritum.",
     "permission_battery_optimization_description_vivo": "Á vivo skaltu leyfa TigerDuck að nota rafmagn í bakgrunni. Annars stöðvar kerfið áminningar þess og Live Updates skömmu eftir að þú ferð úr forritinu.",
     "permission_battery_optimization_name": "Takmörkun bakgrunnsstarfsemi",
-    "permission_battery_vendor_check": "Ekki hægt að athuga í þessum síma · Ýttu til að opna stillingar",
     "permission_exact_alarm_description": "Leyfðu forritinu að senda verkefna- og tímaáminningar á nákvæmum tíma. Ef slökkt er á þessu gætu áminningar seinkað um nokkrar mínútur.",
     "permission_exact_alarm_name": "Nákvæmar virkjar",
     "permission_notifications_description": "Leyfðu forritinu að sýna tilkynningar; annars munu tilkynningar og Live Updates ekki birtast.",

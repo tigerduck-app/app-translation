@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Na telefonih OPPO, OnePlus in realme odprite Porabo baterije in dovolite TigerDucku dejavnost v ozadju. Sicer sistem zadržuje njegove opomnike in Live Updates, medtem ko uporabljate druge aplikacije.",
     "permission_battery_optimization_description_vivo": "Na telefonu vivo dovolite TigerDucku porabo energije v ozadju. Sicer sistem kmalu po izhodu iz aplikacije ustavi njegove opomnike in Live Updates.",
     "permission_battery_optimization_name": "Omejitev dejavnosti v ozadju",
-    "permission_battery_vendor_check": "Na tem telefonu ni mogoče preveriti · Dotaknite se za odpiranje nastavitev",
     "permission_exact_alarm_description": "Dovolite aplikaciji pošiljanje opomnikov za naloge in ure ob natančnem času. Če je onemogočeno, so opomniki lahko zamaknjeni za nekaj minut.",
     "permission_exact_alarm_name": "Natančni alarmi",
     "permission_notifications_description": "Dovolite aplikaciji prikazovanje obvestil; sicer obvestila in Live Updates ne bodo prikazana.",

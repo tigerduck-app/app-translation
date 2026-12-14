@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "På OPPO, OnePlus och realme öppnar du Batterianvändning och tillåter TigerDucks bakgrundsaktivitet. Annars håller systemet tillbaka dess påminnelser och Live Updates medan du använder andra appar.",
     "permission_battery_optimization_description_vivo": "På vivo tillåter du TigerDucks strömanvändning i bakgrunden. Annars stoppar systemet dess påminnelser och Live Updates strax efter att du lämnat appen.",
     "permission_battery_optimization_name": "Begränsning av bakgrundsaktivitet",
-    "permission_battery_vendor_check": "Kan inte kontrolleras på den här telefonen · Tryck för att öppna inställningar",
     "permission_exact_alarm_description": "Tillåt appen att skicka påminnelser om uppgifter och lektioner vid exakta tider. Om inaktiverat kan påminnelser försenas med flera minuter.",
     "permission_exact_alarm_name": "Exakta alarm",
     "permission_notifications_description": "Tillåt appen att visa aviseringar; annars visas inte aviseringar och Live Updates.",

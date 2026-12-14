@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Open op OPPO, OnePlus en realme Batterijgebruik en sta de achtergrondactiviteit van TigerDuck toe. Anders houdt het systeem de herinneringen en Live Updates tegen terwijl je andere apps gebruikt.",
     "permission_battery_optimization_description_vivo": "Sta op vivo het stroomgebruik op de achtergrond van TigerDuck toe. Anders stopt het systeem de herinneringen en Live Updates kort nadat je de app verlaat.",
     "permission_battery_optimization_name": "Beperking achtergrondactiviteit",
-    "permission_battery_vendor_check": "Niet te controleren op deze telefoon · Tik om instellingen te openen",
     "permission_exact_alarm_description": "Sta de app toe om opdracht- en lesherinneringen op exacte tijden te sturen. Als dit is uitgeschakeld, kunnen herinneringen enkele minuten vertraging hebben.",
     "permission_exact_alarm_name": "Exacte alarmen",
     "permission_notifications_description": "Sta de app toe meldingen weer te geven; anders verschijnen meldingen en Live Updates niet.",

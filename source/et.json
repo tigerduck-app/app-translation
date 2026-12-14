@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlusi ja realme telefonis ava aku kasutus ja luba TigerDucki taustatöö. Muidu viivitab süsteem selle meeldetuletuste ja Live Updatesiga, kui kasutad teisi rakendusi.",
     "permission_battery_optimization_description_vivo": "vivo telefonis luba TigerDucki taustal energiakasutus. Muidu peatab süsteem varsti pärast rakendusest lahkumist selle meeldetuletused ja Live Updates.",
     "permission_battery_optimization_name": "Taustatöö piirang",
-    "permission_battery_vendor_check": "Selles telefonis ei saa kontrollida · Puuduta seadete avamiseks",
     "permission_exact_alarm_description": "Lubage rakendusel saata ülesande ja tunni meeldetuletusi täpselt õigel ajal. Kui see on keelatud, võivad meeldetuletused hilineda mõne minuti võrra.",
     "permission_exact_alarm_name": "Täpsed alarmid",
     "permission_notifications_description": "Lubage rakendusel teavitusi kuvada; muidu ei ilmu teavitused ega Live Updates.",

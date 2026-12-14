@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "喺 OPPO、OnePlus 同 realme 上面，請喺「電池使用」入面允許 TigerDuck 嘅背景活動。唔係嘅話，你用緊其他 App 嗰陣，系統會延遲佢嘅提醒同即時更新。",
     "permission_battery_optimization_description_vivo": "喺 vivo 上面，請允許 TigerDuck 嘅後台耗電。唔係嘅話，離開 App 之後唔耐，系統就會停咗佢嘅提醒同即時更新。",
     "permission_battery_optimization_name": "背景活動限制",
-    "permission_battery_vendor_check": "呢部手機讀唔到 · 點擊前往設定",
     "permission_exact_alarm_description": "允許 App 喺精確時間發出功課同上堂提醒；關閉後提醒可能會延後幾分鐘到十幾分鐘",
     "permission_exact_alarm_name": "精確鬧鐘",
     "permission_notifications_description": "允許 App 顯示通知，否則所有通知同即時更新都唔會出現",

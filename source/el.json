@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "Σε OPPO, OnePlus και realme, ανοίξτε τη Χρήση μπαταρίας και επιτρέψτε στο TigerDuck τη δραστηριότητα στο παρασκήνιο. Αλλιώς το σύστημα καθυστερεί τις υπενθυμίσεις και τα Live Updates όσο είστε σε άλλες εφαρμογές.",
     "permission_battery_optimization_description_vivo": "Σε vivo, επιτρέψτε στο TigerDuck τη χρήση ενέργειας στο παρασκήνιο. Αλλιώς το σύστημα σταματά τις υπενθυμίσεις και τα Live Updates λίγο μετά την έξοδο από την εφαρμογή.",
     "permission_battery_optimization_name": "Περιορισμός παρασκηνιακής δραστηριότητας",
-    "permission_battery_vendor_check": "Δεν μπορεί να ελεγχθεί σε αυτό το τηλέφωνο · Πατήστε για άνοιγμα ρυθμίσεων",
     "permission_exact_alarm_description": "Επιτρέψτε στην εφαρμογή να αποστέλλει υπενθυμίσεις εργασιών και μαθημάτων σε ακριβείς χρόνους. Εάν απενεργοποιηθεί, οι υπενθυμίσεις μπορεί να καθυστερήσουν αρκετά λεπτά.",
     "permission_exact_alarm_name": "Ακριβείς συναγερμοί",
     "permission_notifications_description": "Επιτρέψτε στην εφαρμογή να εμφανίζει ειδοποιήσεις· διαφορετικά οι ειδοποιήσεις και το Live Updates δεν θα εμφανίζονται.",

@@ -1565,7 +1565,6 @@
     "permission_battery_optimization_description_oplus": "OPPO, OnePlus ir realme telefonuose atidarykite Akumuliatoriaus naudojimą ir leiskite TigerDuck veiklą fone. Kitaip sistema vėlina jo priminimus ir Live Updates, kol naudojate kitas programas.",
     "permission_battery_optimization_description_vivo": "„vivo“ telefone leiskite TigerDuck naudoti energiją fone. Kitaip sistema netrukus po to, kai išeisite iš programos, sustabdo jo priminimus ir Live Updates.",
     "permission_battery_optimization_name": "Fono veiklos apribojimas",
-    "permission_battery_vendor_check": "Šiame telefone patikrinti negalima · Bakstelėkite, kad atidarytumėte nustatymus",
     "permission_exact_alarm_description": "Leiskite programai tiksliai laiku siųsti užduočių ir paskaitų priminimus. Jei išjungta, priminimai gali vėluoti kelias minutes.",
     "permission_exact_alarm_name": "Tikslūs signalai",
     "permission_notifications_description": "Leiskite programai rodyti pranešimus; kitu atveju pranešimai ir Live Updates nebus rodomi.",
