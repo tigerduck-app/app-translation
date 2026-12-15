@@ -108,6 +108,7 @@
   {
     "reason": "OK is the button's word in these languages",
     "keys": [
+      "shared.action_ok",
       "shared.browser_dialog_ok"
     ],
     "locales": ["bg", "cs", "da", "de", "el", "et", "fi", "fil", "fr", "hu", "id", "it", "ja", "kk", "ms", "nl", "no", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk", "sv", "uk", "vi"]
@@ -495,6 +496,7 @@
   {
     "reason": "Send is the word in these languages",
     "keys": [
+      "shared.action_send",
       "shared.school_mail_send"
     ],
     "locales": ["da", "no"]
