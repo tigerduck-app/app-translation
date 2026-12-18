@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Ostatak nije moguće provjeriti. Ispunite ga sami",
     "course_evaluation_load_failed": "Studentske ankete nije moguće učitati",
     "course_evaluation_not_selected": "Nije odabrano",
+    "course_evaluation_not_sent": "Ništa nije poslano jer nije bilo moguće pisati u pohranu telefona. Oslobodite malo prostora i pokušajte ponovno.",
     "course_evaluation_section_general": "Opći kolegiji",
     "course_evaluation_section_internship": "Vanjska praksa",
     "course_evaluation_section_lecture": "Predavanja",

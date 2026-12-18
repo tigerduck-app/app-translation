@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "మిగిలినవాటిని తనిఖీ చేయలేకపోయాం. మీరే నింపండి",
   "course_evaluation_load_failed": "కోర్సు మూల్యాంకనాలను లోడ్ చేయలేకపోయింది",
   "course_evaluation_not_selected": "ఎంచుకోలేదు",
+  "course_evaluation_not_sent": "ఫోన్ స్టోరేజ్‌లో రాయలేకపోయినందున ఏదీ పంపలేదు. కొంత స్థలాన్ని ఖాళీ చేసి మళ్లీ ప్రయత్నించండి.",
   "course_evaluation_section_general": "సాధారణ కోర్సులు",
   "course_evaluation_section_internship": "క్యాంపస్ వెలుపల ఇంటర్న్‌షిప్",
   "course_evaluation_section_lecture": "ఉపన్యాస కోర్సులు",

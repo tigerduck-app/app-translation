@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "De rest kon niet worden gecontroleerd. Vul die zelf in",
     "course_evaluation_load_failed": "Cursusevaluaties konden niet worden geladen",
     "course_evaluation_not_selected": "Niet geselecteerd",
+    "course_evaluation_not_sent": "Er is niets verzonden, omdat er niet naar de opslag van de telefoon kon worden geschreven. Maak wat ruimte vrij en probeer het opnieuw.",
     "course_evaluation_section_general": "Algemene cursussen",
     "course_evaluation_section_internship": "Externe stages",
     "course_evaluation_section_lecture": "Lezingcursussen",

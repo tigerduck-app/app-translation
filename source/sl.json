@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Ostalega ni bilo mogoče preveriti. Izpolnite sami",
     "course_evaluation_load_failed": "Študentskih anket ni bilo mogoče naložiti",
     "course_evaluation_not_selected": "Ni izbrano",
+    "course_evaluation_not_sent": "Nič ni bilo poslano, ker v shrambo telefona ni bilo mogoče pisati. Sprostite nekaj prostora in poskusite znova.",
     "course_evaluation_section_general": "Splošni predmeti",
     "course_evaluation_section_internship": "Zunanja praksa",
     "course_evaluation_section_lecture": "Predavanja",

@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Ülejäänuid ei õnnestunud kontrollida. Täitke need ise",
   "course_evaluation_load_failed": "Kursuste hindamisi ei õnnestunud laadida",
   "course_evaluation_not_selected": "Valimata",
+  "course_evaluation_not_sent": "Midagi ei saadetud, sest telefoni mällu ei õnnestunud kirjutada. Vabasta veidi ruumi ja proovi uuesti.",
   "course_evaluation_section_general": "Üldkursused",
   "course_evaluation_section_internship": "Väline praktika",
   "course_evaluation_section_lecture": "Loengukursused",

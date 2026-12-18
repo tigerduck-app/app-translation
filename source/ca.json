@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "La resta no s'ha pogut comprovar. Empleneu-la manualment",
     "course_evaluation_load_failed": "No s'han pogut carregar les avaluacions docents",
     "course_evaluation_not_selected": "Sense seleccionar",
+    "course_evaluation_not_sent": "No s'ha enviat res perquè no s'ha pogut escriure a l'emmagatzematge del telèfon. Allibera espai i torna-ho a provar.",
     "course_evaluation_section_general": "Assignatures generals",
     "course_evaluation_section_internship": "Pràctiques externes",
     "course_evaluation_section_lecture": "Assignatures de conferències",

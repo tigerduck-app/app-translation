@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "其餘無法確保正確性，請手動填寫",
     "course_evaluation_load_failed": "無法取得教學評量",
     "course_evaluation_not_selected": "未選擇",
+    "course_evaluation_not_sent": "無法寫入手機儲存空間，因此沒有送出。請清出一些空間後再試一次。",
     "course_evaluation_section_general": "一般課程",
     "course_evaluation_section_internship": "校外實習課程",
     "course_evaluation_section_lecture": "演講性質課程",
