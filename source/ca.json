@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Aquest certificat és vàlid i la connexió està xifrada.",
     "browser_certificate_validity": "Validesa",
     "browser_close": "Tanca el navegador",
+    "browser_connection_at_risk": "El certificat no és de confiança",
     "browser_connection_insecure": "La connexió no està xifrada",
     "browser_connection_secure": "La connexió està xifrada",
     "browser_connection_secure_detail": "HTTPS, amb un certificat vàlid",

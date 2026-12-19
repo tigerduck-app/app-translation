@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Acest certificat este valid, iar conexiunea este criptată.",
     "browser_certificate_validity": "Valabilitate",
     "browser_close": "Închideți browserul",
+    "browser_connection_at_risk": "Certificatul nu este de încredere",
     "browser_connection_insecure": "Conexiunea nu este criptată",
     "browser_connection_secure": "Conexiunea este criptată",
     "browser_connection_secure_detail": "HTTPS, cu un certificat valid",

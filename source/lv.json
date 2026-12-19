@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Šis sertifikāts ir derīgs, un savienojums ir šifrēts.",
     "browser_certificate_validity": "Derīgums",
     "browser_close": "Aizvērt pārlūku",
+    "browser_connection_at_risk": "Sertifikāts nav uzticams",
     "browser_connection_insecure": "Savienojums nav šifrēts",
     "browser_connection_secure": "Savienojums ir šifrēts",
     "browser_connection_secure_detail": "HTTPS ar derīgu sertifikātu",

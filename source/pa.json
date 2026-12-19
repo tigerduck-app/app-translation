@@ -175,6 +175,7 @@
     "browser_certificate_valid": "ਇਹ ਸਰਟੀਫ਼ਿਕੇਟ ਵੈਧ ਹੈ ਅਤੇ ਕਨੈਕਸ਼ਨ ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਹੋਇਆ ਹੈ।",
     "browser_certificate_validity": "ਵੈਧਤਾ",
     "browser_close": "ਬ੍ਰਾਊਜ਼ਰ ਬੰਦ ਕਰੋ",
+    "browser_connection_at_risk": "ਸਰਟੀਫ਼ਿਕੇਟ ਭਰੋਸੇਯੋਗ ਨਹੀਂ ਹੈ",
     "browser_connection_insecure": "ਕਨੈਕਸ਼ਨ ਇਨਕ੍ਰਿਪਟ ਨਹੀਂ ਹੈ",
     "browser_connection_secure": "ਕਨੈਕਸ਼ਨ ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਹੋਇਆ ਹੈ",
     "browser_connection_secure_detail": "ਵੈਧ ਸਰਟੀਫ਼ਿਕੇਟ ਨਾਲ HTTPS",

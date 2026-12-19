@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Dit certificaat is geldig en de verbinding is versleuteld.",
     "browser_certificate_validity": "Geldigheid",
     "browser_close": "Browser sluiten",
+    "browser_connection_at_risk": "Certificaat niet vertrouwd",
     "browser_connection_insecure": "Verbinding is niet versleuteld",
     "browser_connection_secure": "Verbinding is versleuteld",
     "browser_connection_secure_detail": "HTTPS, met een geldig certificaat",

@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Bu sertifika geçerli ve bağlantı şifreli.",
     "browser_certificate_validity": "Geçerlilik",
     "browser_close": "Tarayıcıyı kapat",
+    "browser_connection_at_risk": "Sertifika güvenilir değil",
     "browser_connection_insecure": "Bağlantı şifreli değil",
     "browser_connection_secure": "Bağlantı şifreli",
     "browser_connection_secure_detail": "Geçerli sertifikalı HTTPS",

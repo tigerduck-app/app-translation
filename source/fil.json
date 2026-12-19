@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Valid ang certificate na ito at naka-encrypt ang koneksyon.",
     "browser_certificate_validity": "Bisa",
     "browser_close": "Isara ang browser",
+    "browser_connection_at_risk": "Hindi pinagkakatiwalaan ang certificate",
     "browser_connection_insecure": "Hindi naka-encrypt ang koneksyon",
     "browser_connection_secure": "Naka-encrypt ang koneksyon",
     "browser_connection_secure_detail": "HTTPS, may valid na certificate",

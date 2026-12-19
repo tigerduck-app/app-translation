@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Tento certifikát je platný a pripojenie je šifrované.",
     "browser_certificate_validity": "Platnosť",
     "browser_close": "Zavrieť prehliadač",
+    "browser_connection_at_risk": "Certifikát nie je dôveryhodný",
     "browser_connection_insecure": "Pripojenie nie je šifrované",
     "browser_connection_secure": "Pripojenie je šifrované",
     "browser_connection_secure_detail": "HTTPS s platným certifikátom",

@@ -175,6 +175,7 @@
     "browser_certificate_valid": "यह प्रमाणपत्र मान्य है और कनेक्शन एन्क्रिप्ट किया गया है।",
     "browser_certificate_validity": "वैधता",
     "browser_close": "ब्राउज़र बंद करें",
+    "browser_connection_at_risk": "प्रमाणपत्र विश्वसनीय नहीं है",
     "browser_connection_insecure": "कनेक्शन एन्क्रिप्ट नहीं है",
     "browser_connection_secure": "कनेक्शन एन्क्रिप्ट किया गया है",
     "browser_connection_secure_detail": "मान्य प्रमाणपत्र के साथ HTTPS",

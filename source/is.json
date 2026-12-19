@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Þessi skilríki eru gild og tengingin er dulkóðuð.",
     "browser_certificate_validity": "Gildistími",
     "browser_close": "Loka vafra",
+    "browser_connection_at_risk": "Skilríkin eru ekki traust",
     "browser_connection_insecure": "Tengingin er ekki dulkóðuð",
     "browser_connection_secure": "Tengingin er dulkóðuð",
     "browser_connection_secure_detail": "HTTPS, með gildum skilríkjum",

@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Sertifikat ini valid dan koneksi dienkripsi.",
     "browser_certificate_validity": "Masa berlaku",
     "browser_close": "Tutup browser",
+    "browser_connection_at_risk": "Sertifikat tidak tepercaya",
     "browser_connection_insecure": "Koneksi tidak dienkripsi",
     "browser_connection_secure": "Koneksi dienkripsi",
     "browser_connection_secure_detail": "HTTPS, dengan sertifikat yang valid",

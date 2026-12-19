@@ -175,6 +175,7 @@
     "browser_certificate_valid": "この証明書は有効で、接続は暗号化されています。",
     "browser_certificate_validity": "有効期間",
     "browser_close": "ブラウザを閉じる",
+    "browser_connection_at_risk": "証明書が信頼されていません",
     "browser_connection_insecure": "接続は暗号化されていません",
     "browser_connection_secure": "接続は暗号化されています",
     "browser_connection_secure_detail": "HTTPS、有効な証明書",

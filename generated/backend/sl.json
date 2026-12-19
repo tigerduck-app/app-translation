@@ -174,6 +174,7 @@
   "browser_certificate_valid": "To potrdilo je veljavno, povezava pa je šifrirana.",
   "browser_certificate_validity": "Veljavnost",
   "browser_close": "Zapri brskalnik",
+  "browser_connection_at_risk": "Potrdilo ni zaupanja vredno",
   "browser_connection_insecure": "Povezava ni šifrirana",
   "browser_connection_secure": "Povezava je šifrirana",
   "browser_connection_secure_detail": "HTTPS z veljavnim potrdilom",

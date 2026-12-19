@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Chứng chỉ này hợp lệ và kết nối được mã hóa.",
     "browser_certificate_validity": "Hiệu lực",
     "browser_close": "Đóng trình duyệt",
+    "browser_connection_at_risk": "Chứng chỉ không đáng tin cậy",
     "browser_connection_insecure": "Kết nối không được mã hóa",
     "browser_connection_secure": "Kết nối được mã hóa",
     "browser_connection_secure_detail": "HTTPS, có chứng chỉ hợp lệ",
