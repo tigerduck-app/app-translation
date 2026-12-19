@@ -174,6 +174,7 @@
   "browser_certificate_valid": "ใบรับรองนี้ใช้ได้และการเชื่อมต่อถูกเข้ารหัส",
   "browser_certificate_validity": "ระยะเวลาที่ใช้ได้",
   "browser_close": "ปิดเบราว์เซอร์",
+  "browser_connection_at_risk": "ใบรับรองไม่น่าเชื่อถือ",
   "browser_connection_insecure": "การเชื่อมต่อไม่ได้เข้ารหัส",
   "browser_connection_secure": "การเชื่อมต่อถูกเข้ารหัส",
   "browser_connection_secure_detail": "HTTPS พร้อมใบรับรองที่ใช้ได้",

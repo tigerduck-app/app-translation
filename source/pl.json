@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Ten certyfikat jest ważny, a połączenie jest szyfrowane.",
     "browser_certificate_validity": "Ważność",
     "browser_close": "Zamknij przeglądarkę",
+    "browser_connection_at_risk": "Certyfikat niezaufany",
     "browser_connection_insecure": "Połączenie nie jest szyfrowane",
     "browser_connection_secure": "Połączenie jest szyfrowane",
     "browser_connection_secure_detail": "HTTPS z ważnym certyfikatem",

@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Questo certificato è valido e la connessione è crittografata.",
     "browser_certificate_validity": "Validità",
     "browser_close": "Chiudi browser",
+    "browser_connection_at_risk": "Certificato non attendibile",
     "browser_connection_insecure": "La connessione non è crittografata",
     "browser_connection_secure": "La connessione è crittografata",
     "browser_connection_secure_detail": "HTTPS, con un certificato valido",

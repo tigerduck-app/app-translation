@@ -175,6 +175,7 @@
     "browser_certificate_valid": "See sertifikaat kehtib ja ühendus on krüpteeritud.",
     "browser_certificate_validity": "Kehtivus",
     "browser_close": "Sulge brauser",
+    "browser_connection_at_risk": "Sertifikaat pole usaldusväärne",
     "browser_connection_insecure": "Ühendus pole krüpteeritud",
     "browser_connection_secure": "Ühendus on krüpteeritud",
     "browser_connection_secure_detail": "HTTPS, kehtiva sertifikaadiga",

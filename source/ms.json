@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Sijil ini sah dan sambungan disulitkan.",
     "browser_certificate_validity": "Tempoh sah",
     "browser_close": "Tutup penyemak imbas",
+    "browser_connection_at_risk": "Sijil tidak dipercayai",
     "browser_connection_insecure": "Sambungan tidak disulitkan",
     "browser_connection_secure": "Sambungan disulitkan",
     "browser_connection_secure_detail": "HTTPS, dengan sijil yang sah",

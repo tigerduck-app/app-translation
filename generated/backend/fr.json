@@ -174,6 +174,7 @@
   "browser_certificate_valid": "Ce certificat est valide et la connexion est chiffrée.",
   "browser_certificate_validity": "Validité",
   "browser_close": "Fermer le navigateur",
+  "browser_connection_at_risk": "Certificat non approuvé",
   "browser_connection_insecure": "La connexion n'est pas chiffrée",
   "browser_connection_secure": "La connexion est chiffrée",
   "browser_connection_secure_detail": "HTTPS, avec un certificat valide",

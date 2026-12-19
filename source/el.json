@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Αυτό το πιστοποιητικό είναι έγκυρο και η σύνδεση είναι κρυπτογραφημένη.",
     "browser_certificate_validity": "Ισχύς",
     "browser_close": "Κλείσιμο προγράμματος περιήγησης",
+    "browser_connection_at_risk": "Το πιστοποιητικό δεν είναι αξιόπιστο",
     "browser_connection_insecure": "Η σύνδεση δεν είναι κρυπτογραφημένη",
     "browser_connection_secure": "Η σύνδεση είναι κρυπτογραφημένη",
     "browser_connection_secure_detail": "HTTPS, με έγκυρο πιστοποιητικό",

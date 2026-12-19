@@ -174,6 +174,7 @@
   "browser_certificate_valid": "આ પ્રમાણપત્ર માન્ય છે અને કનેક્શન એન્ક્રિપ્ટેડ છે.",
   "browser_certificate_validity": "માન્યતા",
   "browser_close": "બ્રાઉઝર બંધ કરો",
+  "browser_connection_at_risk": "પ્રમાણપત્ર વિશ્વસનીય નથી",
   "browser_connection_insecure": "કનેક્શન એન્ક્રિપ્ટેડ નથી",
   "browser_connection_secure": "કનેક્શન એન્ક્રિપ્ટેડ છે",
   "browser_connection_secure_detail": "માન્ય પ્રમાણપત્ર સાથે HTTPS",

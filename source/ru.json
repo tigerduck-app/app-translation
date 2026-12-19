@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Этот сертификат действителен, соединение зашифровано.",
     "browser_certificate_validity": "Срок действия",
     "browser_close": "Закрыть браузер",
+    "browser_connection_at_risk": "Сертификат не является доверенным",
     "browser_connection_insecure": "Соединение не зашифровано",
     "browser_connection_secure": "Соединение зашифровано",
     "browser_connection_secure_detail": "HTTPS с действительным сертификатом",

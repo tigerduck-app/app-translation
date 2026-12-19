@@ -175,6 +175,7 @@
     "browser_certificate_valid": "This certificate is valid and the connection is encrypted.",
     "browser_certificate_validity": "Validity",
     "browser_close": "Close browser",
+    "browser_connection_at_risk": "Certificate not trusted",
     "browser_connection_insecure": "Connection isn't encrypted",
     "browser_connection_secure": "Connection is encrypted",
     "browser_connection_secure_detail": "HTTPS, with a valid certificate",

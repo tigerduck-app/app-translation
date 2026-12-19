@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Certifikatet är giltigt och anslutningen är krypterad.",
     "browser_certificate_validity": "Giltighet",
     "browser_close": "Stäng webbläsaren",
+    "browser_connection_at_risk": "Certifikatet är inte betrott",
     "browser_connection_insecure": "Anslutningen är inte krypterad",
     "browser_connection_secure": "Anslutningen är krypterad",
     "browser_connection_secure_detail": "HTTPS med ett giltigt certifikat",

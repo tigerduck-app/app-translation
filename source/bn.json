@@ -175,6 +175,7 @@
     "browser_certificate_valid": "এই সার্টিফিকেট বৈধ এবং সংযোগ এনক্রিপ্ট করা।",
     "browser_certificate_validity": "বৈধতা",
     "browser_close": "ব্রাউজার বন্ধ করুন",
+    "browser_connection_at_risk": "সার্টিফিকেট বিশ্বস্ত নয়",
     "browser_connection_insecure": "সংযোগ এনক্রিপ্ট করা নয়",
     "browser_connection_secure": "সংযোগ এনক্রিপ্ট করা",
     "browser_connection_secure_detail": "বৈধ সার্টিফিকেটসহ HTTPS",

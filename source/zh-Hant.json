@@ -175,6 +175,7 @@
     "browser_certificate_valid": "憑證有效，連線已加密",
     "browser_certificate_validity": "有效期間",
     "browser_close": "關閉瀏覽器",
+    "browser_connection_at_risk": "憑證未受信任",
     "browser_connection_insecure": "連線未加密",
     "browser_connection_secure": "連線已加密",
     "browser_connection_secure_detail": "HTTPS，憑證有效",

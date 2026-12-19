@@ -175,6 +175,7 @@
     "browser_certificate_valid": "Овај сертификат је важећи, а веза је шифрована.",
     "browser_certificate_validity": "Важење",
     "browser_close": "Затвори прегледач",
+    "browser_connection_at_risk": "Сертификат није поуздан",
     "browser_connection_insecure": "Веза није шифрована",
     "browser_connection_secure": "Веза је шифрована",
     "browser_connection_secure_detail": "HTTPS са важећим сертификатом",
