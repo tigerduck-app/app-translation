@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Pozostałych nie udało się sprawdzić. Proszę wypełnić je ręcznie",
     "course_evaluation_load_failed": "Nie udało się wczytać ankiet oceny zajęć",
     "course_evaluation_not_selected": "Nie wybrano",
+    "course_evaluation_not_sent": "Za mało miejsca na tym urządzeniu. Nie udało się wysłać.",
     "course_evaluation_section_general": "Kursy ogólne",
     "course_evaluation_section_internship": "Praktyki zewnętrzne",
     "course_evaluation_section_lecture": "Kursy wykładowe",

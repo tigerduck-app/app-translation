@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "மீதமுள்ளவற்றைச் சரிபார்க்க முடியவில்லை. நீங்களே நிரப்பவும்",
   "course_evaluation_load_failed": "பாட மதிப்பீடுகளை ஏற்ற முடியவில்லை",
   "course_evaluation_not_selected": "தேர்ந்தெடுக்கப்படவில்லை",
+  "course_evaluation_not_sent": "இந்தச் சாதனத்தில் போதுமான சேமிப்பகம் இல்லை. அனுப்ப முடியவில்லை.",
   "course_evaluation_section_general": "பொதுப் பாடங்கள்",
   "course_evaluation_section_internship": "வளாகத்துக்கு வெளியே பயிற்சி",
   "course_evaluation_section_lecture": "சொற்பொழிவுப் பாடங்கள்",

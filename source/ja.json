@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "残りは確認できませんでした。手動で入力してください",
     "course_evaluation_load_failed": "授業評価を読み込めませんでした",
     "course_evaluation_not_selected": "未選択",
+    "course_evaluation_not_sent": "デバイスのストレージが不足しているため、送信できません",
     "course_evaluation_section_general": "一般科目",
     "course_evaluation_section_internship": "学外インターンシップ科目",
     "course_evaluation_section_lecture": "講演型科目",

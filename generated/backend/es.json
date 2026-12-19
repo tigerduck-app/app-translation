@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "El resto no se pudo comprobar. Rellénalo tú",
   "course_evaluation_load_failed": "No se pudieron cargar las evaluaciones docentes",
   "course_evaluation_not_selected": "Sin seleccionar",
+  "course_evaluation_not_sent": "No hay suficiente almacenamiento en este dispositivo. No se pudo enviar.",
   "course_evaluation_section_general": "Asignaturas generales",
   "course_evaluation_section_internship": "Prácticas externas",
   "course_evaluation_section_lecture": "Asignaturas de conferencias",

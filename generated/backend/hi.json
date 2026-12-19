@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "बाकी की जाँच नहीं हो सकी। इन्हें स्वयं भरें",
   "course_evaluation_load_failed": "पाठ्यक्रम मूल्यांकन लोड नहीं हो सके",
   "course_evaluation_not_selected": "चयनित नहीं",
+  "course_evaluation_not_sent": "इस डिवाइस में पर्याप्त स्टोरेज नहीं है। भेजा नहीं जा सका।",
   "course_evaluation_section_general": "सामान्य पाठ्यक्रम",
   "course_evaluation_section_internship": "परिसर से बाहर इंटर्नशिप",
   "course_evaluation_section_lecture": "व्याख्यान पाठ्यक्रम",

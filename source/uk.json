@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Решту не вдалося перевірити. Заповніть їх вручну",
     "course_evaluation_load_failed": "Не вдалося завантажити анкети оцінювання курсів",
     "course_evaluation_not_selected": "Не вибрано",
+    "course_evaluation_not_sent": "На цьому пристрої недостатньо пам’яті. Не вдалося надіслати.",
     "course_evaluation_section_general": "Загальні курси",
     "course_evaluation_section_internship": "Зовнішня практика",
     "course_evaluation_section_lecture": "Лекційні курси",

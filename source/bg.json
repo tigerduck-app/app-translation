@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Останалите не можаха да бъдат проверени. Попълнете ги ръчно",
     "course_evaluation_load_failed": "Анкетите за оценка на курсовете не можаха да се заредят",
     "course_evaluation_not_selected": "Не е избрано",
+    "course_evaluation_not_sent": "Няма достатъчно място на устройството. Изпращането не бе успешно.",
     "course_evaluation_section_general": "Общи курсове",
     "course_evaluation_section_internship": "Външни стажове",
     "course_evaluation_section_lecture": "Лекционни курсове",

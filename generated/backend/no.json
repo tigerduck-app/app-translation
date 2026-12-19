@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Resten kunne ikke kontrolleres. Fyll dem ut selv",
   "course_evaluation_load_failed": "Kunne ikke laste emneevalueringene",
   "course_evaluation_not_selected": "Ikke valgt",
+  "course_evaluation_not_sent": "Ikke nok lagringsplass på denne enheten. Kunne ikke sende.",
   "course_evaluation_section_general": "Generelle emner",
   "course_evaluation_section_internship": "Ekstern praksis",
   "course_evaluation_section_lecture": "Forelesningsemner",

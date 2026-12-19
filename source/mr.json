@@ -512,6 +512,7 @@
     "course_evaluation_fill_rest_yourself": "उरलेले तपासता आले नाहीत. ते स्वतः भरा",
     "course_evaluation_load_failed": "अभ्यासक्रम मूल्यमापन लोड करता आले नाही",
     "course_evaluation_not_selected": "निवडलेले नाही",
+    "course_evaluation_not_sent": "या डिव्हाइसवर पुरेसे स्टोरेज नाही. पाठवता आले नाही.",
     "course_evaluation_section_general": "सामान्य अभ्यासक्रम",
     "course_evaluation_section_internship": "कॅम्पसबाहेरील इंटर्नशिप",
     "course_evaluation_section_lecture": "व्याख्यान अभ्यासक्रम",

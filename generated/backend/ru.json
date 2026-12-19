@@ -511,6 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Остальные проверить не удалось. Заполните их вручную",
   "course_evaluation_load_failed": "Не удалось загрузить анкеты оценки курсов",
   "course_evaluation_not_selected": "Не выбрано",
+  "course_evaluation_not_sent": "Недостаточно места на этом устройстве. Не удалось отправить.",
   "course_evaluation_section_general": "Общие курсы",
   "course_evaluation_section_internship": "Внешняя практика",
   "course_evaluation_section_lecture": "Лекционные курсы",
