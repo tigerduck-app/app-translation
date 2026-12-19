@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "संक्षिप्त",
   "course_moodle_grade_expanded": "विस्तृत",
   "course_moodle_grade_out_of": "अधिकतम %1$s",
+  "course_moodle_grade_pending": "जारी नहीं हुआ",
   "course_moodle_refresh_failed": "रीफ़्रेश नहीं हो सका",
   "course_search_any": "कोई भी",
   "course_search_clear_periods": "साफ़ करें",

@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Supistettu",
     "course_moodle_grade_expanded": "Laajennettu",
     "course_moodle_grade_out_of": "enintään %1$s",
+    "course_moodle_grade_pending": "Ei julkaistu",
     "course_moodle_refresh_failed": "Päivitys epäonnistui",
     "course_search_any": "Kaikki",
     "course_search_clear_periods": "Tyhjennä",

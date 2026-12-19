@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Sakļauts",
     "course_moodle_grade_expanded": "Izvērsts",
     "course_moodle_grade_out_of": "no %1$s",
+    "course_moodle_grade_pending": "Nav publicēts",
     "course_moodle_refresh_failed": "Neizdevās atsvaidzināt",
     "course_search_any": "Jebkurš",
     "course_search_clear_periods": "Notīrīt",

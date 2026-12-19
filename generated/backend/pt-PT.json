@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "Recolhido",
   "course_moodle_grade_expanded": "Expandido",
   "course_moodle_grade_out_of": "de %1$s",
+  "course_moodle_grade_pending": "Não publicada",
   "course_moodle_refresh_failed": "Não foi possível atualizar",
   "course_search_any": "Qualquer",
   "course_search_clear_periods": "Limpar",

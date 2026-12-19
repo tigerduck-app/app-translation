@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Collapsed",
     "course_moodle_grade_expanded": "Expanded",
     "course_moodle_grade_out_of": "out of %1$s",
+    "course_moodle_grade_pending": "Not released",
     "course_moodle_refresh_failed": "Couldn't refresh",
     "course_search_any": "Any",
     "course_search_clear_periods": "Clear",

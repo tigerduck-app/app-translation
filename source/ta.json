@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "சுருக்கப்பட்டது",
     "course_moodle_grade_expanded": "விரிவாக்கப்பட்டது",
     "course_moodle_grade_out_of": "அதிகபட்சம் %1$s",
+    "course_moodle_grade_pending": "வெளியிடப்படவில்லை",
     "course_moodle_refresh_failed": "புதுப்பிக்க முடியவில்லை",
     "course_search_any": "ஏதேனும்",
     "course_search_clear_periods": "அழி",

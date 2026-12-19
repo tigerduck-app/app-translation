@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "Zbalené",
   "course_moodle_grade_expanded": "Rozbalené",
   "course_moodle_grade_out_of": "z %1$s",
+  "course_moodle_grade_pending": "Nezverejnené",
   "course_moodle_refresh_failed": "Nepodarilo sa obnoviť",
   "course_search_any": "Ľubovoľné",
   "course_search_clear_periods": "Vymazať",

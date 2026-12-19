@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "Συμπτυγμένο",
   "course_moodle_grade_expanded": "Αναπτυγμένο",
   "course_moodle_grade_out_of": "με άριστα %1$s",
+  "course_moodle_grade_pending": "Δεν έχει δημοσιευτεί",
   "course_moodle_refresh_failed": "Δεν ήταν δυνατή η ανανέωση",
   "course_search_any": "Οποιοδήποτε",
   "course_search_clear_periods": "Εκκαθάριση",

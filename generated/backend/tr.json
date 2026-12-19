@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "Daraltılmış",
   "course_moodle_grade_expanded": "Genişletilmiş",
   "course_moodle_grade_out_of": "en fazla %1$s",
+  "course_moodle_grade_pending": "Yayımlanmadı",
   "course_moodle_refresh_failed": "Yenilenemedi",
   "course_search_any": "Fark etmez",
   "course_search_clear_periods": "Temizle",

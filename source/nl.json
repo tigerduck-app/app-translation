@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Ingevouwen",
     "course_moodle_grade_expanded": "Uitgevouwen",
     "course_moodle_grade_out_of": "van %1$s",
+    "course_moodle_grade_pending": "Niet vrijgegeven",
     "course_moodle_refresh_failed": "Vernieuwen mislukt",
     "course_search_any": "Alle",
     "course_search_clear_periods": "Wissen",
