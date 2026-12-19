@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Compresso",
     "course_moodle_grade_expanded": "Espanso",
     "course_moodle_grade_out_of": "su %1$s",
+    "course_moodle_grade_pending": "Non pubblicato",
     "course_moodle_refresh_failed": "Impossibile aggiornare",
     "course_search_any": "Qualsiasi",
     "course_search_clear_periods": "Cancella",

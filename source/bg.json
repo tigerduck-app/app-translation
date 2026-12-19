@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Свито",
     "course_moodle_grade_expanded": "Разгънато",
     "course_moodle_grade_out_of": "от %1$s",
+    "course_moodle_grade_pending": "Не е публикувана",
     "course_moodle_refresh_failed": "Не можа да се обнови",
     "course_search_any": "Без значение",
     "course_search_clear_periods": "Изчистване",

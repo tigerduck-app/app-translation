@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "Összecsukva",
   "course_moodle_grade_expanded": "Kibontva",
   "course_moodle_grade_out_of": "maximum %1$s",
+  "course_moodle_grade_pending": "Nincs közzétéve",
   "course_moodle_refresh_failed": "Nem sikerült frissíteni",
   "course_search_any": "Bármelyik",
   "course_search_clear_periods": "Törlés",

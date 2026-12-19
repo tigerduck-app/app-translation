@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Suskleista",
     "course_moodle_grade_expanded": "Išskleista",
     "course_moodle_grade_out_of": "iš %1$s",
+    "course_moodle_grade_pending": "Nepaskelbta",
     "course_moodle_refresh_failed": "Nepavyko atnaujinti",
     "course_search_any": "Bet koks",
     "course_search_clear_periods": "Išvalyti",

@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "접힘",
   "course_moodle_grade_expanded": "펼쳐짐",
   "course_moodle_grade_out_of": "만점 %1$s",
+  "course_moodle_grade_pending": "미공개",
   "course_moodle_refresh_failed": "새로 고칠 수 없습니다",
   "course_search_any": "전체",
   "course_search_clear_periods": "지우기",

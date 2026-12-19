@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "সংকুচিত",
     "course_moodle_grade_expanded": "প্রসারিত",
     "course_moodle_grade_out_of": "সর্বোচ্চ %1$s",
+    "course_moodle_grade_pending": "প্রকাশিত হয়নি",
     "course_moodle_refresh_failed": "রিফ্রেশ করা যায়নি",
     "course_search_any": "যেকোনো",
     "course_search_clear_periods": "পরিষ্কার করুন",

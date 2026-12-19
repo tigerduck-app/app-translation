@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "已收合",
     "course_moodle_grade_expanded": "已展開",
     "course_moodle_grade_out_of": "滿分 %1$s",
+    "course_moodle_grade_pending": "未公布",
     "course_moodle_refresh_failed": "無法更新",
     "course_search_any": "不限",
     "course_search_clear_periods": "清除",

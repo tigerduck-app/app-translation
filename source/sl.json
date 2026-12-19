@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Strnjeno",
     "course_moodle_grade_expanded": "Razširjeno",
     "course_moodle_grade_out_of": "od %1$s",
+    "course_moodle_grade_pending": "Ni objavljeno",
     "course_moodle_refresh_failed": "Osvežitev ni uspela",
     "course_search_any": "Poljubno",
     "course_search_clear_periods": "Počisti",

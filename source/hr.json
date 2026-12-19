@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Sažeto",
     "course_moodle_grade_expanded": "Prošireno",
     "course_moodle_grade_out_of": "od %1$s",
+    "course_moodle_grade_pending": "Nije objavljeno",
     "course_moodle_refresh_failed": "Osvježavanje nije uspjelo",
     "course_search_any": "Bilo koji",
     "course_search_clear_periods": "Očisti",

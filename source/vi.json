@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Đã thu gọn",
     "course_moodle_grade_expanded": "Đã mở rộng",
     "course_moodle_grade_out_of": "trên %1$s",
+    "course_moodle_grade_pending": "Chưa công bố",
     "course_moodle_refresh_failed": "Không thể làm mới",
     "course_search_any": "Bất kỳ",
     "course_search_clear_periods": "Xóa",

@@ -609,6 +609,7 @@
   "course_moodle_grade_collapsed": "折りたたみ済み",
   "course_moodle_grade_expanded": "展開済み",
   "course_moodle_grade_out_of": "満点 %1$s",
+  "course_moodle_grade_pending": "未公開",
   "course_moodle_refresh_failed": "更新できませんでした",
   "course_search_any": "指定なし",
   "course_search_clear_periods": "クリア",

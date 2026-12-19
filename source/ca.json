@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Plegat",
     "course_moodle_grade_expanded": "Desplegat",
     "course_moodle_grade_out_of": "sobre %1$s",
+    "course_moodle_grade_pending": "No publicada",
     "course_moodle_refresh_failed": "No s'ha pogut actualitzar",
     "course_search_any": "Qualsevol",
     "course_search_clear_periods": "Esborra",

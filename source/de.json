@@ -610,6 +610,7 @@
     "course_moodle_grade_collapsed": "Eingeklappt",
     "course_moodle_grade_expanded": "Ausgeklappt",
     "course_moodle_grade_out_of": "von %1$s",
+    "course_moodle_grade_pending": "Nicht veröffentlicht",
     "course_moodle_refresh_failed": "Aktualisierung fehlgeschlagen",
     "course_search_any": "Beliebig",
     "course_search_clear_periods": "Löschen",
