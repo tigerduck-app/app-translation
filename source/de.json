@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Der Rest konnte nicht geprüft werden. Bitte füllen Sie ihn selbst aus",
     "course_evaluation_load_failed": "Lehrevaluationen konnten nicht geladen werden",
     "course_evaluation_not_selected": "Nicht ausgewählt",
-    "course_evaluation_not_sent": "Es wurde nichts gesendet, weil nicht in den Speicher des Telefons geschrieben werden konnte. Geben Sie etwas Speicherplatz frei und versuchen Sie es erneut.",
+    "course_evaluation_not_sent": "Nicht genügend Speicherplatz auf diesem Gerät. Senden nicht möglich.",
     "course_evaluation_section_general": "Allgemeine Kurse",
     "course_evaluation_section_internship": "Externe Praktika",
     "course_evaluation_section_lecture": "Vortragskurse",

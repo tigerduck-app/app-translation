@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Kalanlar doğrulanamadı. Bunları kendiniz doldurun",
   "course_evaluation_load_failed": "Ders değerlendirmeleri yüklenemedi",
   "course_evaluation_not_selected": "Seçilmedi",
-  "course_evaluation_not_sent": "Telefonun depolama alanına yazılamadığı için hiçbir şey gönderilmedi. Biraz yer açın ve tekrar deneyin.",
+  "course_evaluation_not_sent": "Bu cihazda yeterli depolama alanı yok. Gönderilemedi.",
   "course_evaluation_section_general": "Genel dersler",
   "course_evaluation_section_internship": "Kampüs dışı staj",
   "course_evaluation_section_lecture": "Konferans dersleri",

@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Không thể kiểm tra phần còn lại. Hãy tự điền",
     "course_evaluation_load_failed": "Không thể tải đánh giá môn học",
     "course_evaluation_not_selected": "Chưa chọn",
-    "course_evaluation_not_sent": "Không có gì được gửi vì không ghi được vào bộ nhớ của điện thoại. Hãy giải phóng bớt dung lượng rồi thử lại.",
+    "course_evaluation_not_sent": "Thiết bị này không đủ dung lượng lưu trữ. Không gửi được.",
     "course_evaluation_section_general": "Môn học chung",
     "course_evaluation_section_internship": "Thực tập ngoài trường",
     "course_evaluation_section_lecture": "Môn học dạng diễn giảng",

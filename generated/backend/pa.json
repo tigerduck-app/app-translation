@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "ਬਾਕੀਆਂ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੋ ਸਕੀ। ਇਹਨਾਂ ਨੂੰ ਖੁਦ ਭਰੋ",
   "course_evaluation_load_failed": "ਕੋਰਸ ਮੁਲਾਂਕਣ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੇ",
   "course_evaluation_not_selected": "ਚੁਣਿਆ ਨਹੀਂ",
-  "course_evaluation_not_sent": "ਕੁਝ ਵੀ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ, ਕਿਉਂਕਿ ਫ਼ੋਨ ਦੀ ਸਟੋਰੇਜ ਵਿੱਚ ਲਿਖਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਥੋੜ੍ਹੀ ਜਗ੍ਹਾ ਖਾਲੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  "course_evaluation_not_sent": "ਇਸ ਡਿਵਾਈਸ ਵਿੱਚ ਲੋੜੀਂਦੀ ਸਟੋਰੇਜ ਨਹੀਂ ਹੈ। ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।",
   "course_evaluation_section_general": "ਆਮ ਕੋਰਸ",
   "course_evaluation_section_internship": "ਕੈਂਪਸ ਤੋਂ ਬਾਹਰ ਇੰਟਰਨਸ਼ਿਪ",
   "course_evaluation_section_lecture": "ਲੈਕਚਰ ਕੋਰਸ",

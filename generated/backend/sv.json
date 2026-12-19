@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Resten kunde inte kontrolleras. Fyll i dem själv",
   "course_evaluation_load_failed": "Det gick inte att läsa in kursutvärderingarna",
   "course_evaluation_not_selected": "Inte vald",
-  "course_evaluation_not_sent": "Inget skickades eftersom det inte gick att skriva till telefonens lagring. Frigör lite utrymme och försök igen.",
+  "course_evaluation_not_sent": "Inte tillräckligt med lagringsutrymme på den här enheten. Det gick inte att skicka.",
   "course_evaluation_section_general": "Allmänna kurser",
   "course_evaluation_section_internship": "Extern praktik",
   "course_evaluation_section_lecture": "Föreläsningskurser",

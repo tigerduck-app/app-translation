@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "나머지는 확인할 수 없었습니다. 직접 작성하세요",
     "course_evaluation_load_failed": "강의 평가를 불러올 수 없음",
     "course_evaluation_not_selected": "선택 안 함",
-    "course_evaluation_not_sent": "휴대전화 저장공간에 기록하지 못해 아무것도 보내지 않았습니다. 공간을 확보한 후 다시 시도해 주세요.",
+    "course_evaluation_not_sent": "기기 저장 공간이 부족해 보낼 수 없습니다",
     "course_evaluation_section_general": "일반 과목",
     "course_evaluation_section_internship": "교외 실습 과목",
     "course_evaluation_section_lecture": "강연형 과목",

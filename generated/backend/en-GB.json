@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "The rest couldn't be checked. Fill them in yourself",
   "course_evaluation_load_failed": "Couldn't Load Course Evaluations",
   "course_evaluation_not_selected": "Not Selected",
-  "course_evaluation_not_sent": "Nothing was sent, because the phone's storage couldn't be written to. Free up some space and try again.",
+  "course_evaluation_not_sent": "Not enough storage on this device. Couldn't send.",
   "course_evaluation_section_general": "General Course",
   "course_evaluation_section_internship": "Extramural Internship Courses",
   "course_evaluation_section_lecture": "Speech Course",

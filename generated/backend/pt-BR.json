@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "O restante não pôde ser verificado. Preencha manualmente",
   "course_evaluation_load_failed": "Não foi possível carregar as avaliações de disciplinas",
   "course_evaluation_not_selected": "Não selecionado",
-  "course_evaluation_not_sent": "Nada foi enviado porque não foi possível gravar no armazenamento do celular. Libere um pouco de espaço e tente novamente.",
+  "course_evaluation_not_sent": "Armazenamento insuficiente neste dispositivo. Não foi possível enviar.",
   "course_evaluation_section_general": "Disciplinas gerais",
   "course_evaluation_section_internship": "Estágios externos",
   "course_evaluation_section_lecture": "Disciplinas de palestras",

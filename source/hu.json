@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "A többit nem sikerült ellenőrizni. Töltse ki őket kézzel",
     "course_evaluation_load_failed": "A kurzusértékeléseket nem sikerült betölteni",
     "course_evaluation_not_selected": "Nincs kiválasztva",
-    "course_evaluation_not_sent": "Semmi sem lett elküldve, mert nem sikerült írni a telefon tárhelyére. Szabadítson fel egy kis helyet, és próbálja újra.",
+    "course_evaluation_not_sent": "Nincs elég tárhely ezen az eszközön. A küldés nem sikerült.",
     "course_evaluation_section_general": "Általános kurzusok",
     "course_evaluation_section_internship": "Külső szakmai gyakorlat",
     "course_evaluation_section_lecture": "Előadás jellegű kurzusok",

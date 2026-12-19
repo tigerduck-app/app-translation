@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Pārējos neizdevās pārbaudīt. Aizpildiet tos paši",
     "course_evaluation_load_failed": "Neizdevās ielādēt kursu novērtējumus",
     "course_evaluation_not_selected": "Nav atlasīts",
-    "course_evaluation_not_sent": "Nekas netika nosūtīts, jo neizdevās ierakstīt tālruņa krātuvē. Atbrīvojiet nedaudz vietas un mēģiniet vēlreiz.",
+    "course_evaluation_not_sent": "Šajā ierīcē nepietiek krātuves. Neizdevās nosūtīt.",
     "course_evaluation_section_general": "Vispārīgie kursi",
     "course_evaluation_section_internship": "Ārējā prakse",
     "course_evaluation_section_lecture": "Lekciju kursi",

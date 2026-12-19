@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "其余无法确保正确，请手动填写",
   "course_evaluation_load_failed": "无法获取教学评价",
   "course_evaluation_not_selected": "未选择",
-  "course_evaluation_not_sent": "无法写入手机存储空间，因此没有提交。请清理一些空间后再试一次。",
+  "course_evaluation_not_sent": "设备存储空间不足，无法提交",
   "course_evaluation_section_general": "一般课程",
   "course_evaluation_section_internship": "校外实习课程",
   "course_evaluation_section_lecture": "讲座性质课程",

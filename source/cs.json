@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Zbytek se nepodařilo ověřit. Vyplňte ho sami",
     "course_evaluation_load_failed": "Hodnocení výuky se nepodařilo načíst",
     "course_evaluation_not_selected": "Nevybráno",
-    "course_evaluation_not_sent": "Nic nebylo odesláno, protože do úložiště telefonu nešlo zapisovat. Uvolněte trochu místa a zkuste to znovu.",
+    "course_evaluation_not_sent": "V zařízení není dost úložiště. Nepodařilo se odeslat.",
     "course_evaluation_section_general": "Obecné předměty",
     "course_evaluation_section_internship": "Externí praxe",
     "course_evaluation_section_lecture": "Přednáškové předměty",

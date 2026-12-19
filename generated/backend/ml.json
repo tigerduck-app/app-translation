@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "ബാക്കിയുള്ളവ പരിശോധിക്കാനായില്ല. സ്വയം പൂരിപ്പിക്കുക",
   "course_evaluation_load_failed": "കോഴ്സ് വിലയിരുത്തലുകൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല",
   "course_evaluation_not_selected": "തിരഞ്ഞെടുത്തിട്ടില്ല",
-  "course_evaluation_not_sent": "ഫോണിന്റെ സ്റ്റോറേജിൽ എഴുതാൻ കഴിയാത്തതിനാൽ ഒന്നും അയച്ചില്ല. കുറച്ച് സ്ഥലം ഒഴിവാക്കി വീണ്ടും ശ്രമിക്കുക.",
+  "course_evaluation_not_sent": "ഈ ഉപകരണത്തിൽ മതിയായ സ്റ്റോറേജ് ഇല്ല. അയയ്ക്കാനായില്ല.",
   "course_evaluation_section_general": "പൊതു കോഴ്സുകൾ",
   "course_evaluation_section_internship": "ക്യാമ്പസിന് പുറത്തുള്ള ഇന്റേൺഷിപ്പ്",
   "course_evaluation_section_lecture": "പ്രഭാഷണ കോഴ്സുകൾ",

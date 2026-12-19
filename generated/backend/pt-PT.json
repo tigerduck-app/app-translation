@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Não foi possível verificar o resto. Preenche-o manualmente",
   "course_evaluation_load_failed": "Não foi possível carregar as avaliações pedagógicas",
   "course_evaluation_not_selected": "Não selecionado",
-  "course_evaluation_not_sent": "Nada foi enviado porque não foi possível escrever no armazenamento do telemóvel. Liberta algum espaço e tenta outra vez.",
+  "course_evaluation_not_sent": "Armazenamento insuficiente neste dispositivo. Não foi possível enviar.",
   "course_evaluation_section_general": "Unidades curriculares gerais",
   "course_evaluation_section_internship": "Estágios externos",
   "course_evaluation_section_lecture": "Unidades curriculares de palestras",

@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Sisanya tidak dapat diperiksa. Isi sendiri",
     "course_evaluation_load_failed": "Evaluasi mata kuliah gagal dimuat",
     "course_evaluation_not_selected": "Belum dipilih",
-    "course_evaluation_not_sent": "Tidak ada yang dikirim karena penyimpanan ponsel tidak dapat ditulisi. Kosongkan sedikit ruang, lalu coba lagi.",
+    "course_evaluation_not_sent": "Penyimpanan di perangkat ini tidak cukup. Tidak dapat mengirim.",
     "course_evaluation_section_general": "Mata kuliah umum",
     "course_evaluation_section_internship": "Magang luar kampus",
     "course_evaluation_section_lecture": "Mata kuliah ceramah",

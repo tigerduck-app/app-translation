@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Τα υπόλοιπα δεν ήταν δυνατό να ελεγχθούν. Συμπληρώστε τα χειροκίνητα",
     "course_evaluation_load_failed": "Δεν ήταν δυνατή η φόρτωση των αξιολογήσεων μαθημάτων",
     "course_evaluation_not_selected": "Δεν επιλέχθηκε",
-    "course_evaluation_not_sent": "Δεν στάλθηκε τίποτα, επειδή δεν ήταν δυνατή η εγγραφή στον αποθηκευτικό χώρο του τηλεφώνου. Ελευθερώστε λίγο χώρο και δοκιμάστε ξανά.",
+    "course_evaluation_not_sent": "Δεν υπάρχει αρκετός αποθηκευτικός χώρος σε αυτήν τη συσκευή. Η αποστολή απέτυχε.",
     "course_evaluation_section_general": "Γενικά μαθήματα",
     "course_evaluation_section_internship": "Εξωτερική πρακτική άσκηση",
     "course_evaluation_section_lecture": "Μαθήματα διαλέξεων",

@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Қалғандарын тексеру мүмкін болмады. Оларды өзіңіз толтырыңыз",
   "course_evaluation_load_failed": "Курстарды бағалауды жүктеу мүмкін болмады",
   "course_evaluation_not_selected": "Таңдалмаған",
-  "course_evaluation_not_sent": "Ештеңе жіберілмеді, себебі телефон жадына жазу мүмкін болмады. Біраз орын босатып, қайта көріңіз.",
+  "course_evaluation_not_sent": "Бұл құрылғыда жад жеткіліксіз. Жіберу мүмкін болмады.",
   "course_evaluation_section_general": "Жалпы курстар",
   "course_evaluation_section_internship": "Сыртқы практика",
   "course_evaluation_section_lecture": "Дәріс курстары",

@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "Resten kunne ikke kontrolleres. Udfyld dem selv",
     "course_evaluation_load_failed": "Kursusevalueringerne kunne ikke indlæses",
     "course_evaluation_not_selected": "Ikke valgt",
-    "course_evaluation_not_sent": "Intet blev sendt, fordi der ikke kunne skrives til telefonens lagerplads. Frigør noget plads, og prøv igen.",
+    "course_evaluation_not_sent": "Der er ikke nok lagerplads på denne enhed. Kunne ikke sende.",
     "course_evaluation_section_general": "Generelle kurser",
     "course_evaluation_section_internship": "Ekstern praktik",
     "course_evaluation_section_lecture": "Forelæsningskurser",

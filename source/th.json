@@ -512,7 +512,7 @@
     "course_evaluation_fill_rest_yourself": "ส่วนที่เหลือตรวจสอบไม่ได้ กรุณากรอกด้วยตนเอง",
     "course_evaluation_load_failed": "ไม่สามารถโหลดแบบประเมินรายวิชาได้",
     "course_evaluation_not_selected": "ยังไม่ได้เลือก",
-    "course_evaluation_not_sent": "ไม่ได้ส่งสิ่งใด เพราะเขียนลงพื้นที่จัดเก็บของโทรศัพท์ไม่ได้ กรุณาเพิ่มพื้นที่ว่างแล้วลองใหม่",
+    "course_evaluation_not_sent": "พื้นที่จัดเก็บในอุปกรณ์นี้ไม่พอ ส่งไม่สำเร็จ",
     "course_evaluation_section_general": "รายวิชาทั่วไป",
     "course_evaluation_section_internship": "รายวิชาฝึกงานนอกสถานศึกษา",
     "course_evaluation_section_lecture": "รายวิชาบรรยายพิเศษ",

@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Il resto non è stato verificato. Compilalo tu",
   "course_evaluation_load_failed": "Impossibile caricare le valutazioni della didattica",
   "course_evaluation_not_selected": "Non selezionato",
-  "course_evaluation_not_sent": "Non è stato inviato nulla perché non è stato possibile scrivere nella memoria del telefono. Libera un po' di spazio e riprova.",
+  "course_evaluation_not_sent": "Spazio di archiviazione insufficiente su questo dispositivo. Impossibile inviare.",
   "course_evaluation_section_general": "Corsi generali",
   "course_evaluation_section_internship": "Tirocini esterni",
   "course_evaluation_section_lecture": "Corsi di conferenze",

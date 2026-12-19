@@ -511,7 +511,7 @@
   "course_evaluation_fill_rest_yourself": "Остатак није могуће проверити. Попуните га сами",
   "course_evaluation_load_failed": "Студентске анкете није могуће учитати",
   "course_evaluation_not_selected": "Није изабрано",
-  "course_evaluation_not_sent": "Ништа није послато јер није могло да се упише у меморију телефона. Ослободите мало простора и покушајте поново.",
+  "course_evaluation_not_sent": "Нема довољно простора на овом уређају. Слање није успело.",
   "course_evaluation_section_general": "Општи предмети",
   "course_evaluation_section_internship": "Спољна пракса",
   "course_evaluation_section_lecture": "Предавања",
