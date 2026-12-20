@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "กำลังจะเข้าเรียน",
   "live_activity_status_in_class": "กำลังเรียน",
   "moodle_materials_image_label": "รูปภาพ",
+  "moodle_materials_video_label": "วิดีโอ",
+  "moodle_materials_website_label": "เว็บไซต์",
   "moodle_notification_settings_title": "การแจ้งเตือน Moodle",
   "more_edit_mode_in_development": "โหมดแก้ไข — กำลังพัฒนา",
   "more_section_other": "อื่นๆ",

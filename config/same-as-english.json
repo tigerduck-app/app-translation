@@ -131,6 +131,20 @@
     "locales": ["fr"]
   },
   {
+    "reason": "Video is the word in these languages",
+    "keys": [
+      "shared.moodle_materials_video_label"
+    ],
+    "locales": ["cs", "da", "de", "et", "fi", "fil", "id", "it", "lv", "ms", "nl", "no", "sk", "sv", "tr", "vi"]
+  },
+  {
+    "reason": "Website is the word in these languages",
+    "keys": [
+      "shared.moodle_materials_website_label"
+    ],
+    "locales": ["de", "fil", "nl"]
+  },
+  {
     "reason": "Image is the French word",
     "keys": [
       "shared.moodle_materials_image_label"

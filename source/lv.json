@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Nodarbība drīz sāksies",
     "live_activity_status_in_class": "Nodarbībā",
     "moodle_materials_image_label": "Attēls",
+    "moodle_materials_video_label": "Video",
+    "moodle_materials_website_label": "Tīmekļa vietne",
     "moodle_notification_settings_title": "Moodle paziņojumi",
     "more_edit_mode_in_development": "Rediģēšanas režīms — Izstrādes stadijā",
     "more_section_other": "Cits",

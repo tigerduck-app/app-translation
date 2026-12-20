@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Óra hamarosan kezdődik",
   "live_activity_status_in_class": "Órán",
   "moodle_materials_image_label": "Kép",
+  "moodle_materials_video_label": "Videó",
+  "moodle_materials_website_label": "Webhely",
   "moodle_notification_settings_title": "Moodle-értesítések",
   "more_edit_mode_in_development": "Szerkesztési mód — Fejlesztés alatt",
   "more_section_other": "Egyéb",

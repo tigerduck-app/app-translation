@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "ক্লাস শুরু হতে চলেছে",
   "live_activity_status_in_class": "ক্লাসে আছেন",
   "moodle_materials_image_label": "ছবি",
+  "moodle_materials_video_label": "ভিডিও",
+  "moodle_materials_website_label": "ওয়েবসাইট",
   "moodle_notification_settings_title": "Moodle বিজ্ঞপ্তি",
   "more_edit_mode_in_development": "সম্পাদনা মোড — উন্নয়নাধীন",
   "more_section_other": "অন্যান্য",

@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Скоро начнётся занятие",
     "live_activity_status_in_class": "На занятии",
     "moodle_materials_image_label": "Изображение",
+    "moodle_materials_video_label": "Видео",
+    "moodle_materials_website_label": "Сайт",
     "moodle_notification_settings_title": "Уведомления Moodle",
     "more_edit_mode_in_development": "Режим редактирования — в разработке",
     "more_section_other": "Другое",

@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "कक्षा जल्द शुरू होगी",
     "live_activity_status_in_class": "कक्षा में",
     "moodle_materials_image_label": "छवि",
+    "moodle_materials_video_label": "वीडियो",
+    "moodle_materials_website_label": "वेबसाइट",
     "moodle_notification_settings_title": "Moodle नोटिफिकेशन",
     "more_edit_mode_in_development": "संपादन मोड — विकासाधीन",
     "more_section_other": "अन्य",

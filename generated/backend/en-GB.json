@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Class starting soon",
   "live_activity_status_in_class": "In class",
   "moodle_materials_image_label": "Image",
+  "moodle_materials_video_label": "Video",
+  "moodle_materials_website_label": "Website",
   "moodle_notification_settings_title": "Moodle notifications",
   "more_edit_mode_in_development": "Edit mode — In development",
   "more_section_other": "Other",

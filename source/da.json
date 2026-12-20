@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Undervisning begynder snart",
     "live_activity_status_in_class": "I undervisning",
     "moodle_materials_image_label": "Billede",
+    "moodle_materials_video_label": "Video",
+    "moodle_materials_website_label": "Websted",
     "moodle_notification_settings_title": "Notifikationer fra Moodle",
     "more_edit_mode_in_development": "Redigeringstilstand — Under udvikling",
     "more_section_other": "Andet",

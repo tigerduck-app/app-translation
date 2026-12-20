@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Tund algab varsti",
     "live_activity_status_in_class": "Tund käib",
     "moodle_materials_image_label": "Pilt",
+    "moodle_materials_video_label": "Video",
+    "moodle_materials_website_label": "Veebisait",
     "moodle_notification_settings_title": "Moodle'i teavitused",
     "more_edit_mode_in_development": "Redigeerimisrežiim — Arendamisel",
     "more_section_other": "Muu",

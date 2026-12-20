@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Часът започва скоро",
     "live_activity_status_in_class": "В час",
     "moodle_materials_image_label": "Изображение",
+    "moodle_materials_video_label": "Видео",
+    "moodle_materials_website_label": "Уебсайт",
     "moodle_notification_settings_title": "Известия от Moodle",
     "more_edit_mode_in_development": "Режим на редактиране — В разработка",
     "more_section_other": "Друго",

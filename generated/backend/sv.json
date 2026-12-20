@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Lektionen börjar snart",
   "live_activity_status_in_class": "På lektion",
   "moodle_materials_image_label": "Bild",
+  "moodle_materials_video_label": "Video",
+  "moodle_materials_website_label": "Webbplats",
   "moodle_notification_settings_title": "Aviseringar från Moodle",
   "more_edit_mode_in_development": "Redigeringsläge — under utveckling",
   "more_section_other": "Övrigt",

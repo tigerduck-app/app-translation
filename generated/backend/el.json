@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Το μάθημα ξεκινά σύντομα",
   "live_activity_status_in_class": "Σε μάθημα",
   "moodle_materials_image_label": "Εικόνα",
+  "moodle_materials_video_label": "Βίντεο",
+  "moodle_materials_website_label": "Ιστότοπος",
   "moodle_notification_settings_title": "Ειδοποιήσεις Moodle",
   "more_edit_mode_in_development": "Λειτουργία επεξεργασίας — Σε ανάπτυξη",
   "more_section_other": "Άλλα",
