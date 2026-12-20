@@ -138,6 +138,13 @@
     "locales": ["cs", "da", "de", "et", "fi", "fil", "id", "it", "lv", "ms", "nl", "no", "sk", "sv", "tr", "vi"]
   },
   {
+    "reason": "Audio is the word in these languages",
+    "keys": [
+      "shared.moodle_materials_audio_label"
+    ],
+    "locales": ["de", "es", "fil", "fr", "id", "it", "lv", "ms", "nl", "ro"]
+  },
+  {
     "reason": "Website is the word in these languages",
     "keys": [
       "shared.moodle_materials_website_label"
