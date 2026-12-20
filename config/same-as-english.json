@@ -131,6 +131,13 @@
     "locales": ["fr"]
   },
   {
+    "reason": "Image is the French word",
+    "keys": [
+      "shared.moodle_materials_image_label"
+    ],
+    "locales": ["fr"]
+  },
+  {
     "reason": "Long is the French word",
     "keys": [
       "android.haptic_preset_long"
