@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Ura se kmalu začne",
   "live_activity_status_in_class": "Med poukom",
   "moodle_materials_image_label": "Slika",
+  "moodle_materials_video_label": "Videoposnetek",
+  "moodle_materials_website_label": "Spletno mesto",
   "moodle_notification_settings_title": "Obvestila Moodle",
   "more_edit_mode_in_development": "Način urejanja — v razvoju",
   "more_section_other": "Drugo",

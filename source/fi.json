@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Tunti alkaa pian",
     "live_activity_status_in_class": "Tunnilla",
     "moodle_materials_image_label": "Kuva",
+    "moodle_materials_video_label": "Video",
+    "moodle_materials_website_label": "Verkkosivusto",
     "moodle_notification_settings_title": "Moodle-ilmoitukset",
     "more_edit_mode_in_development": "Muokkaustila — kehitteillä",
     "more_section_other": "Muut",

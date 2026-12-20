@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Скоро початок заняття",
   "live_activity_status_in_class": "На занятті",
   "moodle_materials_image_label": "Зображення",
+  "moodle_materials_video_label": "Відео",
+  "moodle_materials_website_label": "Вебсайт",
   "moodle_notification_settings_title": "Сповіщення Moodle",
   "more_edit_mode_in_development": "Режим редагування — У розробці",
   "more_section_other": "Інше",

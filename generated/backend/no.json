@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Timen starter snart",
   "live_activity_status_in_class": "I time",
   "moodle_materials_image_label": "Bilde",
+  "moodle_materials_video_label": "Video",
+  "moodle_materials_website_label": "Nettsted",
   "moodle_notification_settings_title": "Varsler fra Moodle",
   "more_edit_mode_in_development": "Redigeringsmodus — Under utvikling",
   "more_section_other": "Annet",

@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "ക്ലാസ് ആരംഭിക്കാൻ പോകുന്നു",
   "live_activity_status_in_class": "ക്ലാസിൽ",
   "moodle_materials_image_label": "ചിത്രം",
+  "moodle_materials_video_label": "വീഡിയോ",
+  "moodle_materials_website_label": "വെബ്‌സൈറ്റ്",
   "moodle_notification_settings_title": "Moodle അറിയിപ്പുകൾ",
   "more_edit_mode_in_development": "എഡിറ്റ് മോഡ് — വികസനത്തിലാണ്",
   "more_section_other": "മറ്റുള്ളവ",

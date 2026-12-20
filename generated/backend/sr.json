@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Час ускоро почиње",
   "live_activity_status_in_class": "На часу",
   "moodle_materials_image_label": "Слика",
+  "moodle_materials_video_label": "Видео",
+  "moodle_materials_website_label": "Веб-сајт",
   "moodle_notification_settings_title": "Moodle обавештења",
   "more_edit_mode_in_development": "Режим уређивања — у развоју",
   "more_section_other": "Остало",

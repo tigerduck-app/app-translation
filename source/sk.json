@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Čoskoro začína hodina",
     "live_activity_status_in_class": "Na hodine",
     "moodle_materials_image_label": "Obrázok",
+    "moodle_materials_video_label": "Video",
+    "moodle_materials_website_label": "Webová stránka",
     "moodle_notification_settings_title": "Oznámenia Moodle",
     "more_edit_mode_in_development": "Režim úprav — vo vývoji",
     "more_section_other": "Iné",

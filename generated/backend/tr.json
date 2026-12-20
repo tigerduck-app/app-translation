@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "Ders birazdan başlıyor",
   "live_activity_status_in_class": "Derste",
   "moodle_materials_image_label": "Görsel",
+  "moodle_materials_video_label": "Video",
+  "moodle_materials_website_label": "Web sitesi",
   "moodle_notification_settings_title": "Moodle bildirimleri",
   "more_edit_mode_in_development": "Düzenleme modu — Geliştiriliyor",
   "more_section_other": "Diğer",

@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "곧 수업 시작",
   "live_activity_status_in_class": "수업 중",
   "moodle_materials_image_label": "이미지",
+  "moodle_materials_video_label": "동영상",
+  "moodle_materials_website_label": "웹사이트",
   "moodle_notification_settings_title": "Moodle 알림",
   "more_edit_mode_in_development": "편집 모드 — 개발 중",
   "more_section_other": "기타",

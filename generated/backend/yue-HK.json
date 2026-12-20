@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "就快上堂",
   "live_activity_status_in_class": "上堂中",
   "moodle_materials_image_label": "圖片",
+  "moodle_materials_video_label": "影片",
+  "moodle_materials_website_label": "網站",
   "moodle_notification_settings_title": "Moodle 通知",
   "more_edit_mode_in_development": "編輯模式 — 開發中",
   "more_section_other": "其他",

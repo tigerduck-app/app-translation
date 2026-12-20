@@ -911,6 +911,8 @@
     "live_activity_status_class_preparing": "Tími byrjar bráðum",
     "live_activity_status_in_class": "Í tíma",
     "moodle_materials_image_label": "Mynd",
+    "moodle_materials_video_label": "Myndskeið",
+    "moodle_materials_website_label": "Vefsíða",
     "moodle_notification_settings_title": "Tilkynningar frá Moodle",
     "more_edit_mode_in_development": "Breytingahamur — Í þróun",
     "more_section_other": "Annað",

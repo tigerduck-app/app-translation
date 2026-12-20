@@ -910,6 +910,8 @@
   "live_activity_status_class_preparing": "まもなく授業開始",
   "live_activity_status_in_class": "授業中",
   "moodle_materials_image_label": "画像",
+  "moodle_materials_video_label": "動画",
+  "moodle_materials_website_label": "ウェブサイト",
   "moodle_notification_settings_title": "Moodle の通知",
   "more_edit_mode_in_development": "編集モード — 開発中",
   "more_section_other": "その他",
