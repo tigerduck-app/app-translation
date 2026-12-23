@@ -1291,6 +1291,7 @@
   "settings_class_table_outline_required": "必修课外框",
   "settings_class_table_pin_today": "置顶今日课程",
   "settings_class_table_show_classroom": "显示教室",
+  "settings_class_table_show_withdrawn": "显示退选课程",
   "settings_classroom_mandarin_display": "当教室名称为中文时",
   "settings_classroom_mandarin_display_original": "显示原文",
   "settings_classroom_mandarin_display_pinyin": "显示拼音",

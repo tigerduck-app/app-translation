@@ -1291,6 +1291,7 @@
   "settings_class_table_outline_required": "Ümbritse kohustuslikud kursused raamiga",
   "settings_class_table_pin_today": "Kinnita tänased kursused",
   "settings_class_table_show_classroom": "Näita ruume",
+  "settings_class_table_show_withdrawn": "Näita loobutud kursusi",
   "settings_classroom_mandarin_display": "Kui klassiruumi nimi on hiina keeles",
   "settings_classroom_mandarin_display_original": "Kuva originaal",
   "settings_classroom_mandarin_display_pinyin": "Kuva pinyin",

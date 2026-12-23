@@ -1291,6 +1291,7 @@
   "settings_class_table_outline_required": "필수 과목에 테두리 표시",
   "settings_class_table_pin_today": "오늘의 수업 고정",
   "settings_class_table_show_classroom": "강의실 표시",
+  "settings_class_table_show_withdrawn": "수강 철회한 과목 표시",
   "settings_classroom_mandarin_display": "강의실 이름이 중국어일 때",
   "settings_classroom_mandarin_display_original": "원문 표시",
   "settings_classroom_mandarin_display_pinyin": "병음 표시",

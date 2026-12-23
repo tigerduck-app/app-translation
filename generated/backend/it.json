@@ -1291,6 +1291,7 @@
   "settings_class_table_outline_required": "Evidenzia con un bordo i corsi obbligatori",
   "settings_class_table_pin_today": "Fissa i corsi di oggi",
   "settings_class_table_show_classroom": "Mostra le aule",
+  "settings_class_table_show_withdrawn": "Mostra i corsi ritirati",
   "settings_classroom_mandarin_display": "Quando il nome dell'aula è in mandarino",
   "settings_classroom_mandarin_display_original": "Mostra originale",
   "settings_classroom_mandarin_display_pinyin": "Mostra pinyin",

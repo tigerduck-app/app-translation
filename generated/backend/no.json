@@ -1291,6 +1291,7 @@
   "settings_class_table_outline_required": "Vis ramme rundt obligatoriske fag",
   "settings_class_table_pin_today": "Fest dagens fag",
   "settings_class_table_show_classroom": "Vis rom",
+  "settings_class_table_show_withdrawn": "Vis fag du har trukket deg fra",
   "settings_classroom_mandarin_display": "Når klasseromsnavn er på kinesisk",
   "settings_classroom_mandarin_display_original": "Vis original",
   "settings_classroom_mandarin_display_pinyin": "Vis pinyin",

@@ -1291,6 +1291,7 @@
   "settings_class_table_outline_required": "Kötelező kurzusok bekeretezése",
   "settings_class_table_pin_today": "Mai kurzusok rögzítése",
   "settings_class_table_show_classroom": "Tantermek megjelenítése",
+  "settings_class_table_show_withdrawn": "Visszavont kurzusok megjelenítése",
   "settings_classroom_mandarin_display": "Ha a tanterem neve kínaiul van",
   "settings_classroom_mandarin_display_original": "Eredeti megjelenítése",
   "settings_classroom_mandarin_display_pinyin": "Pinyin megjelenítése",
