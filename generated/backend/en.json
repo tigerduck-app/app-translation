@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Range: %1$d – %2$d minutes",
   "live_activity_settings_reset": "Reset",
   "live_activity_settings_reset_confirm_message": "All scenarios, reminder timings, and display timings will be restored to defaults.",
-  "live_activity_settings_reset_defaults": "Reset to defaults",
+  "live_activity_settings_reset_defaults": "Reset to default",
   "live_activity_settings_section_display_scenarios": "Display scenarios",
   "live_activity_settings_section_lock_screen": "Lock screen",
   "live_activity_settings_section_sound": "Sound",

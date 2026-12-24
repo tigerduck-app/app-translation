@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Plage : %1$d – %2$d minutes",
   "live_activity_settings_reset": "Réinitialiser",
   "live_activity_settings_reset_confirm_message": "Tous les scénarios et délais seront restaurés aux valeurs par défaut.",
-  "live_activity_settings_reset_defaults": "Réinitialiser aux valeurs par défaut",
+  "live_activity_settings_reset_defaults": "Rétablir par défaut",
   "live_activity_settings_section_display_scenarios": "Scénarios d'affichage",
   "live_activity_settings_section_lock_screen": "Écran de verrouillage",
   "live_activity_settings_section_sound": "Son",

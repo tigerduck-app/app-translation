@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "పరిధి: %1$d – %2$d నిమిషాలు",
   "live_activity_settings_reset": "రీసెట్",
   "live_activity_settings_reset_confirm_message": "అన్ని సినారియో మరియు టైమింగ్ సెట్టింగ్స్ డిఫాల్ట్‌లకు పునరుద్ధరించబడతాయి.",
-  "live_activity_settings_reset_defaults": "డిఫాల్ట్‌లకు రీసెట్ చేయండి",
+  "live_activity_settings_reset_defaults": "డిఫాల్ట్‌కు రీసెట్ చేయండి",
   "live_activity_settings_section_display_scenarios": "డిస్‌ప్లే సినారియోలు",
   "live_activity_settings_section_lock_screen": "లాక్ స్క్రీన్",
   "live_activity_settings_section_sound": "సౌండ్",

@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Tartomány: %1$d – %2$d perc",
     "live_activity_settings_reset": "Visszaállítás",
     "live_activity_settings_reset_confirm_message": "Minden forgatókönyv és időzítési beállítás visszaáll az alapértelmezésre.",
-    "live_activity_settings_reset_defaults": "Alapértelmezések visszaállítása",
+    "live_activity_settings_reset_defaults": "Visszaállítás alapértelmezettre",
     "live_activity_settings_section_display_scenarios": "Megjelenítési forgatókönyvek",
     "live_activity_settings_section_lock_screen": "Zárolási képernyő",
     "live_activity_settings_section_sound": "Hang",

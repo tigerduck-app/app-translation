@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Diapazonas: %1$d – %2$d minutės",
     "live_activity_settings_reset": "Atstatyti",
     "live_activity_settings_reset_confirm_message": "Visi scenarijai ir laiko nustatymai bus atkurti į numatytuosius.",
-    "live_activity_settings_reset_defaults": "Atkurti numatytuosius",
+    "live_activity_settings_reset_defaults": "Atstatyti į numatytąjį",
     "live_activity_settings_section_display_scenarios": "Rodymo scenarijai",
     "live_activity_settings_section_lock_screen": "Užrakinimo ekranas",
     "live_activity_settings_section_sound": "Garsas",

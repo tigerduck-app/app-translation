@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Intervall: %1$d – %2$d minuter",
     "live_activity_settings_reset": "Återställ",
     "live_activity_settings_reset_confirm_message": "Alla scenarier och tidsinställningar återställs till standardvärden.",
-    "live_activity_settings_reset_defaults": "Återställ till standardvärden",
+    "live_activity_settings_reset_defaults": "Återställ till standard",
     "live_activity_settings_section_display_scenarios": "Visningsscenarier",
     "live_activity_settings_section_lock_screen": "Låsskärm",
     "live_activity_settings_section_sound": "Ljud",

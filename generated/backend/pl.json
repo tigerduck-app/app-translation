@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Zakres: %1$d – %2$d minut",
   "live_activity_settings_reset": "Resetuj",
   "live_activity_settings_reset_confirm_message": "Wszystkie scenariusze oraz ustawienia czasu zostaną przywrócone do wartości domyślnych.",
-  "live_activity_settings_reset_defaults": "Przywróć ustawienia domyślne",
+  "live_activity_settings_reset_defaults": "Przywróć domyślne",
   "live_activity_settings_section_display_scenarios": "Scenariusze wyświetlania",
   "live_activity_settings_section_lock_screen": "Ekran blokady",
   "live_activity_settings_section_sound": "Dźwięk",

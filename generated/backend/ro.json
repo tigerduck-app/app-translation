@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Interval: %1$d – %2$d minute",
   "live_activity_settings_reset": "Resetare",
   "live_activity_settings_reset_confirm_message": "Toate setările de scenarii și timp vor fi restaurate la valorile implicite.",
-  "live_activity_settings_reset_defaults": "Resetează la implicit",
+  "live_activity_settings_reset_defaults": "Resetează la valoarea implicită",
   "live_activity_settings_section_display_scenarios": "Scenarii de afișare",
   "live_activity_settings_section_lock_screen": "Ecran de blocare",
   "live_activity_settings_section_sound": "Sunet",

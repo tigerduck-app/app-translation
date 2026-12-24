@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Rentang: %1$d – %2$d menit",
     "live_activity_settings_reset": "Setel ulang",
     "live_activity_settings_reset_confirm_message": "Semua skenario dan pengaturan waktu akan dikembalikan ke default.",
-    "live_activity_settings_reset_defaults": "Setel ulang ke default",
+    "live_activity_settings_reset_defaults": "Atur ulang ke bawaan",
     "live_activity_settings_section_display_scenarios": "Skenario tampilan",
     "live_activity_settings_section_lock_screen": "Layar kunci",
     "live_activity_settings_section_sound": "Suara",

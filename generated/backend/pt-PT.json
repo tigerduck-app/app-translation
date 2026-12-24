@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Intervalo: %1$d – %2$d minutos",
   "live_activity_settings_reset": "Repor",
   "live_activity_settings_reset_confirm_message": "Todos os cenários e definições de tempo serão restaurados para as predefinições.",
-  "live_activity_settings_reset_defaults": "Repor predefinições",
+  "live_activity_settings_reset_defaults": "Repor predefinição",
   "live_activity_settings_section_display_scenarios": "Cenários a apresentar",
   "live_activity_settings_section_lock_screen": "Ecrã de bloqueio",
   "live_activity_settings_section_sound": "Som",

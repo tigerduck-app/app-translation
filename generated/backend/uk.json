@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Діапазон: %1$d – %2$d хвилин",
   "live_activity_settings_reset": "Скинути",
   "live_activity_settings_reset_confirm_message": "Усі сценарії та налаштування часу буде відновлено до типових значень.",
-  "live_activity_settings_reset_defaults": "Скинути до типових",
+  "live_activity_settings_reset_defaults": "Скинути до стандартного",
   "live_activity_settings_section_display_scenarios": "Сценарії відображення",
   "live_activity_settings_section_lock_screen": "Екран блокування",
   "live_activity_settings_section_sound": "Звук",
