@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Bereik: %1$d – %2$d minuten",
     "live_activity_settings_reset": "Resetten",
     "live_activity_settings_reset_confirm_message": "Alle scenario's en timinginstellingen worden teruggezet naar de standaardwaarden.",
-    "live_activity_settings_reset_defaults": "Standaardwaarden herstellen",
+    "live_activity_settings_reset_defaults": "Terug naar standaard",
     "live_activity_settings_section_display_scenarios": "Weergavescenario's",
     "live_activity_settings_section_lock_screen": "Vergrendelscherm",
     "live_activity_settings_section_sound": "Geluid",

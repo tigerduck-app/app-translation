@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Range: %1$d – %2$d minuto",
   "live_activity_settings_reset": "I-reset",
   "live_activity_settings_reset_confirm_message": "Ang lahat ng sitwasyon at setting ng timing ay ibabalik sa defaults.",
-  "live_activity_settings_reset_defaults": "I-reset sa defaults",
+  "live_activity_settings_reset_defaults": "I-reset sa default",
   "live_activity_settings_section_display_scenarios": "Mga sitwasyong ipinapakita",
   "live_activity_settings_section_lock_screen": "Lock screen",
   "live_activity_settings_section_sound": "Tunog",

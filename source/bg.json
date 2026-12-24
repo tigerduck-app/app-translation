@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Диапазон: %1$d – %2$d минути",
     "live_activity_settings_reset": "Нулиране",
     "live_activity_settings_reset_confirm_message": "Всички сценарии и настройки за времето ще бъдат възстановени до стандартните.",
-    "live_activity_settings_reset_defaults": "Нулиране до стандартни настройки",
+    "live_activity_settings_reset_defaults": "Възстанови по подразбиране",
     "live_activity_settings_section_display_scenarios": "Сценарии за показване",
     "live_activity_settings_section_lock_screen": "Заключен екран",
     "live_activity_settings_section_sound": "Звук",

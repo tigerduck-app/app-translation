@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Rango: %1$d – %2$d minutos",
     "live_activity_settings_reset": "Restablecer",
     "live_activity_settings_reset_confirm_message": "Todos los escenarios y la configuración de tiempos se restaurarán a los valores predeterminados.",
-    "live_activity_settings_reset_defaults": "Restablecer valores predeterminados",
+    "live_activity_settings_reset_defaults": "Restablecer valor predeterminado",
     "live_activity_settings_section_display_scenarios": "Escenarios de visualización",
     "live_activity_settings_section_lock_screen": "Pantalla de bloqueo",
     "live_activity_settings_section_sound": "Sonido",

@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Alue: %1$d – %2$d minuuttia",
   "live_activity_settings_reset": "Nollaa",
   "live_activity_settings_reset_confirm_message": "Kaikki tilanteet ja ajoitusasetukset palautetaan oletusarvoihin.",
-  "live_activity_settings_reset_defaults": "Palauta oletukset",
+  "live_activity_settings_reset_defaults": "Nollaa oletusarvoon",
   "live_activity_settings_section_display_scenarios": "Näyttötilannat",
   "live_activity_settings_section_lock_screen": "Lukitusnäyttö",
   "live_activity_settings_section_sound": "Ääni",

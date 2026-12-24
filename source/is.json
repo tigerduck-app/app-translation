@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Svið: %1$d – %2$d mínútur",
     "live_activity_settings_reset": "Endurstilla",
     "live_activity_settings_reset_confirm_message": "Allar atburðarásir og tímasetningarstillingar verða færðar aftur í sjálfgefnar.",
-    "live_activity_settings_reset_defaults": "Endurstilla sjálfgefið",
+    "live_activity_settings_reset_defaults": "Endurstilla á sjálfgefið",
     "live_activity_settings_section_display_scenarios": "Birting atburðarása",
     "live_activity_settings_section_lock_screen": "Læsingaskjár",
     "live_activity_settings_section_sound": "Hljóð",

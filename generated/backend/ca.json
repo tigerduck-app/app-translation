@@ -899,7 +899,7 @@
   "live_activity_settings_range_minutes": "Interval: %1$d – %2$d minuts",
   "live_activity_settings_reset": "Restableix",
   "live_activity_settings_reset_confirm_message": "Tots els escenaris i la configuració de temporització es restabliran als valors predeterminats.",
-  "live_activity_settings_reset_defaults": "Restableix els valors predeterminats",
+  "live_activity_settings_reset_defaults": "Restableix per defecte",
   "live_activity_settings_section_display_scenarios": "Escenaris de visualització",
   "live_activity_settings_section_lock_screen": "Pantalla de bloqueig",
   "live_activity_settings_section_sound": "So",

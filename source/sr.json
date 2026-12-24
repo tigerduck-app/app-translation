@@ -900,7 +900,7 @@
     "live_activity_settings_range_minutes": "Опсег: %1$d – %2$d минута",
     "live_activity_settings_reset": "Ресетуј",
     "live_activity_settings_reset_confirm_message": "Сви сценарији и поставке временског распореда биће враћени на подразумеване вредности.",
-    "live_activity_settings_reset_defaults": "Ресетуј на подразумевано",
+    "live_activity_settings_reset_defaults": "Врати на подразумевано",
     "live_activity_settings_section_display_scenarios": "Сценарији приказивања",
     "live_activity_settings_section_lock_screen": "Закључан екран",
     "live_activity_settings_section_sound": "Звук",
