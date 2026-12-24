@@ -1493,6 +1493,7 @@
     "update_available_title": "Kemas kini tersedia",
     "update_check_failed_title": "Semakan gagal",
     "update_required_action": "Kemas kini",
+    "update_required_blocked_message": "Versi ini tidak lagi disokong dan tidak boleh digunakan. Kemas kini kepada versi terkini.",
     "update_required_message": "Versi TigerDuck ini tidak lagi boleh menyambung ke pelayan. Kemas kini kepada versi terkini untuk terus menyegerak.",
     "update_required_title": "Kemas Kini Diperlukan",
     "update_up_to_date_message": "Anda mempunyai versi terkini %1$@.",

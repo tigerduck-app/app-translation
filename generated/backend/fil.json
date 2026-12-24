@@ -1496,6 +1496,7 @@
   "update_available_title": "May available na update",
   "update_check_failed_title": "Nabigo ang pagsusuri",
   "update_required_action": "I-update",
+  "update_required_blocked_message": "Hindi na sinusuportahan at hindi na magagamit ang bersyong ito. Mag-update sa pinakabagong bersyon.",
   "update_required_message": "Hindi na makakonekta sa server ang bersyong ito ng TigerDuck. Mag-update sa pinakabagong bersyon para magpatuloy ang pag-sync.",
   "update_required_title": "Kailangan ng Update",
   "update_up_to_date_message": "Mayroon ka ng pinakabagong bersyon ng %1$@.",

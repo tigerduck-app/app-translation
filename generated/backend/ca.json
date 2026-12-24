@@ -1496,6 +1496,7 @@
   "update_available_title": "Actualització disponible",
   "update_check_failed_title": "La comprovació ha fallat",
   "update_required_action": "Actualitza",
+  "update_required_blocked_message": "Aquesta versió ja no és compatible i no es pot utilitzar. Actualitza a la darrera versió.",
   "update_required_message": "Aquesta versió de TigerDuck ja no es pot connectar al servidor. Actualitza a la darrera versió per continuar sincronitzant.",
   "update_required_title": "Cal actualitzar",
   "update_up_to_date_message": "Tens la darrera versió de %1$@.",

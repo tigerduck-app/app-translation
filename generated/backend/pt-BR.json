@@ -1496,6 +1496,7 @@
   "update_available_title": "Atualização disponível",
   "update_check_failed_title": "Falha na verificação",
   "update_required_action": "Atualizar",
+  "update_required_blocked_message": "Esta versão não é mais compatível e não pode ser usada. Atualize para a versão mais recente.",
   "update_required_message": "Esta versão do TigerDuck não consegue mais se conectar ao servidor. Atualize para a versão mais recente para continuar sincronizando.",
   "update_required_title": "Atualização necessária",
   "update_up_to_date_message": "Você está usando a versão mais recente do %1$@.",

@@ -1493,6 +1493,7 @@
     "update_available_title": "ಅಪ್‌ಡೇಟ್ ಲಭ್ಯವಿದೆ",
     "update_check_failed_title": "ಪರಿಶೀಲನೆ ವಿಫಲವಾಯಿತು",
     "update_required_action": "ಅಪ್‌ಡೇಟ್",
+    "update_required_blocked_message": "ಈ ಆವೃತ್ತಿಗೆ ಇನ್ನು ಮುಂದೆ ಬೆಂಬಲವಿಲ್ಲ ಮತ್ತು ಇದನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಗೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.",
     "update_required_message": "TigerDuck ನ ಈ ಆವೃತ್ತಿಯು ಇನ್ನು ಮುಂದೆ ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸಿಂಕ್ ಮುಂದುವರಿಸಲು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಗೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.",
     "update_required_title": "ಅಪ್‌ಡೇಟ್ ಅಗತ್ಯವಿದೆ",
     "update_up_to_date_message": "ನೀವು %1$@ ನ ಇತ್ತೀಚಿನ ಆವೃತ್ತಿ ಹೊಂದಿದ್ದೀರಿ.",

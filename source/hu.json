@@ -1493,6 +1493,7 @@
     "update_available_title": "Frissítés elérhető",
     "update_check_failed_title": "Az ellenőrzés sikertelen",
     "update_required_action": "Frissítés",
+    "update_required_blocked_message": "Ez a verzió már nem támogatott, és nem használható. Frissíts a legújabb verzióra.",
     "update_required_message": "A TigerDuck ezen verziója már nem tud csatlakozni a szerverhez. Frissíts a legújabb verzióra a szinkronizálás folytatásához.",
     "update_required_title": "Frissítés szükséges",
     "update_up_to_date_message": "A(z) %1$@ legújabb verziója van telepítve.",
