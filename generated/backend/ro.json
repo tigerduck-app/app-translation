@@ -1496,6 +1496,7 @@
   "update_available_title": "Actualizare disponibilă",
   "update_check_failed_title": "Verificare eșuată",
   "update_required_action": "Actualizează",
+  "update_required_blocked_message": "Această versiune nu mai este acceptată și nu poate fi folosită. Actualizează la cea mai recentă versiune.",
   "update_required_message": "Această versiune TigerDuck nu se mai poate conecta la server. Actualizează la cea mai recentă versiune pentru a continua sincronizarea.",
   "update_required_title": "Actualizare necesară",
   "update_up_to_date_message": "Aveți cea mai recentă versiune a %1$@.",

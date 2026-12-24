@@ -1496,6 +1496,7 @@
   "update_available_title": "Güncelleme mevcut",
   "update_check_failed_title": "Denetim başarısız",
   "update_required_action": "Güncelle",
+  "update_required_blocked_message": "Bu sürüm artık desteklenmiyor ve kullanılamıyor. En son sürüme güncelleyin.",
   "update_required_message": "TigerDuck'ın bu sürümü artık sunucuya bağlanamıyor. Eşitlemeye devam etmek için en son sürüme güncelleyin.",
   "update_required_title": "Güncelleme gerekli",
   "update_up_to_date_message": "%1$@'ın en son sürümüne sahipsiniz.",

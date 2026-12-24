@@ -1493,6 +1493,7 @@
     "update_available_title": "Доступно ажурирање",
     "update_check_failed_title": "Провера није успела",
     "update_required_action": "Ажурирај",
+    "update_required_blocked_message": "Ова верзија више није подржана и не може да се користи. Ажурирајте на најновију верзију.",
     "update_required_message": "Ова верзија апликације TigerDuck више не може да се повеже са сервером. Ажурирајте на најновију верзију да бисте наставили синхронизацију.",
     "update_required_title": "Потребно је ажурирање",
     "update_up_to_date_message": "Имате најновију верзију %1$@.",

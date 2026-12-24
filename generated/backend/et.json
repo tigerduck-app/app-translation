@@ -1496,6 +1496,7 @@
   "update_available_title": "Uuendus saadaval",
   "update_check_failed_title": "Kontrollimine ebaõnnestus",
   "update_required_action": "Uuenda",
+  "update_required_blocked_message": "Seda versiooni enam ei toetata ja seda ei saa kasutada. Uuenda uusimale versioonile.",
   "update_required_message": "See TigerDucki versioon ei saa enam serveriga ühendust. Uuenda uusimale versioonile, et sünkroonimine jätkuks.",
   "update_required_title": "Uuendus on vajalik",
   "update_up_to_date_message": "Sul on rakenduse %1$@ viimane versioon.",

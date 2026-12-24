@@ -1493,6 +1493,7 @@
     "update_available_title": "K dispozícii je aktualizácia",
     "update_check_failed_title": "Kontrola zlyhala",
     "update_required_action": "Aktualizovať",
+    "update_required_blocked_message": "Táto verzia už nie je podporovaná a nedá sa používať. Aktualizujte na najnovšiu verziu.",
     "update_required_message": "Táto verzia aplikácie TigerDuck sa už nedokáže pripojiť k serveru. Aktualizujte na najnovšiu verziu, aby synchronizácia pokračovala.",
     "update_required_title": "Vyžaduje sa aktualizácia",
     "update_up_to_date_message": "Máte najnovšiu verziu %1$@.",

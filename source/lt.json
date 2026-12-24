@@ -1493,6 +1493,7 @@
     "update_available_title": "Yra atnaujinimas",
     "update_check_failed_title": "Patikrinimas nepavyko",
     "update_required_action": "Atnaujinti",
+    "update_required_blocked_message": "Ši versija nebepalaikoma ir jos naudoti negalima. Atnaujinkite į naujausią versiją.",
     "update_required_message": "Ši „TigerDuck“ versija nebegali prisijungti prie serverio. Atnaujinkite į naujausią versiją, kad sinchronizavimas tęstųsi.",
     "update_required_title": "Reikia atnaujinti",
     "update_up_to_date_message": "Turite naujausią %1$@ versiją.",

@@ -1493,6 +1493,7 @@
     "update_available_title": "Update beschikbaar",
     "update_check_failed_title": "Controle mislukt",
     "update_required_action": "Bijwerken",
+    "update_required_blocked_message": "Deze versie wordt niet meer ondersteund en kan niet worden gebruikt. Werk bij naar de nieuwste versie.",
     "update_required_message": "Deze versie van TigerDuck kan geen verbinding meer maken met de server. Werk bij naar de nieuwste versie om te blijven synchroniseren.",
     "update_required_title": "Update vereist",
     "update_up_to_date_message": "Je hebt de nieuwste versie van %1$@.",
