@@ -1293,6 +1293,7 @@
   "settings_class_table_outline_required": "Resaltar con borde los cursos obligatorios",
   "settings_class_table_pin_today": "Fijar los cursos de hoy",
   "settings_class_table_show_classroom": "Mostrar las aulas",
+  "settings_class_table_show_withdrawn": "Mostrar los cursos retirados",
   "settings_classroom_mandarin_display": "Cuando el nombre del aula está en mandarín",
   "settings_classroom_mandarin_display_original": "Mostrar original",
   "settings_classroom_mandarin_display_pinyin": "Mostrar pinyin",

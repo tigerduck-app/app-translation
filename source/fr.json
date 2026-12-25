@@ -1290,6 +1290,7 @@
     "settings_class_table_outline_required": "Encadrer les cours obligatoires",
     "settings_class_table_pin_today": "Épingler les cours du jour",
     "settings_class_table_show_classroom": "Afficher les salles",
+    "settings_class_table_show_withdrawn": "Afficher les cours abandonnés",
     "settings_classroom_mandarin_display": "Quand le nom de la salle est en mandarin",
     "settings_classroom_mandarin_display_original": "Afficher l'original",
     "settings_classroom_mandarin_display_pinyin": "Afficher pinyin",

@@ -1293,6 +1293,7 @@
   "settings_class_table_outline_required": "แสดงกรอบรอบวิชาบังคับ",
   "settings_class_table_pin_today": "ปักหมุดคาบเรียนวันนี้",
   "settings_class_table_show_classroom": "แสดงห้องเรียน",
+  "settings_class_table_show_withdrawn": "แสดงวิชาที่ถอน",
   "settings_classroom_mandarin_display": "เมื่อชื่อห้องเรียนเป็นภาษาจีน",
   "settings_classroom_mandarin_display_original": "แสดงต้นฉบับ",
   "settings_classroom_mandarin_display_pinyin": "แสดงพินอิน",
