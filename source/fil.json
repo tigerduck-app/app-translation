@@ -914,6 +914,7 @@
     "live_activity_status_assignment_urgent": "Malapit nang mag-due ang takdang-aralin",
     "live_activity_status_class_preparing": "Magsisimula na ang klase",
     "live_activity_status_in_class": "Nasa klase",
+    "moodle_downloaded_file_delete": "Burahin ang naka-cache na file",
     "moodle_materials_audio_label": "Audio",
     "moodle_materials_image_label": "Larawan",
     "moodle_materials_video_label": "Video",

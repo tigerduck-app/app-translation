@@ -913,6 +913,7 @@
   "live_activity_status_assignment_urgent": "La tarea vence pronto",
   "live_activity_status_class_preparing": "La clase comienza pronto",
   "live_activity_status_in_class": "En clase",
+  "moodle_downloaded_file_delete": "Eliminar archivo en caché",
   "moodle_materials_audio_label": "Audio",
   "moodle_materials_image_label": "Imagen",
   "moodle_materials_video_label": "Vídeo",

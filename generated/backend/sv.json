@@ -913,6 +913,7 @@
   "live_activity_status_assignment_urgent": "Uppgift förfaller snart",
   "live_activity_status_class_preparing": "Lektionen börjar snart",
   "live_activity_status_in_class": "På lektion",
+  "moodle_downloaded_file_delete": "Ta bort cachad fil",
   "moodle_materials_audio_label": "Ljud",
   "moodle_materials_image_label": "Bild",
   "moodle_materials_video_label": "Video",
