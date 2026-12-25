@@ -914,6 +914,7 @@
     "live_activity_status_assignment_urgent": "Tugas akan segera jatuh tempo",
     "live_activity_status_class_preparing": "Kelas akan segera dimulai",
     "live_activity_status_in_class": "Sedang di kelas",
+    "moodle_downloaded_file_delete": "Hapus file cache",
     "moodle_materials_audio_label": "Audio",
     "moodle_materials_image_label": "Gambar",
     "moodle_materials_video_label": "Video",

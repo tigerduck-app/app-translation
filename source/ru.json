@@ -914,6 +914,7 @@
     "live_activity_status_assignment_urgent": "Скоро срок сдачи задания",
     "live_activity_status_class_preparing": "Скоро начнётся занятие",
     "live_activity_status_in_class": "На занятии",
+    "moodle_downloaded_file_delete": "Удалить файл из кэша",
     "moodle_materials_audio_label": "Аудио",
     "moodle_materials_image_label": "Изображение",
     "moodle_materials_video_label": "Видео",

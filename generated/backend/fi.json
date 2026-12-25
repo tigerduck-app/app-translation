@@ -913,6 +913,7 @@
   "live_activity_status_assignment_urgent": "Tehtävä palautuu pian",
   "live_activity_status_class_preparing": "Tunti alkaa pian",
   "live_activity_status_in_class": "Tunnilla",
+  "moodle_downloaded_file_delete": "Poista tiedosto välimuistista",
   "moodle_materials_audio_label": "Ääni",
   "moodle_materials_image_label": "Kuva",
   "moodle_materials_video_label": "Video",
