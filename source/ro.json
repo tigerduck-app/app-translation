@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Nu veți mai putea vedea orarul celuilalt.",
     "pen_pal_invite": "Invită",
     "pen_pal_limit": "Ai atins limita de 50 de prieteni de corespondență",
+    "pen_pal_list_empty": "Încă nu există prieteni de corespondență",
+    "pen_pal_list_title": "Prieteni de corespondență",
     "pen_pal_needs_sync": "Activați mai întâi TigerSync",
     "pen_pal_other_sync_off": "Cealaltă persoană nu a activat TigerSync",
     "pen_pal_refuse": "Refuză",

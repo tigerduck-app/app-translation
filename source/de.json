@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Ihr könnt eure Stundenpläne dann nicht mehr gegenseitig sehen.",
     "pen_pal_invite": "Einladen",
     "pen_pal_limit": "Limit von 50 Brieffreunden erreicht",
+    "pen_pal_list_empty": "Noch keine Brieffreunde",
+    "pen_pal_list_title": "Brieffreunde",
     "pen_pal_needs_sync": "Aktiviere zuerst TigerSync",
     "pen_pal_other_sync_off": "Die andere Person hat TigerSync nicht aktiviert",
     "pen_pal_refuse": "Ablehnen",

@@ -995,6 +995,8 @@
   "pen_pal_end_message": "તમે બંને હવે એકબીજાના ક્લાસ ટાઇમટેબલ જોઈ શકશો નહીં.",
   "pen_pal_invite": "આમંત્રિત કરો",
   "pen_pal_limit": "તમે 50 પત્રમિત્રોની મર્યાદા સુધી પહોંચી ગયા છો",
+  "pen_pal_list_empty": "હજી સુધી કોઈ પત્રમિત્ર નથી",
+  "pen_pal_list_title": "પત્રમિત્રોની યાદી",
   "pen_pal_needs_sync": "પહેલાં TigerSync ચાલુ કરો",
   "pen_pal_other_sync_off": "તેમણે TigerSync ચાલુ કર્યું નથી",
   "pen_pal_refuse": "નકારો",

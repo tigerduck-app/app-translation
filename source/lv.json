@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Jūs vairs neredzēsiet viens otra stundu plānus.",
     "pen_pal_invite": "Uzaicināt",
     "pen_pal_limit": "Sasniegts 50 vēstuļu draugu limits",
+    "pen_pal_list_empty": "Vēl nav vēstuļu draugu",
+    "pen_pal_list_title": "Vēstuļu draugi",
     "pen_pal_needs_sync": "Vispirms ieslēdziet TigerSync",
     "pen_pal_other_sync_off": "Šī persona nav ieslēgusi TigerSync",
     "pen_pal_refuse": "Noraidīt",

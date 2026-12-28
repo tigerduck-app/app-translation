@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Navzájom už neuvidíte svoje rozvrhy.",
     "pen_pal_invite": "Pozvať",
     "pen_pal_limit": "Dosiahli ste limit 50 priateľov na dopisovanie",
+    "pen_pal_list_empty": "Zatiaľ žiadni priatelia na dopisovanie",
+    "pen_pal_list_title": "Priatelia na dopisovanie",
     "pen_pal_needs_sync": "Najprv zapnite TigerSync",
     "pen_pal_other_sync_off": "Táto osoba nepoužíva TigerSync",
     "pen_pal_refuse": "Odmietnuť",

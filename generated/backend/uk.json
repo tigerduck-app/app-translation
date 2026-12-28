@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Ви більше не бачитимете розклади одне одного.",
   "pen_pal_invite": "Запросити",
   "pen_pal_limit": "Досягнуто ліміту в 50 друзів по листуванню",
+  "pen_pal_list_empty": "Друзів по листуванню ще немає",
+  "pen_pal_list_title": "Друзі по листуванню",
   "pen_pal_needs_sync": "Спочатку увімкніть TigerSync",
   "pen_pal_other_sync_off": "Ця людина не ввімкнула TigerSync",
   "pen_pal_refuse": "Відхилити",

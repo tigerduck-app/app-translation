@@ -995,6 +995,8 @@
   "pen_pal_end_message": "ഇനി നിങ്ങൾക്ക് പരസ്പരം ക്ലാസ് ടൈംടേബിൾ കാണാനാകില്ല.",
   "pen_pal_invite": "ക്ഷണിക്കുക",
   "pen_pal_limit": "50 തൂലികാസുഹൃത്തുക്കളുടെ പരിധിയിൽ എത്തി",
+  "pen_pal_list_empty": "ഇതുവരെ തൂലികാസുഹൃത്തുക്കളില്ല",
+  "pen_pal_list_title": "തൂലികാസുഹൃത്തുക്കൾ",
   "pen_pal_needs_sync": "ആദ്യം TigerSync പ്രവർത്തനക്ഷമമാക്കുക",
   "pen_pal_other_sync_off": "അവർ TigerSync ഓണാക്കിയിട്ടില്ല",
   "pen_pal_refuse": "നിരസിക്കുക",

@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Hai bạn sẽ không thể xem thời khóa biểu của nhau nữa.",
     "pen_pal_invite": "Mời",
     "pen_pal_limit": "Bạn đã đạt giới hạn 50 bạn qua thư",
+    "pen_pal_list_empty": "Chưa có bạn qua thư nào",
+    "pen_pal_list_title": "Danh sách bạn qua thư",
     "pen_pal_needs_sync": "Hãy bật TigerSync trước",
     "pen_pal_other_sync_off": "Người này chưa bật TigerSync",
     "pen_pal_refuse": "Từ chối",

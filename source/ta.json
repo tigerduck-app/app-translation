@@ -992,6 +992,8 @@
     "pen_pal_end_message": "இனி நீங்கள் இருவரும் ஒருவர் மற்றவரின் வகுப்பு அட்டவணையைப் பார்க்க முடியாது.",
     "pen_pal_invite": "அழை",
     "pen_pal_limit": "50 பேனா நண்பர்கள் என்ற வரம்பை அடைந்துவிட்டீர்கள்",
+    "pen_pal_list_empty": "இன்னும் பேனா நண்பர்கள் இல்லை",
+    "pen_pal_list_title": "பேனா நண்பர்கள்",
     "pen_pal_needs_sync": "முதலில் TigerSync இயக்கவும்",
     "pen_pal_other_sync_off": "அவர் TigerSync இயக்கவில்லை",
     "pen_pal_refuse": "நிராகரி",

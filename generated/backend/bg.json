@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Вече няма да виждате разписанията един на друг.",
   "pen_pal_invite": "Покани",
   "pen_pal_limit": "Достигнахте лимита от 50 приятели по кореспонденция",
+  "pen_pal_list_empty": "Все още няма приятели по кореспонденция",
+  "pen_pal_list_title": "Приятели по кореспонденция",
   "pen_pal_needs_sync": "Първо включете TigerSync",
   "pen_pal_other_sync_off": "Другият човек не е включил TigerSync",
   "pen_pal_refuse": "Откажи",

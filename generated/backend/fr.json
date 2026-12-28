@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Vous ne verrez plus l'emploi du temps l'un de l'autre.",
   "pen_pal_invite": "Inviter",
   "pen_pal_limit": "Limite de 50 correspondants atteinte",
+  "pen_pal_list_empty": "Aucun correspondant pour le moment",
+  "pen_pal_list_title": "Correspondants",
   "pen_pal_needs_sync": "Activez d'abord TigerSync",
   "pen_pal_other_sync_off": "Cette personne n'a pas activé TigerSync",
   "pen_pal_refuse": "Refuser",

@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Jullie kunnen elkaars rooster niet meer zien.",
     "pen_pal_invite": "Uitnodigen",
     "pen_pal_limit": "Je hebt het maximum van 50 penvrienden bereikt",
+    "pen_pal_list_empty": "Nog geen penvrienden",
+    "pen_pal_list_title": "Penvrienden",
     "pen_pal_needs_sync": "Schakel eerst TigerSync in",
     "pen_pal_other_sync_off": "Deze persoon heeft TigerSync niet ingeschakeld",
     "pen_pal_refuse": "Weigeren",

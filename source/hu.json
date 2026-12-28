@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Többé nem látjátok egymás órarendjét.",
     "pen_pal_invite": "Meghívás",
     "pen_pal_limit": "Elérted a levelezőtársak 50 fős korlátját",
+    "pen_pal_list_empty": "Még nincsenek levelezőtársak",
+    "pen_pal_list_title": "Levelezőtársak",
     "pen_pal_needs_sync": "Először kapcsold be a TigerSync funkciót",
     "pen_pal_other_sync_off": "A másik fél nem kapcsolta be a TigerSync funkciót",
     "pen_pal_refuse": "Elutasítás",

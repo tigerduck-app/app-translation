@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Non potrete più vedere l'uno l'orario dell'altro.",
   "pen_pal_invite": "Invita",
   "pen_pal_limit": "Hai raggiunto il limite di 50 amici di penna",
+  "pen_pal_list_empty": "Ancora nessun amico di penna",
+  "pen_pal_list_title": "Amici di penna",
   "pen_pal_needs_sync": "Attiva prima TigerSync",
   "pen_pal_other_sync_off": "L'altra persona non ha attivato TigerSync",
   "pen_pal_refuse": "Rifiuta",

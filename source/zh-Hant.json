@@ -992,6 +992,8 @@
     "pen_pal_end_message": "你和對方將無法再查看彼此的課表。",
     "pen_pal_invite": "邀請",
     "pen_pal_limit": "筆友已達 50 位上限",
+    "pen_pal_list_empty": "尚無筆友",
+    "pen_pal_list_title": "筆友清單",
     "pen_pal_needs_sync": "請先開啟 TigerSync",
     "pen_pal_other_sync_off": "對方尚未開啟 TigerSync",
     "pen_pal_refuse": "拒絕",

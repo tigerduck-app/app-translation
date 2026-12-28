@@ -995,6 +995,8 @@
   "pen_pal_end_message": "आप दोनों अब एक-दूसरे की कक्षा सारणी नहीं देख पाएँगे।",
   "pen_pal_invite": "आमंत्रित करें",
   "pen_pal_limit": "आप 50 पत्र-मित्रों की सीमा तक पहुँच गए हैं",
+  "pen_pal_list_empty": "अभी तक कोई पत्र-मित्र नहीं",
+  "pen_pal_list_title": "पत्र-मित्र सूची",
   "pen_pal_needs_sync": "पहले TigerSync चालू करें",
   "pen_pal_other_sync_off": "उन्होंने TigerSync चालू नहीं किया है",
   "pen_pal_refuse": "अस्वीकार करें",

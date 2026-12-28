@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Ette enää näe toistenne lukujärjestyksiä.",
   "pen_pal_invite": "Kutsu",
   "pen_pal_limit": "Olet saavuttanut 50 kirjeystävän rajan",
+  "pen_pal_list_empty": "Ei vielä kirjeystäviä",
+  "pen_pal_list_title": "Kirjeystävät",
   "pen_pal_needs_sync": "Ota ensin TigerSync käyttöön",
   "pen_pal_other_sync_off": "Toisella osapuolella ei ole TigerSync käytössä",
   "pen_pal_refuse": "Hylkää",

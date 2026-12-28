@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Vocês não poderão mais ver a grade horária um do outro.",
     "pen_pal_invite": "Convidar",
     "pen_pal_limit": "Você atingiu o limite de 50 amigos por correspondência",
+    "pen_pal_list_empty": "Ainda não há amigos por correspondência",
+    "pen_pal_list_title": "Amigos por correspondência",
     "pen_pal_needs_sync": "Ative o TigerSync primeiro",
     "pen_pal_other_sync_off": "A outra pessoa não ativou o TigerSync",
     "pen_pal_refuse": "Recusar",

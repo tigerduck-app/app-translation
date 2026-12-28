@@ -995,6 +995,8 @@
   "pen_pal_end_message": "ทั้งคุณและอีกฝ่ายจะไม่เห็นตารางเรียนของกันและกันอีก",
   "pen_pal_invite": "เชิญ",
   "pen_pal_limit": "มีเพื่อนทางจดหมายครบ 50 คนแล้ว",
+  "pen_pal_list_empty": "ยังไม่มีเพื่อนทางจดหมาย",
+  "pen_pal_list_title": "รายชื่อเพื่อนทางจดหมาย",
   "pen_pal_needs_sync": "เปิด TigerSync ก่อน",
   "pen_pal_other_sync_off": "อีกฝ่ายยังไม่ได้เปิด TigerSync",
   "pen_pal_refuse": "ปฏิเสธ",

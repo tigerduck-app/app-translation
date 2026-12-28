@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Þið sjáið ekki lengur stundaskrár hvort annars.",
   "pen_pal_invite": "Bjóða",
   "pen_pal_limit": "Þú hefur náð hámarki 50 pennavina",
+  "pen_pal_list_empty": "Engir pennavinir enn",
+  "pen_pal_list_title": "Pennavinir",
   "pen_pal_needs_sync": "Kveiktu fyrst á TigerSync",
   "pen_pal_other_sync_off": "Viðkomandi hefur ekki kveikt á TigerSync",
   "pen_pal_refuse": "Hafna",
