@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Cap dels dos podrà veure l'horari de l'altre.",
     "pen_pal_invite": "Convida",
     "pen_pal_limit": "Has arribat al límit de 50 amics per correspondència",
+    "pen_pal_list_empty": "Encara no hi ha amics per correspondència",
+    "pen_pal_list_title": "Amics per correspondència",
     "pen_pal_needs_sync": "Activa primer TigerSync",
     "pen_pal_other_sync_off": "L'altra persona no ha activat TigerSync",
     "pen_pal_refuse": "Rebutja",

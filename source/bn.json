@@ -992,6 +992,8 @@
     "pen_pal_end_message": "আপনারা আর একে অপরের ক্লাস তালিকা দেখতে পাবেন না।",
     "pen_pal_invite": "আমন্ত্রণ জানান",
     "pen_pal_limit": "আপনি 50 জন পত্রমিত্রের সীমায় পৌঁছেছেন",
+    "pen_pal_list_empty": "এখনও কোনো পত্রমিত্র নেই",
+    "pen_pal_list_title": "পত্রমিত্রদের তালিকা",
     "pen_pal_needs_sync": "প্রথমে TigerSync চালু করুন",
     "pen_pal_other_sync_off": "তিনি TigerSync চালু করেননি",
     "pen_pal_refuse": "প্রত্যাখ্যান করুন",

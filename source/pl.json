@@ -992,6 +992,8 @@
     "pen_pal_end_message": "Nie będziecie już widzieć nawzajem swoich planów zajęć.",
     "pen_pal_invite": "Zaproś",
     "pen_pal_limit": "Osiągnięto limit 50 przyjaciół korespondencyjnych",
+    "pen_pal_list_empty": "Nie ma jeszcze przyjaciół korespondencyjnych",
+    "pen_pal_list_title": "Przyjaciele korespondencyjni",
     "pen_pal_needs_sync": "Najpierw włącz TigerSync",
     "pen_pal_other_sync_off": "Ta osoba nie włączyła TigerSync",
     "pen_pal_refuse": "Odrzuć",

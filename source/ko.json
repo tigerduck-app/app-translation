@@ -992,6 +992,8 @@
     "pen_pal_end_message": "서로의 시간표를 더 이상 볼 수 없습니다.",
     "pen_pal_invite": "초대",
     "pen_pal_limit": "펜팔 한도 50명에 도달했습니다",
+    "pen_pal_list_empty": "아직 펜팔이 없습니다",
+    "pen_pal_list_title": "펜팔 목록",
     "pen_pal_needs_sync": "먼저 TigerSync를 켜세요",
     "pen_pal_other_sync_off": "상대가 TigerSync를 켜지 않았습니다",
     "pen_pal_refuse": "거절",

@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Nebematysite vienas kito tvarkaraščių.",
   "pen_pal_invite": "Pakviesti",
   "pen_pal_limit": "Pasiekėte 50 susirašinėjimo draugų ribą",
+  "pen_pal_list_empty": "Susirašinėjimo draugų dar nėra",
+  "pen_pal_list_title": "Susirašinėjimo draugai",
   "pen_pal_needs_sync": "Pirmiausia įjunkite TigerSync",
   "pen_pal_other_sync_off": "Šis asmuo nėra įjungęs TigerSync",
   "pen_pal_refuse": "Atmesti",

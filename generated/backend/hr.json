@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Više nećete moći vidjeti raspored jedno drugoga.",
   "pen_pal_invite": "Pozovi",
   "pen_pal_limit": "Dosegnuli ste ograničenje od 50 prijatelja za dopisivanje",
+  "pen_pal_list_empty": "Još nema prijatelja za dopisivanje",
+  "pen_pal_list_title": "Prijatelji za dopisivanje",
   "pen_pal_needs_sync": "Najprije uključite TigerSync",
   "pen_pal_other_sync_off": "Ta osoba nije uključila TigerSync",
   "pen_pal_refuse": "Odbij",

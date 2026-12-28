@@ -992,6 +992,8 @@
     "pen_pal_end_message": "ಇನ್ನು ಮುಂದೆ ನೀವಿಬ್ಬರೂ ಪರಸ್ಪರರ ತರಗತಿ ವೇಳಾಪಟ್ಟಿಯನ್ನು ನೋಡಲು ಸಾಧ್ಯವಿಲ್ಲ.",
     "pen_pal_invite": "ಆಹ್ವಾನಿಸಿ",
     "pen_pal_limit": "ನೀವು 50 ಪತ್ರಮಿತ್ರರ ಮಿತಿಯನ್ನು ತಲುಪಿದ್ದೀರಿ",
+    "pen_pal_list_empty": "ಇನ್ನೂ ಯಾವುದೇ ಪತ್ರಮಿತ್ರರಿಲ್ಲ",
+    "pen_pal_list_title": "ಪತ್ರಮಿತ್ರರು",
     "pen_pal_needs_sync": "ಮೊದಲು TigerSync ಸಕ್ರಿಯಗೊಳಿಸಿ",
     "pen_pal_other_sync_off": "ಅವರು TigerSync ಆನ್ ಮಾಡಿಲ್ಲ",
     "pen_pal_refuse": "ನಿರಾಕರಿಸಿ",

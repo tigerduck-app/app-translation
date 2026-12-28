@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Hindi na ninyo makikita ang iskedyul ng klase ng isa't isa.",
   "pen_pal_invite": "Imbitahan",
   "pen_pal_limit": "Naabot mo na ang limit na 50 pen pal",
+  "pen_pal_list_empty": "Wala pang pen pal",
+  "pen_pal_list_title": "Mga pen pal",
   "pen_pal_needs_sync": "I-enable muna ang TigerSync",
   "pen_pal_other_sync_off": "Hindi pa naka-on ang TigerSync niya",
   "pen_pal_refuse": "Tanggihan",

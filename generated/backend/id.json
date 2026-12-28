@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Anda berdua tidak akan bisa lagi melihat jadwal kuliah satu sama lain.",
   "pen_pal_invite": "Undang",
   "pen_pal_limit": "Anda sudah mencapai batas 50 sahabat pena",
+  "pen_pal_list_empty": "Belum ada sahabat pena",
+  "pen_pal_list_title": "Daftar sahabat pena",
   "pen_pal_needs_sync": "Aktifkan TigerSync terlebih dahulu",
   "pen_pal_other_sync_off": "Orang tersebut belum mengaktifkan TigerSync",
   "pen_pal_refuse": "Tolak",

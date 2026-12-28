@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Енді бір-біріңіздің сабақ кестелеріңізді көре алмайсыздар.",
   "pen_pal_invite": "Шақыру",
   "pen_pal_limit": "50 хат досы шегіне жеттіңіз",
+  "pen_pal_list_empty": "Әзірге хат достары жоқ",
+  "pen_pal_list_title": "Хат достары",
   "pen_pal_needs_sync": "Алдымен TigerSync қосыңыз",
   "pen_pal_other_sync_off": "Бұл адам TigerSync қоспаған",
   "pen_pal_refuse": "Бас тарту",

@@ -992,6 +992,8 @@
     "pen_pal_end_message": "お互いの時間割が見られなくなります。",
     "pen_pal_invite": "招待",
     "pen_pal_limit": "ペンパルが上限の50人に達しました",
+    "pen_pal_list_empty": "ペンパルはまだいません",
+    "pen_pal_list_title": "ペンパル一覧",
     "pen_pal_needs_sync": "先に TigerSync を有効にしてください",
     "pen_pal_other_sync_off": "相手が TigerSync を有効にしていません",
     "pen_pal_refuse": "拒否",

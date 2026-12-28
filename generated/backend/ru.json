@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Вы больше не сможете видеть расписания друг друга.",
   "pen_pal_invite": "Пригласить",
   "pen_pal_limit": "Достигнут лимит в 50 друзей по переписке",
+  "pen_pal_list_empty": "Пока нет друзей по переписке",
+  "pen_pal_list_title": "Друзья по переписке",
   "pen_pal_needs_sync": "Сначала включите TigerSync",
   "pen_pal_other_sync_off": "Этот пользователь не включил TigerSync",
   "pen_pal_refuse": "Отклонить",

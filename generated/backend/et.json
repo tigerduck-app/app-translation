@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Te ei näe enam teineteise tunniplaane.",
   "pen_pal_invite": "Kutsu",
   "pen_pal_limit": "Olete jõudnud 50 kirjasõbra piirini",
+  "pen_pal_list_empty": "Kirjasõpru veel pole",
+  "pen_pal_list_title": "Kirjasõbrad",
   "pen_pal_needs_sync": "Luba esmalt TigerSync",
   "pen_pal_other_sync_off": "TigerSync pole sellel inimesel sisse lülitatud",
   "pen_pal_refuse": "Keeldu",

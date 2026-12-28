@@ -992,6 +992,8 @@
     "pen_pal_end_message": "तुम्ही दोघे आता एकमेकांची वर्ग वेळापत्रके पाहू शकणार नाही.",
     "pen_pal_invite": "आमंत्रित करा",
     "pen_pal_limit": "तुम्ही 50 पत्रमित्रांची मर्यादा गाठली आहे",
+    "pen_pal_list_empty": "अद्याप कोणीही पत्रमित्र नाही",
+    "pen_pal_list_title": "पत्रमित्रांची यादी",
     "pen_pal_needs_sync": "आधी TigerSync चालू करा",
     "pen_pal_other_sync_off": "त्यांनी TigerSync चालू केलेले नाही",
     "pen_pal_refuse": "नाकारा",

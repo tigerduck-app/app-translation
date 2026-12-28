@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Artık birbirinizin ders programını göremeyeceksiniz.",
   "pen_pal_invite": "Davet et",
   "pen_pal_limit": "50 mektup arkadaşı sınırına ulaştınız",
+  "pen_pal_list_empty": "Henüz mektup arkadaşı yok",
+  "pen_pal_list_title": "Mektup arkadaşları",
   "pen_pal_needs_sync": "Önce TigerSync özelliğini açın",
   "pen_pal_other_sync_off": "Karşı taraf TigerSync özelliğini açmamış",
   "pen_pal_refuse": "Reddet",

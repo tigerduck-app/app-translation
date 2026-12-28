@@ -995,6 +995,8 @@
   "pen_pal_end_message": "Δεν θα βλέπετε πλέον ο ένας το πρόγραμμα του άλλου.",
   "pen_pal_invite": "Πρόσκληση",
   "pen_pal_limit": "Φτάσατε το όριο των 50 φίλων δι’ αλληλογραφίας",
+  "pen_pal_list_empty": "Δεν υπάρχουν ακόμη φίλοι δι’ αλληλογραφίας",
+  "pen_pal_list_title": "Φίλοι δι’ αλληλογραφίας",
   "pen_pal_needs_sync": "Ενεργοποιήστε πρώτα το TigerSync",
   "pen_pal_other_sync_off": "Το άλλο άτομο δεν έχει ενεργοποιήσει το TigerSync",
   "pen_pal_refuse": "Απόρριψη",
