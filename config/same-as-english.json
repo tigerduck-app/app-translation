@@ -604,6 +604,7 @@
   {
     "reason": "Notifications is the French word",
     "keys": [
+      "shared.inbox_title",
       "shared.settings_section_notifications"
     ],
     "locales": ["fr"]
