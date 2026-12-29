@@ -485,7 +485,14 @@
     "keys": [
       "shared.school_mail_bcc"
     ],
-    "locales": ["bg", "bn", "da", "de", "et", "fil", "gu", "hi", "hr", "id", "is", "ja", "kk", "kn", "lt", "lv", "ml", "mr", "ms", "nl", "no", "pa", "ro", "sl", "sr", "sv", "ta", "te", "th", "tr", "vi"]
+    "locales": ["bg", "bn", "da", "de", "et", "fil", "gu", "hi", "hr", "id", "is", "ja", "kk", "kn", "lt", "lv", "ml", "mr", "ms", "nl", "no", "pa", "ro", "sl", "sr", "sv", "ta", "te", "th", "tr", "vi", "yue-HK", "zh-Hant"]
+  },
+  {
+    "reason": "Edit is the word iOS and Android use in Indonesian and Malay",
+    "keys": [
+      "shared.school_mail_edit_recipient"
+    ],
+    "locales": ["id", "ms"]
   },
   {
     "reason": "Message is the French word",
@@ -499,7 +506,7 @@
     "keys": [
       "shared.school_mail_cc"
     ],
-    "locales": ["bg", "bn", "ca", "da", "de", "es", "et", "fil", "fr", "gu", "hi", "hr", "id", "is", "it", "ja", "kk", "kn", "lt", "lv", "ml", "mr", "ms", "nl", "no", "pa", "pt-BR", "pt-PT", "ro", "sl", "sr", "sv", "ta", "te", "th", "tr", "vi"]
+    "locales": ["bg", "bn", "ca", "da", "de", "es", "et", "fil", "fr", "gu", "hi", "hr", "id", "is", "it", "ja", "kk", "kn", "lt", "lv", "ml", "mr", "ms", "nl", "no", "pa", "pt-BR", "pt-PT", "ro", "sl", "sr", "sv", "ta", "te", "th", "tr", "vi", "yue-HK", "zh-Hant"]
   },
   {
     "reason": "Cc is the mail header's own name, which mail apps leave as it is in these languages",
