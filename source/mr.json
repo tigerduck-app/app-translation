@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "उद्या %1$s",
     "widget_until_time": "%1$s पर्यंत",
     "widget_week_light_desc": "या आठवड्याचे संपूर्ण वेळापत्रक. थीम ॲप सेटिंगनुसार.",
-    "widget_week_light_label": "वेळापत्रक (आठवडा)"
+    "widget_week_light_label": "वेळापत्रक (आठवडा)",
+    "school_mail_discard_changes": "बदल सोडून द्या"
   },
   "android": {
     "a11y_color_picker_brightness": "उजळपणा",

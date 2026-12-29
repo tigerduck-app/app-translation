@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Til: %1$@",
   "school_mail_discard": "Henda",
+  "school_mail_discard_changes": "Henda breytingum",
   "school_mail_edit_recipient": "Breyta",
   "school_mail_empty_message": "Ekkert er í þessari möppu.",
   "school_mail_empty_subject_title": "Senda án efnis?",

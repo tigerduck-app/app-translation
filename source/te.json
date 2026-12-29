@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "రేపు %1$s",
     "widget_until_time": "%1$s వరకు",
     "widget_week_light_desc": "ఈ వారం మొత్తం షెడ్యూల్. థీమ్ యాప్ సెట్టింగ్‌ను అనుసరిస్తుంది.",
-    "widget_week_light_label": "షెడ్యూల్ (వారం)"
+    "widget_week_light_label": "షెడ్యూల్ (వారం)",
+    "school_mail_discard_changes": "మార్పులను వదిలివేయండి"
   },
   "android": {
     "a11y_color_picker_brightness": "ప్రకాశం",

@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "I morgen %1$s",
     "widget_until_time": "Indtil %1$s",
     "widget_week_light_desc": "Fuldt skema for denne uge. Tema følger app-indstilling.",
-    "widget_week_light_label": "Skema (uge)"
+    "widget_week_light_label": "Skema (uge)",
+    "school_mail_discard_changes": "Kassér ændringer"
   },
   "android": {
     "a11y_color_picker_brightness": "Lysstyrke",

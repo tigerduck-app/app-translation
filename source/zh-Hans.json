@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "明天 %1$s",
     "widget_until_time": "至 %1$s",
     "widget_week_light_desc": "本周完整课表，主题跟随 App 设置",
-    "widget_week_light_label": "课表 周视图"
+    "widget_week_light_label": "课表 周视图",
+    "school_mail_discard_changes": "放弃更改"
   },
   "android": {
     "a11y_color_picker_brightness": "亮度",

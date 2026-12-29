@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "ನಾಳೆ %1$s",
     "widget_until_time": "%1$s ವರೆಗೆ",
     "widget_week_light_desc": "ಈ ವಾರದ ಸಂಪೂರ್ಣ ವೇಳಾಪಟ್ಟಿ. ಥೀಮ್ ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್ ಅನುಸರಿಸುತ್ತದೆ.",
-    "widget_week_light_label": "ವೇಳಾಪಟ್ಟಿ (ವಾರ)"
+    "widget_week_light_label": "ವೇಳಾಪಟ್ಟಿ (ವಾರ)",
+    "school_mail_discard_changes": "ಬದಲಾವಣೆಗಳನ್ನು ತ್ಯಜಿಸಿ"
   },
   "android": {
     "a11y_color_picker_brightness": "ಪ್ರಕಾಶ",

@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "നാളെ %1$s",
     "widget_until_time": "%1$s വരെ",
     "widget_week_light_desc": "ഈ ആഴ്ചത്തെ പൂർണ്ണ ഷെഡ്യൂൾ. തീം ആപ്പ് ക്രമീകരണം പിന്തുടരുന്നു.",
-    "widget_week_light_label": "ഷെഡ്യൂൾ (ആഴ്ച)"
+    "widget_week_light_label": "ഷെഡ്യൂൾ (ആഴ്ച)",
+    "school_mail_discard_changes": "മാറ്റങ്ങൾ ഉപേക്ഷിക്കുക"
   },
   "android": {
     "a11y_color_picker_brightness": "തെളിച്ചം",

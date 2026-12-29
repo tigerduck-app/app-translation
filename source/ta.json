@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "நாளை %1$s",
     "widget_until_time": "%1$s வரை",
     "widget_week_light_desc": "இந்த வாரத்தின் முழு நேர அட்டவணை. தீம் App அமைப்பைப் பின்பற்றும்.",
-    "widget_week_light_label": "நேர அட்டவணை (வாரம்)"
+    "widget_week_light_label": "நேர அட்டவணை (வாரம்)",
+    "school_mail_discard_changes": "மாற்றங்களைக் கைவிடு"
   },
   "android": {
     "a11y_color_picker_brightness": "ஒளிர்வு",

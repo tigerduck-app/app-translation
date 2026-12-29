@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Amanhã %1$s",
     "widget_until_time": "Até %1$s",
     "widget_week_light_desc": "Grade horária completa desta semana. O tema segue a configuração do app.",
-    "widget_week_light_label": "Grade horária (Semana)"
+    "widget_week_light_label": "Grade horária (Semana)",
+    "school_mail_discard_changes": "Descartar alterações"
   },
   "android": {
     "a11y_color_picker_brightness": "Brilho",

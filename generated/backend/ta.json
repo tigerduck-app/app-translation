@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "பெறுநர்: %1$@",
   "school_mail_discard": "கைவிடு",
+  "school_mail_discard_changes": "மாற்றங்களைக் கைவிடு",
   "school_mail_edit_recipient": "திருத்து",
   "school_mail_empty_message": "இந்த கோப்புறையில் எதுவும் இல்லை.",
   "school_mail_empty_subject_title": "பொருள் இல்லாமல் அனுப்பவா?",

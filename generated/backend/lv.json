@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Kam: %1$@",
   "school_mail_discard": "Atmest",
+  "school_mail_discard_changes": "Atmest izmaiņas",
   "school_mail_edit_recipient": "Rediģēt",
   "school_mail_empty_message": "Šajā mapē nekā nav.",
   "school_mail_empty_subject_title": "Vai sūtīt bez tēmas?",

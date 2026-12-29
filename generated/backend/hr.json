@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Prima: %1$@",
   "school_mail_discard": "Odbaci",
+  "school_mail_discard_changes": "Odbaci promjene",
   "school_mail_edit_recipient": "Uredi",
   "school_mail_empty_message": "U ovoj mapi nema ničega.",
   "school_mail_empty_subject_title": "Poslati bez predmeta?",

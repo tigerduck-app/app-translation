@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Til: %1$@",
   "school_mail_discard": "Forkast",
+  "school_mail_discard_changes": "Forkast endringer",
   "school_mail_edit_recipient": "Rediger",
   "school_mail_empty_message": "Denne mappen er tom.",
   "school_mail_empty_subject_title": "Sende uten emne?",

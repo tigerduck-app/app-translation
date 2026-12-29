@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Till: %1$@",
   "school_mail_discard": "Förkasta",
+  "school_mail_discard_changes": "Förkasta ändringar",
   "school_mail_edit_recipient": "Redigera",
   "school_mail_empty_message": "Den här mappen är tom.",
   "school_mail_empty_subject_title": "Vill du skicka utan ämne?",

@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "प्रति: %1$@",
   "school_mail_discard": "सोडून द्या",
+  "school_mail_discard_changes": "बदल सोडून द्या",
   "school_mail_edit_recipient": "संपादित करा",
   "school_mail_empty_message": "या फोल्डरमध्ये काही नाही.",
   "school_mail_empty_subject_title": "विषयाशिवाय पाठवायचे?",

@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "స్వీకర్త: %1$@",
   "school_mail_discard": "వదిలివేయండి",
+  "school_mail_discard_changes": "మార్పులను వదిలివేయండి",
   "school_mail_edit_recipient": "సవరించండి",
   "school_mail_empty_message": "ఈ ఫోల్డర్‌లో ఏమీ లేదు.",
   "school_mail_empty_subject_title": "విషయం లేకుండా పంపాలా?",

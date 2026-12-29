@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Kopio: %1$@",
   "school_mail_details_to": "Vastaanottaja: %1$@",
   "school_mail_discard": "Hylkää",
+  "school_mail_discard_changes": "Hylkää muutokset",
   "school_mail_edit_recipient": "Muokkaa",
   "school_mail_empty_message": "Tässä kansiossa ei ole mitään.",
   "school_mail_empty_subject_title": "Lähetetäänkö ilman aihetta?",

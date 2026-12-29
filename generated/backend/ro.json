@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Către: %1$@",
   "school_mail_discard": "Renunță",
+  "school_mail_discard_changes": "Renunță la modificări",
   "school_mail_edit_recipient": "Editează",
   "school_mail_empty_message": "Nu există nimic în acest folder.",
   "school_mail_empty_subject_title": "Trimiți fără subiect?",

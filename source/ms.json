@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Esok %1$s",
     "widget_until_time": "Hingga %1$s",
     "widget_week_light_desc": "Jadual penuh minggu ini. Tema mengikut tetapan aplikasi.",
-    "widget_week_light_label": "Jadual (Minggu)"
+    "widget_week_light_label": "Jadual (Minggu)",
+    "school_mail_discard_changes": "Buang perubahan"
   },
   "android": {
     "a11y_color_picker_brightness": "Kecerahan",

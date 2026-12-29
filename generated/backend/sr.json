@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Прима: %1$@",
   "school_mail_discard": "Одбаци",
+  "school_mail_discard_changes": "Одбаци измене",
   "school_mail_edit_recipient": "Уреди",
   "school_mail_empty_message": "У овој фасцикли нема ничега.",
   "school_mail_empty_subject_title": "Послати без теме?",

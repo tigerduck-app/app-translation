@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Копия: %1$@",
   "school_mail_details_to": "Кому: %1$@",
   "school_mail_discard": "Не сохранять",
+  "school_mail_discard_changes": "Отменить изменения",
   "school_mail_edit_recipient": "Изменить",
   "school_mail_empty_message": "В этой папке пусто.",
   "school_mail_empty_subject_title": "Отправить без темы?",

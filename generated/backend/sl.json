@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Komu: %1$@",
   "school_mail_discard": "Zavrzi",
+  "school_mail_discard_changes": "Zavrzi spremembe",
   "school_mail_edit_recipient": "Uredi",
   "school_mail_empty_message": "V tej mapi ni ničesar.",
   "school_mail_empty_subject_title": "Želite poslati brez zadeve?",

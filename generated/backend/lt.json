@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Kam: %1$@",
   "school_mail_discard": "Atmesti",
+  "school_mail_discard_changes": "Atmesti pakeitimus",
   "school_mail_edit_recipient": "Redaguoti",
   "school_mail_empty_message": "Šiame aplanke nieko nėra.",
   "school_mail_empty_subject_title": "Siųsti be temos?",

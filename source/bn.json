@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "আগামীকাল %1$s",
     "widget_until_time": "%1$s পর্যন্ত",
     "widget_week_light_desc": "এই সপ্তাহের সম্পূর্ণ সময়সূচি। থিম অ্যাপ সেটিং অনুসরণ করে।",
-    "widget_week_light_label": "সময়সূচি (সপ্তাহ)"
+    "widget_week_light_label": "সময়সূচি (সপ্তাহ)",
+    "school_mail_discard_changes": "পরিবর্তন বাতিল করুন"
   },
   "android": {
     "a11y_color_picker_brightness": "উজ্জ্বলতা",

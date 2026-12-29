@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "내일 %1$s",
     "widget_until_time": "%1$s까지",
     "widget_week_light_desc": "이번 주 전체 시간표. 테마는 앱 설정을 따릅니다.",
-    "widget_week_light_label": "시간표 (주간)"
+    "widget_week_light_label": "시간표 (주간)",
+    "school_mail_discard_changes": "변경 사항 폐기"
   },
   "android": {
     "a11y_color_picker_brightness": "밝기",

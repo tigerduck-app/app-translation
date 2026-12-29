@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc：%1$@",
   "school_mail_details_to": "宛先：%1$@",
   "school_mail_discard": "破棄",
+  "school_mail_discard_changes": "変更を破棄",
   "school_mail_edit_recipient": "編集",
   "school_mail_empty_message": "このフォルダには何もありません。",
   "school_mail_empty_subject_title": "件名なしで送信しますか？",

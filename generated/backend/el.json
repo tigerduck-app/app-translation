@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Κοιν.: %1$@",
   "school_mail_details_to": "Προς: %1$@",
   "school_mail_discard": "Απόρριψη",
+  "school_mail_discard_changes": "Απόρριψη αλλαγών",
   "school_mail_edit_recipient": "Επεξεργασία",
   "school_mail_empty_message": "Δεν υπάρχει τίποτα σε αυτόν τον φάκελο.",
   "school_mail_empty_subject_title": "Αποστολή χωρίς θέμα;",

@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "ਕੱਲ੍ਹ %1$s",
     "widget_until_time": "%1$s ਤੱਕ",
     "widget_week_light_desc": "ਇਸ ਹਫ਼ਤੇ ਦੀ ਪੂਰੀ ਸਮਾਂ-ਸਾਰਣੀ। ਥੀਮ ਐਪ ਸੈਟਿੰਗ ਮੁਤਾਬਕ ਹੈ।",
-    "widget_week_light_label": "ਸਮਾਂ-ਸਾਰਣੀ (ਹਫ਼ਤਾ)"
+    "widget_week_light_label": "ਸਮਾਂ-ਸਾਰਣੀ (ਹਫ਼ਤਾ)",
+    "school_mail_discard_changes": "ਤਬਦੀਲੀਆਂ ਰੱਦ ਕਰੋ"
   },
   "android": {
     "a11y_color_picker_brightness": "ਚਮਕ",

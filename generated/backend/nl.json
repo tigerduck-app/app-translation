@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Aan: %1$@",
   "school_mail_discard": "Verwerpen",
+  "school_mail_discard_changes": "Wijzigingen verwerpen",
   "school_mail_edit_recipient": "Bewerken",
   "school_mail_empty_message": "Deze map is leeg.",
   "school_mail_empty_subject_title": "Zonder onderwerp verzenden?",

@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "抄送：%1$@",
   "school_mail_details_to": "收件人：%1$@",
   "school_mail_discard": "舍弃",
+  "school_mail_discard_changes": "放弃更改",
   "school_mail_edit_recipient": "编辑",
   "school_mail_empty_message": "这个文件夹是空的。",
   "school_mail_empty_subject_title": "没有主题，仍要发送吗？",

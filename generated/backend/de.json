@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "An: %1$@",
   "school_mail_discard": "Verwerfen",
+  "school_mail_discard_changes": "Änderungen verwerfen",
   "school_mail_edit_recipient": "Bearbeiten",
   "school_mail_empty_message": "Dieser Ordner ist leer.",
   "school_mail_empty_subject_title": "Ohne Betreff senden?",

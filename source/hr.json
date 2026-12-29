@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Sutra %1$s",
     "widget_until_time": "Do %1$s",
     "widget_week_light_desc": "Potpuni raspored za ovaj tjedan. Tema prati postavku aplikacije.",
-    "widget_week_light_label": "Raspored (tjedan)"
+    "widget_week_light_label": "Raspored (tjedan)",
+    "school_mail_discard_changes": "Odbaci promjene"
   },
   "android": {
     "a11y_color_picker_brightness": "Svjetlina",

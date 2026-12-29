@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "明日 %1$s",
     "widget_until_time": "%1$s まで",
     "widget_week_light_desc": "今週の時間割全体。テーマはアプリの設定に従います。",
-    "widget_week_light_label": "時間割（週）"
+    "widget_week_light_label": "時間割（週）",
+    "school_mail_discard_changes": "変更を破棄"
   },
   "android": {
     "a11y_color_picker_brightness": "明るさ",

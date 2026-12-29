@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "कल %1$s",
     "widget_until_time": "%1$s तक",
     "widget_week_light_desc": "इस सप्ताह की पूरी समय सारणी। थीम ऐप सेटिंग का अनुसरण करती है।",
-    "widget_week_light_label": "समय सारणी (सप्ताह)"
+    "widget_week_light_label": "समय सारणी (सप्ताह)",
+    "school_mail_discard_changes": "बदलाव छोड़ें"
   },
   "android": {
     "a11y_color_picker_brightness": "चमक",

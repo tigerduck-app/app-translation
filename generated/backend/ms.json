@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Kepada: %1$@",
   "school_mail_discard": "Abaikan",
+  "school_mail_discard_changes": "Buang perubahan",
   "school_mail_edit_recipient": "Edit",
   "school_mail_empty_message": "Tiada apa-apa dalam folder ini.",
   "school_mail_empty_subject_title": "Hantar tanpa subjek?",

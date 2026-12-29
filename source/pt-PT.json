@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Amanhã %1$s",
     "widget_until_time": "Até %1$s",
     "widget_week_light_desc": "Horário completo desta semana. O tema segue a definição da aplicação.",
-    "widget_week_light_label": "Horário (Semana)"
+    "widget_week_light_label": "Horário (Semana)",
+    "school_mail_discard_changes": "Descartar alterações"
   },
   "android": {
     "a11y_color_picker_brightness": "Brilho",

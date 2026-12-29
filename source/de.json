@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Morgen %1$s",
     "widget_until_time": "Bis %1$s",
     "widget_week_light_desc": "Vollständiger Stundenplan dieser Woche. Das Design folgt der App-Einstellung.",
-    "widget_week_light_label": "Stundenplan (Woche)"
+    "widget_week_light_label": "Stundenplan (Woche)",
+    "school_mail_discard_changes": "Änderungen verwerfen"
   },
   "android": {
     "a11y_color_picker_brightness": "Helligkeit",

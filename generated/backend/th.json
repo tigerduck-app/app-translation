@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "ถึง: %1$@",
   "school_mail_discard": "ละทิ้ง",
+  "school_mail_discard_changes": "ละทิ้งการเปลี่ยนแปลง",
   "school_mail_edit_recipient": "แก้ไข",
   "school_mail_empty_message": "ไม่มีอะไรในโฟลเดอร์นี้",
   "school_mail_empty_subject_title": "ส่งโดยไม่มีหัวเรื่องหรือไม่",

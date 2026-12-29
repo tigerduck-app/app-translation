@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "To: %1$@",
   "school_mail_discard": "Discard",
+  "school_mail_discard_changes": "Discard changes",
   "school_mail_edit_recipient": "Edit",
   "school_mail_empty_message": "Nothing in this folder.",
   "school_mail_empty_subject_title": "Send without a subject?",

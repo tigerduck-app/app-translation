@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Imorgon %1$s",
     "widget_until_time": "Till %1$s",
     "widget_week_light_desc": "Fullständigt schema för den här veckan. Tema följer appinställning.",
-    "widget_week_light_label": "Schema (Vecka)"
+    "widget_week_light_label": "Schema (Vecka)",
+    "school_mail_discard_changes": "Förkasta ändringar"
   },
   "android": {
     "a11y_color_picker_brightness": "Ljusstyrka",

@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Kópia: %1$@",
   "school_mail_details_to": "Komu: %1$@",
   "school_mail_discard": "Neukladať",
+  "school_mail_discard_changes": "Zahodiť zmeny",
   "school_mail_edit_recipient": "Upraviť",
   "school_mail_empty_message": "V priečinku nič nie je.",
   "school_mail_empty_subject_title": "Odoslať bez predmetu?",

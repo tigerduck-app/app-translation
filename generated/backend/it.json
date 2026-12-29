@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "A: %1$@",
   "school_mail_discard": "Scarta",
+  "school_mail_discard_changes": "Scarta modifiche",
   "school_mail_edit_recipient": "Modifica",
   "school_mail_empty_message": "Questa cartella è vuota.",
   "school_mail_empty_subject_title": "Inviare senza oggetto?",

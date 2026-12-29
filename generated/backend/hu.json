@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Másolat: %1$@",
   "school_mail_details_to": "Címzett: %1$@",
   "school_mail_discard": "Elvetés",
+  "school_mail_discard_changes": "Módosítások elvetése",
   "school_mail_edit_recipient": "Szerkesztés",
   "school_mail_empty_message": "Ebben a mappában nincs semmi.",
   "school_mail_empty_subject_title": "Elküldi tárgy nélkül?",

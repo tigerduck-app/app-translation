@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc：%1$@",
   "school_mail_details_to": "收件者：%1$@",
   "school_mail_discard": "捨棄",
+  "school_mail_discard_changes": "捨棄變更",
   "school_mail_edit_recipient": "編輯",
   "school_mail_empty_message": "這個資料夾是空的。",
   "school_mail_empty_subject_title": "沒有主旨，仍要傳送嗎？",

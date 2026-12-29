@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Копія: %1$@",
   "school_mail_details_to": "Кому: %1$@",
   "school_mail_discard": "Не зберігати",
+  "school_mail_discard_changes": "Скасувати зміни",
   "school_mail_edit_recipient": "Редагувати",
   "school_mail_empty_message": "У цій теці порожньо.",
   "school_mail_empty_subject_title": "Надіслати без теми?",

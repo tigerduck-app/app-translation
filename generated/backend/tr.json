@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Kime: %1$@",
   "school_mail_discard": "Vazgeç",
+  "school_mail_discard_changes": "Değişikliklerden vazgeç",
   "school_mail_edit_recipient": "Düzenle",
   "school_mail_empty_message": "Bu klasörde hiçbir şey yok.",
   "school_mail_empty_subject_title": "Konu olmadan gönderilsin mi?",

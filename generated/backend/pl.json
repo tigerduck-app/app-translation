@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "DW: %1$@",
   "school_mail_details_to": "Do: %1$@",
   "school_mail_discard": "Nie zapisuj",
+  "school_mail_discard_changes": "Odrzuć zmiany",
   "school_mail_edit_recipient": "Edytuj",
   "school_mail_empty_message": "W tym folderze nic nie ma.",
   "school_mail_empty_subject_title": "Wysłać bez tematu?",

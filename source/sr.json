@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Сутра %1$s",
     "widget_until_time": "До %1$s",
     "widget_week_light_desc": "Комплетан распоред за ову недељу. Тема прати поставке апликације.",
-    "widget_week_light_label": "Распоред (недеља)"
+    "widget_week_light_label": "Распоред (недеља)",
+    "school_mail_discard_changes": "Одбаци измене"
   },
   "android": {
     "a11y_color_picker_brightness": "Осветљеност",

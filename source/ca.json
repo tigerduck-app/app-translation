@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Demà %1$s",
     "widget_until_time": "Fins a %1$s",
     "widget_week_light_desc": "Horari de classes complet per a aquesta setmana. El tema segueix la configuració de l'aplicació.",
-    "widget_week_light_label": "Horari (setmana)"
+    "widget_week_light_label": "Horari (setmana)",
+    "school_mail_discard_changes": "Descarta els canvis"
   },
   "android": {
     "a11y_color_picker_brightness": "Brillantor",

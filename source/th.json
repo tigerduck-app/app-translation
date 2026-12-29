@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "พรุ่งนี้ %1$s",
     "widget_until_time": "ถึง %1$s",
     "widget_week_light_desc": "ตารางเรียนเต็มของสัปดาห์นี้ ธีมเป็นไปตามการตั้งค่าแอป",
-    "widget_week_light_label": "ตารางเรียน (สัปดาห์)"
+    "widget_week_light_label": "ตารางเรียน (สัปดาห์)",
+    "school_mail_discard_changes": "ละทิ้งการเปลี่ยนแปลง"
   },
   "android": {
     "a11y_color_picker_brightness": "ความสว่าง",

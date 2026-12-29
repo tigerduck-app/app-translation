@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Đến: %1$@",
   "school_mail_discard": "Hủy bỏ",
+  "school_mail_discard_changes": "Hủy bỏ thay đổi",
   "school_mail_edit_recipient": "Sửa",
   "school_mail_empty_message": "Không có gì trong thư mục này.",
   "school_mail_empty_subject_title": "Gửi mà không có chủ đề?",

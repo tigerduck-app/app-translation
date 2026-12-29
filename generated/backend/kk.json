@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Кімге: %1$@",
   "school_mail_discard": "Бас тарту",
+  "school_mail_discard_changes": "Өзгерістерден бас тарту",
   "school_mail_edit_recipient": "Өңдеу",
   "school_mail_empty_message": "Бұл қалтада ештеңе жоқ.",
   "school_mail_empty_subject_title": "Тақырыпсыз жіберу керек пе?",

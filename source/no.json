@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "I morgen %1$s",
     "widget_until_time": "Til %1$s",
     "widget_week_light_desc": "Full timeplan for denne uken. Tema følger appinnstillingen.",
-    "widget_week_light_label": "Timeplan (uke)"
+    "widget_week_light_label": "Timeplan (uke)",
+    "school_mail_discard_changes": "Forkast endringer"
   },
   "android": {
     "a11y_color_picker_brightness": "Lysstyrke",

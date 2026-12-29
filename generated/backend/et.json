@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Kellele: %1$@",
   "school_mail_discard": "Loobu",
+  "school_mail_discard_changes": "Loobu muudatustest",
   "school_mail_edit_recipient": "Muuda",
   "school_mail_empty_message": "Selles kaustas pole midagi.",
   "school_mail_empty_subject_title": "Kas saata ilma teemata?",

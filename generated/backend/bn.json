@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "প্রতি: %1$@",
   "school_mail_discard": "বাতিল করুন",
+  "school_mail_discard_changes": "পরিবর্তন বাতিল করুন",
   "school_mail_edit_recipient": "সম্পাদনা করুন",
   "school_mail_empty_message": "এই ফোল্ডারে কিছু নেই।",
   "school_mail_empty_subject_title": "বিষয় ছাড়াই পাঠাবেন?",

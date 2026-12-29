@@ -1589,7 +1589,8 @@
     "widget_tomorrow_time": "Bukas %1$s",
     "widget_until_time": "Hanggang %1$s",
     "widget_week_light_desc": "Kumpletong iskedyul para sa linggong ito. Sumusunod ang tema sa setting ng app.",
-    "widget_week_light_label": "Iskedyul (Linggo)"
+    "widget_week_light_label": "Iskedyul (Linggo)",
+    "school_mail_discard_changes": "Itapon ang mga pagbabago"
   },
   "android": {
     "a11y_color_picker_brightness": "Liwanag",

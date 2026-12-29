@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "참조: %1$@",
   "school_mail_details_to": "받는사람: %1$@",
   "school_mail_discard": "폐기",
+  "school_mail_discard_changes": "변경 사항 폐기",
   "school_mail_edit_recipient": "편집",
   "school_mail_empty_message": "이 폴더에는 아무것도 없습니다.",
   "school_mail_empty_subject_title": "제목 없이 보낼까요?",

@@ -1061,6 +1061,7 @@
   "school_mail_details_cc": "Cc: %1$@",
   "school_mail_details_to": "Per a: %1$@",
   "school_mail_discard": "Descarta",
+  "school_mail_discard_changes": "Descarta els canvis",
   "school_mail_edit_recipient": "Edita",
   "school_mail_empty_message": "No hi ha res en aquesta carpeta.",
   "school_mail_empty_subject_title": "Vols enviar-lo sense assumpte?",
