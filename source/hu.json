@@ -1590,7 +1590,7 @@
     "watch_just_now": "Épp most",
     "watch_last_synced_never": "Még soha nem szinkronizálva",
     "watch_last_synced_relative": "Utolsó szinkronizálás %1$s",
-    "watch_next": "KÖVETKEZŐ",
+    "watch_next": "Következő",
     "watch_next_label": "Következő: %1$s · %2$s",
     "watch_no_courses_synced": "Nincsenek szinkronizált kurzusok.",
     "watch_no_upcoming_classes": "Nincsenek közelgő órák.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "A platform korlátai miatt ennek kikapcsolása letiltja a Live Activity funkciót és a házi feladat határidő emlékeztetőket is.",
     "update_available_message": "Új verzió (%1$@) érhető el az App Store-ban. Szeretnéd most frissíteni?",
-    "update_check_failed_message": "Az App Store nem érhető el. Próbáld újra később."
+    "update_check_failed_message": "Az App Store nem érhető el. Próbáld újra később.",
+    "watch_in_class": "Órán",
+    "watch_no_classes": "Nincs óra",
+    "watch_not_signed_in": "Nincs bejelentkezve",
+    "watch_not_synced": "Nincs szinkronizálva"
   },
   "backend": {
     "notification_reauth_required_body": "A Moodle-kapcsolat lejárt. Nyissa meg a TigerDuck alkalmazást, és jelentkezzen be újra a szinkronizálás folytatásához.",

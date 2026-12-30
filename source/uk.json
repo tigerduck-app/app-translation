@@ -1590,7 +1590,7 @@
     "watch_just_now": "Щойно",
     "watch_last_synced_never": "Ніколи не синхронізувалося",
     "watch_last_synced_relative": "Остання синхронізація %1$s",
-    "watch_next": "ДАЛІ",
+    "watch_next": "Далі",
     "watch_next_label": "Далі: %1$s · %2$s",
     "watch_no_courses_synced": "Немає синхронізованих курсів.",
     "watch_no_upcoming_classes": "Немає майбутніх занять.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Через обмеження платформи вимкнення цього параметра також вимикає Live Activity та нагадування про дедлайн завдань.",
     "update_available_message": "В App Store доступна нова версія (%1$@). Бажаєте оновити зараз?",
-    "update_check_failed_message": "Не вдалося підключитися до App Store. Спробуйте пізніше."
+    "update_check_failed_message": "Не вдалося підключитися до App Store. Спробуйте пізніше.",
+    "watch_in_class": "На занятті",
+    "watch_no_classes": "Занять немає",
+    "watch_not_signed_in": "Не виконано вхід",
+    "watch_not_synced": "Не синхронізовано"
   },
   "backend": {
     "notification_reauth_required_body": "Термін дії підключення до Moodle минув. Відкрийте TigerDuck і увійдіть знову, щоб відновити синхронізацію.",

@@ -1590,7 +1590,7 @@
     "watch_just_now": "Vừa xong",
     "watch_last_synced_never": "Chưa bao giờ đồng bộ",
     "watch_last_synced_relative": "Đồng bộ lần cuối %1$s",
-    "watch_next": "TIẾP",
+    "watch_next": "Tiếp",
     "watch_next_label": "Tiếp theo: %1$s · %2$s",
     "watch_no_courses_synced": "Chưa có khóa học nào được đồng bộ.",
     "watch_no_upcoming_classes": "Không có buổi học sắp tới.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Do giới hạn nền tảng, tắt tính năng này cũng sẽ vô hiệu hoá Live Activity và nhắc bài tập sắp đến hạn.",
     "update_available_message": "Phiên bản mới (%1$@) đã có trên App Store. Bạn có muốn cập nhật ngay không?",
-    "update_check_failed_message": "Không thể kết nối App Store. Vui lòng thử lại sau."
+    "update_check_failed_message": "Không thể kết nối App Store. Vui lòng thử lại sau.",
+    "watch_in_class": "Đang trong lớp",
+    "watch_no_classes": "Không có lớp",
+    "watch_not_signed_in": "Chưa đăng nhập",
+    "watch_not_synced": "Chưa đồng bộ"
   },
   "backend": {
     "notification_reauth_required_body": "Kết nối với Moodle đã hết hạn. Mở TigerDuck và đăng nhập lại để tiếp tục đồng bộ.",

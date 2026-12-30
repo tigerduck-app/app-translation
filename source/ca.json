@@ -1590,7 +1590,7 @@
     "watch_just_now": "Ara mateix",
     "watch_last_synced_never": "Mai sincronitzat",
     "watch_last_synced_relative": "Última sincronització %1$s",
-    "watch_next": "SEGÜENT",
+    "watch_next": "Següent",
     "watch_next_label": "Següent: %1$s · %2$s",
     "watch_no_courses_synced": "No hi ha cursos sincronitzats.",
     "watch_no_upcoming_classes": "No hi ha classes properes.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "A causa de les limitacions de la plataforma, si desactiveu aquesta opció també es desactivaran Live Activity i els recordatoris de venciment de tasques.",
     "update_available_message": "Hi ha una nova versió (%1$@) disponible a l'App Store. Vols actualitzar ara?",
-    "update_check_failed_message": "No s'ha pogut contactar amb l'App Store. Torna-ho a provar més tard."
+    "update_check_failed_message": "No s'ha pogut contactar amb l'App Store. Torna-ho a provar més tard.",
+    "watch_in_class": "En classe",
+    "watch_no_classes": "Cap classe",
+    "watch_not_signed_in": "Sessió no iniciada",
+    "watch_not_synced": "No sincronitzat"
   },
   "backend": {
     "notification_reauth_required_body": "La connexió amb Moodle ha caducat. Obriu TigerDuck i torneu a iniciar la sessió per reprendre la sincronització.",

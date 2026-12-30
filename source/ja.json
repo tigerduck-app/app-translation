@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "プラットフォームの制限により、これをオフにすると Live Activity と課題の期限リマインダーも無効になります。",
     "update_available_message": "App Store に新しいバージョン (%1$@) があります。今すぐ更新しますか？",
-    "update_check_failed_message": "App Store に接続できませんでした。後でもう一度お試しください。"
+    "update_check_failed_message": "App Store に接続できませんでした。後でもう一度お試しください。",
+    "watch_in_class": "授業中",
+    "watch_no_classes": "授業なし",
+    "watch_not_signed_in": "サインインしていません",
+    "watch_not_synced": "未同期"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle との接続の有効期限が切れました。TigerDuck を開いて再度サインインすると同期が再開されます。",

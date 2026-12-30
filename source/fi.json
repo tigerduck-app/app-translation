@@ -1590,7 +1590,7 @@
     "watch_just_now": "Juuri nyt",
     "watch_last_synced_never": "Ei koskaan synkronoitu",
     "watch_last_synced_relative": "Viimeksi synkronoitu %1$s",
-    "watch_next": "SEURAAVA",
+    "watch_next": "Seuraava",
     "watch_next_label": "Seuraava: %1$s · %2$s",
     "watch_no_courses_synced": "Ei synkronoituja kursseja.",
     "watch_no_upcoming_classes": "Ei tulevia tunteja.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Alustan rajoitusten vuoksi tämän kytkeminen pois päältä poistaa käytöstä myös Live Activity -toiminnon ja tehtävän palautusmuistutukset.",
     "update_available_message": "App Storessa on saatavilla uusi versio (%1$@). Haluatko päivittää nyt?",
-    "update_check_failed_message": "App Storeen ei saatu yhteyttä. Yritä myöhemmin uudelleen."
+    "update_check_failed_message": "App Storeen ei saatu yhteyttä. Yritä myöhemmin uudelleen.",
+    "watch_in_class": "Tunnilla",
+    "watch_no_classes": "Ei tunteja",
+    "watch_not_signed_in": "Ei kirjautunut",
+    "watch_not_synced": "Ei synkronoitu"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle-yhteys on vanhentunut. Avaa TigerDuck ja kirjaudu uudelleen sisään, niin synkronointi jatkuu.",

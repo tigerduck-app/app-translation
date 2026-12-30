@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "实时活动",
     "sync_courses_footer_platform_note": "由于平台限制，关闭同步时「实时活动」与「作业到期提醒」功能将不可用。",
     "update_available_message": "App Store 上已有新版本（%1$@），要现在更新吗？",
-    "update_check_failed_message": "无法连接到 App Store，请稍后再试。"
+    "update_check_failed_message": "无法连接到 App Store，请稍后再试。",
+    "watch_in_class": "上课中",
+    "watch_no_classes": "没有课",
+    "watch_not_signed_in": "未登录",
+    "watch_not_synced": "未同步"
   },
   "backend": {
     "notification_reauth_required_body": "与 Moodle 的连接已过期，打开 TigerDuck 重新登录即可恢复同步。",

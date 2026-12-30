@@ -1590,7 +1590,7 @@
     "watch_just_now": "Tikko",
     "watch_last_synced_never": "Nav sinhronizēts",
     "watch_last_synced_relative": "Pēdējoreiz sinhronizēts %1$s",
-    "watch_next": "NĀKAMAIS",
+    "watch_next": "Nākamais",
     "watch_next_label": "Nākamais: %1$s · %2$s",
     "watch_no_courses_synced": "Nav sinhronizētu kursu.",
     "watch_no_upcoming_classes": "Tuvāko nodarbību nav.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Platformas ierobežojumu dēļ šī izslēgšana atspējo arī Live Activity un uzdevumu termiņa atgādinājumus.",
     "update_available_message": "App Store ir pieejama jauna versija (%1$@). Vai vēlaties atjaunināt tagad?",
-    "update_check_failed_message": "Neizdevās sasniegt App Store. Mēģiniet vēlāk."
+    "update_check_failed_message": "Neizdevās sasniegt App Store. Mēģiniet vēlāk.",
+    "watch_in_class": "Nodarbībā",
+    "watch_no_classes": "Nodarbību nav",
+    "watch_not_signed_in": "Nav pieteicies",
+    "watch_not_synced": "Nav sinhronizēts"
   },
   "backend": {
     "notification_reauth_required_body": "Savienojuma ar Moodle derīguma termiņš ir beidzies. Atveriet TigerDuck un piesakieties vēlreiz, lai sinhronizācija atsāktos.",

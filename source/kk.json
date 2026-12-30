@@ -1590,7 +1590,7 @@
     "watch_just_now": "Жаңа ғана",
     "watch_last_synced_never": "Ешқашан синхрондалмаған",
     "watch_last_synced_relative": "Соңғы синхрондау: %1$s",
-    "watch_next": "КЕЛЕСІ",
+    "watch_next": "Келесі",
     "watch_next_label": "Келесі: %1$s · %2$s",
     "watch_no_courses_synced": "Синхрондалған курстар жоқ.",
     "watch_no_upcoming_classes": "Алдағы сабақтар жоқ.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Платформа шектеулеріне байланысты, мұны өшіру Live Activity мен тапсырма мерзімі туралы еске салуларды да өшіреді.",
     "update_available_message": "App Store дүкенінде жаңа нұсқа (%1$@) қол жетімді. Қазір жаңартқыңыз келе ме?",
-    "update_check_failed_message": "App Store дүкеніне қосылу мүмкін болмады. Кейінірек қайталаңыз."
+    "update_check_failed_message": "App Store дүкеніне қосылу мүмкін болмады. Кейінірек қайталаңыз.",
+    "watch_in_class": "Сабақта",
+    "watch_no_classes": "Сабақ жоқ",
+    "watch_not_signed_in": "Кіру жасалмаған",
+    "watch_not_synced": "Синхрондалмаған"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle байланысының мерзімі аяқталды. Синхрондауды жалғастыру үшін TigerDuck қолданбасын ашып, қайта кіріңіз.",

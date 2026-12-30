@@ -1590,7 +1590,7 @@
     "watch_just_now": "Baru sahaja",
     "watch_last_synced_never": "Belum pernah disegerak",
     "watch_last_synced_relative": "Disegerakkan kali terakhir %1$s",
-    "watch_next": "SETERUSNYA",
+    "watch_next": "Seterusnya",
     "watch_next_label": "Seterusnya: %1$s · %2$s",
     "watch_no_courses_synced": "Tiada kursus disegerakkan.",
     "watch_no_upcoming_classes": "Tiada kelas akan datang.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Disebabkan had platform, mematikan ini turut melumpuhkan Live Activity dan peringatan tugasan tamat tempoh.",
     "update_available_message": "Versi baharu (%1$@) tersedia di App Store. Ingin kemas kini sekarang?",
-    "update_check_failed_message": "Tidak dapat menghubungi App Store. Cuba lagi kemudian."
+    "update_check_failed_message": "Tidak dapat menghubungi App Store. Cuba lagi kemudian.",
+    "watch_in_class": "Dalam kelas",
+    "watch_no_classes": "Tiada kelas",
+    "watch_not_signed_in": "Belum log masuk",
+    "watch_not_synced": "Belum disegerak"
   },
   "backend": {
     "notification_reauth_required_body": "Sambungan ke Moodle telah tamat tempoh. Buka TigerDuck dan log masuk semula untuk menyambung semula penyegerakan.",

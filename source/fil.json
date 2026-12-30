@@ -1590,7 +1590,7 @@
     "watch_just_now": "Ngayon lang",
     "watch_last_synced_never": "Hindi pa na-sync",
     "watch_last_synced_relative": "Huling na-sync %1$s",
-    "watch_next": "SUSUNOD",
+    "watch_next": "Susunod",
     "watch_next_label": "Susunod: %1$s · %2$s",
     "watch_no_courses_synced": "Walang naka-sync na kurso.",
     "watch_no_upcoming_classes": "Walang paparating na klase.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Dahil sa mga limitasyon ng platform, ang pag-off nito ay nag-disable din sa Live Activity at sa mga paalala sa takdang-aralin.",
     "update_available_message": "May bagong bersyon (%1$@) na available sa App Store. Gusto mo bang mag-update ngayon?",
-    "update_check_failed_message": "Hindi maabot ang App Store. Subukan muli mamaya."
+    "update_check_failed_message": "Hindi maabot ang App Store. Subukan muli mamaya.",
+    "watch_in_class": "Nasa klase",
+    "watch_no_classes": "Walang klase",
+    "watch_not_signed_in": "Hindi naka-sign in",
+    "watch_not_synced": "Hindi na-sync"
   },
   "backend": {
     "notification_reauth_required_body": "Nag-expire na ang koneksyon sa Moodle. Buksan ang TigerDuck at mag-sign in muli para magpatuloy ang pag-sync.",

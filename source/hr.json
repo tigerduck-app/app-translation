@@ -1590,7 +1590,7 @@
     "watch_just_now": "Upravo sad",
     "watch_last_synced_never": "Nikad sinkronizirano",
     "watch_last_synced_relative": "Posljednja sinkronizacija %1$s",
-    "watch_next": "SLJEDEĆI",
+    "watch_next": "Sljedeći",
     "watch_next_label": "Sljedeće: %1$s · %2$s",
     "watch_no_courses_synced": "Nema sinkroniziranih kolegija.",
     "watch_no_upcoming_classes": "Nema nadolazećih predavanja.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Zbog ograničenja platforme, isključivanje ove opcije ujedno onemogućuje Live Activity i podsjetnike za zadatke.",
     "update_available_message": "Nova verzija (%1$@) dostupna je u App Storeu. Želite li ažurirati sada?",
-    "update_check_failed_message": "Nije moguće dosegnuti App Store. Pokušajte ponovo kasnije."
+    "update_check_failed_message": "Nije moguće dosegnuti App Store. Pokušajte ponovo kasnije.",
+    "watch_in_class": "Na predavanju",
+    "watch_no_classes": "Nema predavanja",
+    "watch_not_signed_in": "Niste prijavljeni",
+    "watch_not_synced": "Nije sinkronizirano"
   },
   "backend": {
     "notification_reauth_required_body": "Veza s uslugom Moodle je istekla. Otvorite TigerDuck i ponovno se prijavite kako bi se sinkronizacija nastavila.",

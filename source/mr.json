@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "प्लॅटफॉर्मच्या मर्यादांमुळे, हे बंद केल्यास Live Activity आणि असाइनमेंट मुदत स्मरणपत्रे देखील अक्षम होतील.",
     "update_available_message": "App Store वर नवीन आवृत्ती (%1$@) उपलब्ध आहे. आत्ता अपडेट करायचे?",
-    "update_check_failed_message": "App Store पर्यंत पोहोचता आले नाही. नंतर पुन्हा प्रयत्न करा."
+    "update_check_failed_message": "App Store पर्यंत पोहोचता आले नाही. नंतर पुन्हा प्रयत्न करा.",
+    "watch_in_class": "वर्ग सुरू आहे",
+    "watch_no_classes": "वर्ग नाहीत",
+    "watch_not_signed_in": "साइन इन केलेले नाही",
+    "watch_not_synced": "सिंक केलेले नाही"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle चे कनेक्शन कालबाह्य झाले आहे. सिंक पुन्हा सुरू करण्यासाठी TigerDuck उघडा आणि पुन्हा साइन इन करा.",

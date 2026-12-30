@@ -1590,7 +1590,7 @@
     "watch_just_now": "Baru saja",
     "watch_last_synced_never": "Belum pernah disinkronkan",
     "watch_last_synced_relative": "Terakhir disinkronkan %1$s",
-    "watch_next": "BERIKUTNYA",
+    "watch_next": "Berikutnya",
     "watch_next_label": "Berikutnya: %1$s · %2$s",
     "watch_no_courses_synced": "Tidak ada mata kuliah tersinkron.",
     "watch_no_upcoming_classes": "Tidak ada kelas mendatang.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Karena keterbatasan platform, menonaktifkan fitur ini juga menonaktifkan Live Activity dan pengingat tenggat tugas.",
     "update_available_message": "Versi baru (%1$@) tersedia di App Store. Ingin memperbarui sekarang?",
-    "update_check_failed_message": "Tidak dapat menjangkau App Store. Coba lagi nanti."
+    "update_check_failed_message": "Tidak dapat menjangkau App Store. Coba lagi nanti.",
+    "watch_in_class": "Sedang di kelas",
+    "watch_no_classes": "Tidak ada kelas",
+    "watch_not_signed_in": "Belum masuk",
+    "watch_not_synced": "Belum disinkronkan"
   },
   "backend": {
     "notification_reauth_required_body": "Koneksi ke Moodle telah kedaluwarsa. Buka TigerDuck dan masuk kembali untuk melanjutkan sinkronisasi.",

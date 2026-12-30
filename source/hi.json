@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "प्लेटफ़ॉर्म की सीमाओं के कारण, इसे बंद करने पर Live Activity और असाइनमेंट देय अनुस्मारक भी अक्षम हो जाते हैं।",
     "update_available_message": "App Store पर एक नया संस्करण (%1$@) उपलब्ध है। क्या आप अभी अपडेट करना चाहते हैं?",
-    "update_check_failed_message": "App Store तक पहुँचा नहीं जा सका। बाद में पुनः प्रयास करें।"
+    "update_check_failed_message": "App Store तक पहुँचा नहीं जा सका। बाद में पुनः प्रयास करें।",
+    "watch_in_class": "कक्षा में",
+    "watch_no_classes": "कोई कक्षा नहीं",
+    "watch_not_signed_in": "साइन इन नहीं किया",
+    "watch_not_synced": "सिंक नहीं हुआ"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle से कनेक्शन समाप्त हो गया है। सिंक फिर से शुरू करने के लिए TigerDuck खोलें और दोबारा साइन इन करें।",
