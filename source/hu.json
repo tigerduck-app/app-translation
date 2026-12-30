@@ -855,6 +855,7 @@
     "inbox_mark_as_read_action": "Megjelölés olvasottként",
     "inbox_mark_as_unread_action": "Megjelölés olvasatlanként",
     "inbox_no_unread_title": "Nincsenek olvasatlan értesítések",
+    "inbox_notifications_title": "Kurzusértesítések",
     "inbox_show_unread_only_action": "Csak olvasatlanok",
     "inbox_title": "Értesítések",
     "inbox_unread_label": "Olvasatlan",

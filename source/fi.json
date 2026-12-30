@@ -855,6 +855,7 @@
     "inbox_mark_as_read_action": "Merkitse luetuksi",
     "inbox_mark_as_unread_action": "Merkitse lukemattomaksi",
     "inbox_no_unread_title": "Ei lukemattomia ilmoituksia",
+    "inbox_notifications_title": "Kurssi-ilmoitukset",
     "inbox_show_unread_only_action": "Vain lukemattomat",
     "inbox_title": "Ilmoitukset",
     "inbox_unread_label": "Lukematon",

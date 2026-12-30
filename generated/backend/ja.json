@@ -854,6 +854,7 @@
   "inbox_mark_as_read_action": "既読にする",
   "inbox_mark_as_unread_action": "未読にする",
   "inbox_no_unread_title": "未読の通知はありません",
+  "inbox_notifications_title": "授業の通知",
   "inbox_show_unread_only_action": "未読のみ",
   "inbox_title": "通知",
   "inbox_unread_label": "未読",
