@@ -1590,7 +1590,7 @@
     "watch_just_now": "Rétt í þessu",
     "watch_last_synced_never": "Aldrei samstillt",
     "watch_last_synced_relative": "Síðast samstillt %1$s",
-    "watch_next": "NÆSTI",
+    "watch_next": "Næsti",
     "watch_next_label": "Næst: %1$s · %2$s",
     "watch_no_courses_synced": "Engin samstillt námskeið.",
     "watch_no_upcoming_classes": "Engar tímar á döfinni.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Vegna takmarkana á kerfinu slekkur þetta einnig á Live Activity og verkefnaáminningum.",
     "update_available_message": "Ný útgáfa (%1$@) er fáanleg í App Store. Viltu uppfæra núna?",
-    "update_check_failed_message": "Náðist ekki í App Store. Reyndu aftur síðar."
+    "update_check_failed_message": "Náðist ekki í App Store. Reyndu aftur síðar.",
+    "watch_in_class": "Í tíma",
+    "watch_no_classes": "Engir tímar",
+    "watch_not_signed_in": "Ekki innskráð/ur",
+    "watch_not_synced": "Ekki samstillt"
   },
   "backend": {
     "notification_reauth_required_body": "Tengingin við Moodle er útrunnin. Opnaðu TigerDuck og skráðu þig inn aftur til að halda samstillingu áfram.",

@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮಿತಿಗಳ ಕಾರಣ, ಇದನ್ನು ಆಫ್ ಮಾಡಿದರೆ Live Activity ಮತ್ತು ಕಾರ್ಯ ಗಡುವು ಜ್ಞಾಪನೆಗಳು ಸಹ ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತವೆ.",
     "update_available_message": "App Store ನಲ್ಲಿ ಹೊಸ ಆವೃತ್ತಿ (%1$@) ಲಭ್ಯವಿದೆ. ಈಗ ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ಬಯಸುವಿರಾ?",
-    "update_check_failed_message": "App Store ತಲುಪಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    "update_check_failed_message": "App Store ತಲುಪಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "watch_in_class": "ತರಗತಿಯಲ್ಲಿ",
+    "watch_no_classes": "ತರಗತಿಗಳಿಲ್ಲ",
+    "watch_not_signed_in": "ಸೈನ್ ಇನ್ ಆಗಿಲ್ಲ",
+    "watch_not_synced": "ಸಿಂಕ್ ಆಗಿಲ್ಲ"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle ಸಂಪರ್ಕದ ಅವಧಿ ಮುಗಿದಿದೆ. ಸಿಂಕ್ ಮುಂದುವರಿಯಲು TigerDuck ತೆರೆದು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.",

@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "પ્લેટફોર્મની મર્યાદાઓને કારણે, આને બંધ કરવાથી Live Activity અને અસાઇનમેન્ટ ડ્યૂ રિમાઇન્ડર પણ બંધ થઈ જશે.",
     "update_available_message": "App Store પર નવું વર્ઝન (%1$@) ઉપલબ્ધ છે. શું તમે હમણાં અપડેટ કરવા માંગો છો?",
-    "update_check_failed_message": "App Store સુધી પહોંચી શકાયું નહીં. પછી ફરી પ્રયાસ કરો."
+    "update_check_failed_message": "App Store સુધી પહોંચી શકાયું નહીં. પછી ફરી પ્રયાસ કરો.",
+    "watch_in_class": "ક્લાસ ચાલુ",
+    "watch_no_classes": "કોઈ ક્લાસ નથી",
+    "watch_not_signed_in": "સાઇન ઇન નહીં",
+    "watch_not_synced": "સિંક થયું નથી"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle સાથેનું જોડાણ સમાપ્ત થઈ ગયું છે. સિંક ફરી શરૂ કરવા માટે TigerDuck ખોલીને ફરી સાઇન ઇન કરો.",

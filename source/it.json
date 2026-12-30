@@ -1590,7 +1590,7 @@
     "watch_just_now": "Proprio ora",
     "watch_last_synced_never": "Mai sincronizzato",
     "watch_last_synced_relative": "Ultima sincronizzazione %1$s",
-    "watch_next": "SUCCESSIVO",
+    "watch_next": "Successivo",
     "watch_next_label": "Prossima: %1$s · %2$s",
     "watch_no_courses_synced": "Nessun corso sincronizzato.",
     "watch_no_upcoming_classes": "Nessuna lezione in arrivo.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "A causa dei limiti della piattaforma, disattivando questa opzione si disattivano anche Live Activity e i promemoria delle scadenze dei compiti.",
     "update_available_message": "È disponibile una nuova versione (%1$@) sull'App Store. Vuoi aggiornare adesso?",
-    "update_check_failed_message": "Impossibile contattare l'App Store. Riprova più tardi."
+    "update_check_failed_message": "Impossibile contattare l'App Store. Riprova più tardi.",
+    "watch_in_class": "In lezione",
+    "watch_no_classes": "Nessuna lezione",
+    "watch_not_signed_in": "Non hai effettuato l'accesso",
+    "watch_not_synced": "Non sincronizzato"
   },
   "backend": {
     "notification_reauth_required_body": "La connessione a Moodle è scaduta. Apri TigerDuck e accedi di nuovo per riprendere la sincronizzazione.",

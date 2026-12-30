@@ -1590,7 +1590,7 @@
     "watch_just_now": "przed chwilą",
     "watch_last_synced_never": "Nigdy nie zsynchronizowano",
     "watch_last_synced_relative": "Ostatnia synchronizacja %1$s",
-    "watch_next": "NASTĘPNY",
+    "watch_next": "Następny",
     "watch_next_label": "Następne: %1$s · %2$s",
     "watch_no_courses_synced": "Brak zsynchronizowanych kursów.",
     "watch_no_upcoming_classes": "Brak nadchodzących zajęć.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Ze względu na ograniczenia platformy, wyłączenie tej opcji wyłącza również Live Activity oraz przypomnienia o terminach zadań.",
     "update_available_message": "Nowa wersja (%1$@) jest dostępna w App Store. Czy chcesz zaktualizować teraz?",
-    "update_check_failed_message": "Nie można połączyć się z App Store. Spróbuj ponownie później."
+    "update_check_failed_message": "Nie można połączyć się z App Store. Spróbuj ponownie później.",
+    "watch_in_class": "W trakcie zajęć",
+    "watch_no_classes": "Brak zajęć",
+    "watch_not_signed_in": "Niezalogowany",
+    "watch_not_synced": "Nie zsynchronizowano"
   },
   "backend": {
     "notification_reauth_required_body": "Połączenie z Moodle wygasło. Otwórz TigerDuck i zaloguj się ponownie, aby wznowić synchronizację.",

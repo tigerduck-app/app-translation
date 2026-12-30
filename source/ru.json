@@ -1590,7 +1590,7 @@
     "watch_just_now": "Только что",
     "watch_last_synced_never": "Никогда не синхронизировалось",
     "watch_last_synced_relative": "Синхронизировано %1$s",
-    "watch_next": "СЛЕД.",
+    "watch_next": "Далее",
     "watch_next_label": "Далее: %1$s · %2$s",
     "watch_no_courses_synced": "Нет синхронизированных курсов.",
     "watch_no_upcoming_classes": "Нет предстоящих занятий.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Из-за ограничений платформы отключение этого параметра также отключает Live Activity и напоминания о сроках сдачи заданий.",
     "update_available_message": "В App Store доступна новая версия (%1$@). Хотите обновить сейчас?",
-    "update_check_failed_message": "Не удалось подключиться к App Store. Попробуйте позже."
+    "update_check_failed_message": "Не удалось подключиться к App Store. Попробуйте позже.",
+    "watch_in_class": "На занятии",
+    "watch_no_classes": "Занятий нет",
+    "watch_not_signed_in": "Вы не вошли в систему",
+    "watch_not_synced": "Не синхронизировано"
   },
   "backend": {
     "notification_reauth_required_body": "Срок действия подключения к Moodle истёк. Откройте TigerDuck и войдите снова, чтобы возобновить синхронизацию.",

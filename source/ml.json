@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "പ്ലാറ്റ്‌ഫോം പരിമിതികൾ കാരണം, ഇത് ഓഫാക്കിയാൽ Live Activity, അസൈൻമെന്റ് സമയ ഓർമ്മപ്പെടുത്തലുകൾ എന്നിവ കൂടി പ്രവർത്തനരഹിതമാകും.",
     "update_available_message": "App Store-ൽ പുതിയ പതിപ്പ് (%1$@) ലഭ്യമാണ്. ഇപ്പോൾ അപ്‌ഡേറ്റ് ചെയ്യണോ?",
-    "update_check_failed_message": "App Store-ലേക്ക് എത്തിച്ചേരാൻ കഴിഞ്ഞില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+    "update_check_failed_message": "App Store-ലേക്ക് എത്തിച്ചേരാൻ കഴിഞ്ഞില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.",
+    "watch_in_class": "ക്ലാസിൽ",
+    "watch_no_classes": "ക്ലാസ് ഇല്ല",
+    "watch_not_signed_in": "സൈൻ ഇൻ ചെയ്തിട്ടില്ല",
+    "watch_not_synced": "സിൻക് ചെയ്തിട്ടില്ല"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle-മായുള്ള കണക്ഷൻ കാലഹരണപ്പെട്ടു. സിങ്ക് തുടരാൻ TigerDuck തുറന്ന് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക.",

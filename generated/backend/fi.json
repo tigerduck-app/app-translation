@@ -1593,7 +1593,7 @@
   "watch_just_now": "Juuri nyt",
   "watch_last_synced_never": "Ei koskaan synkronoitu",
   "watch_last_synced_relative": "Viimeksi synkronoitu %1$s",
-  "watch_next": "SEURAAVA",
+  "watch_next": "Seuraava",
   "watch_next_label": "Seuraava: %1$s · %2$s",
   "watch_no_courses_synced": "Ei synkronoituja kursseja.",
   "watch_no_upcoming_classes": "Ei tulevia tunteja.",

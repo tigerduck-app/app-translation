@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "ప్లాట్‌ఫారమ్ పరిమితుల కారణంగా, దీన్ని ఆఫ్ చేస్తే Live Activity మరియు అసైన్‌మెంట్ గడువు రిమైండర్లు కూడా ఆఫ్ అవుతాయి.",
     "update_available_message": "App Store లో కొత్త వెర్షన్ (%1$@) అందుబాటులో ఉంది. ఇప్పుడు అప్‌డేట్ చేయాలా?",
-    "update_check_failed_message": "App Store చేరుకోలేకపోయాం. తర్వాత మళ్ళీ ప్రయత్నించండి."
+    "update_check_failed_message": "App Store చేరుకోలేకపోయాం. తర్వాత మళ్ళీ ప్రయత్నించండి.",
+    "watch_in_class": "తరగతిలో ఉన్నారు",
+    "watch_no_classes": "తరగతులు లేవు",
+    "watch_not_signed_in": "సైన్ ఇన్ కాలేదు",
+    "watch_not_synced": "సమకాలీకరించబడలేదు"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle కనెక్షన్ గడువు ముగిసింది. సింక్ మళ్లీ కొనసాగడానికి TigerDuck తెరిచి మళ్లీ సైన్ ఇన్ చేయండి.",

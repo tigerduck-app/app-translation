@@ -1590,7 +1590,7 @@
     "watch_just_now": "Pravkar",
     "watch_last_synced_never": "Nikoli sinhronizirano",
     "watch_last_synced_relative": "Zadnja sinhronizacija %1$s",
-    "watch_next": "NASLEDNJI",
+    "watch_next": "Naslednji",
     "watch_next_label": "Naslednje: %1$s · %2$s",
     "watch_no_courses_synced": "Ni sinhroniziranih predmetov.",
     "watch_no_upcoming_classes": "Ni prihajajočih predavanj.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Zaradi omejitev platforme izklop te možnosti onemogoči tudi Live Activity in opomnike za rok naloge.",
     "update_available_message": "V App Store je na voljo nova različica (%1$@). Ali jo želite posodobiti zdaj?",
-    "update_check_failed_message": "App Store ni bil dosegljiv. Poskusite znova pozneje."
+    "update_check_failed_message": "App Store ni bil dosegljiv. Poskusite znova pozneje.",
+    "watch_in_class": "Med poukom",
+    "watch_no_classes": "Ni ur",
+    "watch_not_signed_in": "Niste prijavljeni",
+    "watch_not_synced": "Ni sinhronizirano"
   },
   "backend": {
     "notification_reauth_required_body": "Povezava s storitvijo Moodle je potekla. Odprite TigerDuck in se znova prijavite, da se sinhronizacija nadaljuje.",

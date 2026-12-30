@@ -1590,7 +1590,7 @@
     "watch_just_now": "Zojuist",
     "watch_last_synced_never": "Nooit gesynchroniseerd",
     "watch_last_synced_relative": "Laatst gesynchroniseerd %1$s",
-    "watch_next": "VOLGENDE",
+    "watch_next": "Volgende",
     "watch_next_label": "Volgende: %1$s · %2$s",
     "watch_no_courses_synced": "Geen cursussen gesynchroniseerd.",
     "watch_no_upcoming_classes": "Geen aankomende lessen.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Vanwege platformbeperkingen schakelt het uitzetten hiervan ook Live Activity en herinneringen voor opdrachtdeadlines uit.",
     "update_available_message": "Een nieuwe versie (%1$@) is beschikbaar in de App Store. Wil je nu bijwerken?",
-    "update_check_failed_message": "Kon de App Store niet bereiken. Probeer het later opnieuw."
+    "update_check_failed_message": "Kon de App Store niet bereiken. Probeer het later opnieuw.",
+    "watch_in_class": "In de les",
+    "watch_no_classes": "Geen lessen",
+    "watch_not_signed_in": "Niet ingelogd",
+    "watch_not_synced": "Niet gesynchroniseerd"
   },
   "backend": {
     "notification_reauth_required_body": "De verbinding met Moodle is verlopen. Open TigerDuck en log opnieuw in om het synchroniseren te hervatten.",

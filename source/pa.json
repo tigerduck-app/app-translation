@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "ਪਲੇਟਫਾਰਮ ਦੀਆਂ ਸੀਮਾਵਾਂ ਕਾਰਨ, ਇਸਨੂੰ ਬੰਦ ਕਰਨ ਨਾਲ Live Activity ਅਤੇ ਅਸਾਈਨਮੈਂਟ ਦੀ ਮਿਆਦ ਦੇ ਰੀਮਾਈਂਡਰ ਵੀ ਬੰਦ ਹੋ ਜਾਣਗੇ।",
     "update_available_message": "App Store ਤੇ ਨਵਾਂ ਵਰਜ਼ਨ (%1$@) ਉਪਲਬਧ ਹੈ। ਕੀ ਤੁਸੀਂ ਹੁਣ ਅੱਪਡੇਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?",
-    "update_check_failed_message": "App Store ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋਈ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+    "update_check_failed_message": "App Store ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋਈ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "watch_in_class": "ਕਲਾਸ ਚੱਲ ਰਹੀ ਹੈ",
+    "watch_no_classes": "ਕੋਈ ਕਲਾਸ ਨਹੀਂ",
+    "watch_not_signed_in": "ਸਾਈਨ ਇਨ ਨਹੀਂ ਕੀਤਾ",
+    "watch_not_synced": "ਸਿੰਕ ਨਹੀਂ ਕੀਤਾ"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle ਨਾਲ ਕਨੈਕਸ਼ਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ। ਸਿੰਕ ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ TigerDuck ਖੋਲ੍ਹੋ ਅਤੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ।",

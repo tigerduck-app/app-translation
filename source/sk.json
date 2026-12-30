@@ -1590,7 +1590,7 @@
     "watch_just_now": "práve teraz",
     "watch_last_synced_never": "Nikdy nesynchronizované",
     "watch_last_synced_relative": "Naposledy synchronizované %1$s",
-    "watch_next": "ĎALŠÍ",
+    "watch_next": "Ďalší",
     "watch_next_label": "Ďalšie: %1$s · %2$s",
     "watch_no_courses_synced": "Žiadne synchronizované predmety.",
     "watch_no_upcoming_classes": "Žiadne nadchádzajúce hodiny.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Kvôli obmedzeniam platformy vypnutie tejto možnosti zároveň vypne aj Live Activity a pripomienky termínov úloh.",
     "update_available_message": "V App Store je dostupná nová verzia (%1$@). Chcete aktualizovať teraz?",
-    "update_check_failed_message": "Nepodarilo sa dosiahnuť App Store. Skúste to znova neskôr."
+    "update_check_failed_message": "Nepodarilo sa dosiahnuť App Store. Skúste to znova neskôr.",
+    "watch_in_class": "Na hodine",
+    "watch_no_classes": "Žiadne hodiny",
+    "watch_not_signed_in": "Nie ste prihlásení",
+    "watch_not_synced": "Nesynchronizované"
   },
   "backend": {
     "notification_reauth_required_body": "Platnosť pripojenia k Moodle vypršala. Otvorte TigerDuck a znova sa prihláste, aby sa synchronizácia obnovila.",

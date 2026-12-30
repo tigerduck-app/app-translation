@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "即時動態",
     "sync_courses_footer_platform_note": "由於平台限制，關閉同步時「即時動態」與「作業到期提醒」功能將不可用。",
     "update_available_message": "App Store 上已有新版本（%1$@），要現在更新嗎？",
-    "update_check_failed_message": "無法連線到 App Store，請稍後再試。"
+    "update_check_failed_message": "無法連線到 App Store，請稍後再試。",
+    "watch_in_class": "上課中",
+    "watch_no_classes": "沒有課",
+    "watch_not_signed_in": "未登入",
+    "watch_not_synced": "未同步"
   },
   "backend": {
     "notification_reauth_required_body": "與 Moodle 的連線已過期，開啟 TigerDuck 重新登入即可恢復同步。",

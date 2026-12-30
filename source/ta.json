@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "தளக் கட்டுப்பாடுகள் காரணமாக, இதை அணைப்பது Live Activity மற்றும் ஒப்படைப்பு காலக்கெடு நினைவூட்டல்களையும் முடக்கும்.",
     "update_available_message": "App Store-ல் புதிய பதிப்பு (%1$@) கிடைக்கிறது. இப்போதே புதுப்பிக்க விரும்புகிறீர்களா?",
-    "update_check_failed_message": "App Store-ஐ அணுக முடியவில்லை. பின்னர் மீண்டும் முயற்சிக்கவும்."
+    "update_check_failed_message": "App Store-ஐ அணுக முடியவில்லை. பின்னர் மீண்டும் முயற்சிக்கவும்.",
+    "watch_in_class": "வகுப்பு நடக்கிறது",
+    "watch_no_classes": "வகுப்புகள் இல்லை",
+    "watch_not_signed_in": "உள்நுழையவில்லை",
+    "watch_not_synced": "ஒத்திசைக்கப்படவில்லை"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle இணைப்பின் காலம் முடிந்துவிட்டது. ஒத்திசைவு தொடர TigerDuck திறந்து மீண்டும் உள்நுழையவும்.",

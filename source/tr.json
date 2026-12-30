@@ -1590,7 +1590,7 @@
     "watch_just_now": "Az önce",
     "watch_last_synced_never": "Hiç eşitlenmedi",
     "watch_last_synced_relative": "Son eşitleme %1$s",
-    "watch_next": "SONRAKI",
+    "watch_next": "Sonraki",
     "watch_next_label": "Sonraki: %1$s · %2$s",
     "watch_no_courses_synced": "Eşitlenmiş ders yok.",
     "watch_no_upcoming_classes": "Yaklaşan ders yok.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Platform sınırlamaları nedeniyle bunu kapatmak Live Activity özelliğini ve ödev teslim hatırlatıcılarını da devre dışı bırakır.",
     "update_available_message": "App Store'da yeni bir sürüm (%1$@) mevcut. Şimdi güncellemek ister misiniz?",
-    "update_check_failed_message": "App Store'a ulaşılamadı. Lütfen daha sonra tekrar deneyin."
+    "update_check_failed_message": "App Store'a ulaşılamadı. Lütfen daha sonra tekrar deneyin.",
+    "watch_in_class": "Derste",
+    "watch_no_classes": "Ders yok",
+    "watch_not_signed_in": "Giriş yapılmadı",
+    "watch_not_synced": "Eşitlenmedi"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle bağlantısının süresi doldu. Eşitlemenin devam etmesi için TigerDuck uygulamasını açıp yeniden giriş yapın.",

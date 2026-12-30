@@ -1590,7 +1590,7 @@
     "watch_just_now": "Ką tik",
     "watch_last_synced_never": "Nesusinchronizuota",
     "watch_last_synced_relative": "Paskutinį kartą sinchronizuota %1$s",
-    "watch_next": "TOLIAU",
+    "watch_next": "Toliau",
     "watch_next_label": "Kitas: %1$s · %2$s",
     "watch_no_courses_synced": "Nėra sinchronizuotų kursų.",
     "watch_no_upcoming_classes": "Artėjančių užsiėmimų nėra.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Dėl platformos apribojimų, tai išjungus taip pat išjungiami Live Activity ir užduočių terminų priminimai.",
     "update_available_message": "App Store pasiekiama nauja versija (%1$@). Ar norite atnaujinti dabar?",
-    "update_check_failed_message": "Nepavyko pasiekti App Store. Bandykite vėliau."
+    "update_check_failed_message": "Nepavyko pasiekti App Store. Bandykite vėliau.",
+    "watch_in_class": "Paskaita vyksta",
+    "watch_no_classes": "Paskaitų nėra",
+    "watch_not_signed_in": "Neprisijungta",
+    "watch_not_synced": "Nesinchronizuota"
   },
   "backend": {
     "notification_reauth_required_body": "Ryšio su Moodle galiojimas baigėsi. Atidarykite TigerDuck ir prisijunkite iš naujo, kad sinchronizavimas būtų atnaujintas.",

@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "প্ল্যাটফর্মের সীমাবদ্ধতার কারণে, এটি বন্ধ করলে Live Activity এবং অ্যাসাইনমেন্টের সময়সীমার স্মরণিকাও বন্ধ হয়ে যাবে।",
     "update_available_message": "App Store-এ একটি নতুন সংস্করণ (%1$@) পাওয়া গেছে। এখনই আপডেট করতে চান?",
-    "update_check_failed_message": "App Store-এ পৌঁছানো যায়নি। পরে আবার চেষ্টা করুন।"
+    "update_check_failed_message": "App Store-এ পৌঁছানো যায়নি। পরে আবার চেষ্টা করুন।",
+    "watch_in_class": "ক্লাসে আছেন",
+    "watch_no_classes": "কোনো ক্লাস নেই",
+    "watch_not_signed_in": "সাইন ইন করা নেই",
+    "watch_not_synced": "সিঙ্ক হয়নি"
   },
   "backend": {
     "notification_reauth_required_body": "Moodle-এর সংযোগের মেয়াদ শেষ হয়েছে। সিঙ্ক আবার চালু করতে TigerDuck খুলে আবার সাইন ইন করুন।",

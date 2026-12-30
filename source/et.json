@@ -1590,7 +1590,7 @@
     "watch_just_now": "Äsja",
     "watch_last_synced_never": "Pole kunagi sünkroonitud",
     "watch_last_synced_relative": "Viimati sünkroonitud %1$s",
-    "watch_next": "JÄRGMINE",
+    "watch_next": "Järgmine",
     "watch_next_label": "Järgmine: %1$s · %2$s",
     "watch_no_courses_synced": "Sünkroonitud kursusi pole.",
     "watch_no_upcoming_classes": "Eelseisvaid loenguid pole.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "Platvormi piirangute tõttu keelab selle väljalülitamine ka Live Activity ja ülesande tähtaja meeldetuletused.",
     "update_available_message": "App Store'is on saadaval uus versioon (%1$@). Kas soovid kohe uuendada?",
-    "update_check_failed_message": "App Store'i ei õnnestunud ühendust luua. Proovi hiljem uuesti."
+    "update_check_failed_message": "App Store'i ei õnnestunud ühendust luua. Proovi hiljem uuesti.",
+    "watch_in_class": "Tund käib",
+    "watch_no_classes": "Tunde pole",
+    "watch_not_signed_in": "Pole sisse logitud",
+    "watch_not_synced": "Sünkroonimata"
   },
   "backend": {
     "notification_reauth_required_body": "Ühendus teenusega Moodle on aegunud. Avage TigerDuck ja logige uuesti sisse, siis sünkroonimine jätkub.",

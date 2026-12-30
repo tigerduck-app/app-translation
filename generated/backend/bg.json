@@ -1593,7 +1593,7 @@
   "watch_just_now": "Току-що",
   "watch_last_synced_never": "Никога не е синхронизирано",
   "watch_last_synced_relative": "Последна синхронизация %1$s",
-  "watch_next": "СЛЕДВАЩ",
+  "watch_next": "Следващ",
   "watch_next_label": "Следващ: %1$s · %2$s",
   "watch_no_courses_synced": "Няма синхронизирани курсове.",
   "watch_no_upcoming_classes": "Няма предстоящи занятия.",

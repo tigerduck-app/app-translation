@@ -1590,7 +1590,7 @@
     "watch_just_now": "Akkurat nå",
     "watch_last_synced_never": "Aldri synkronisert",
     "watch_last_synced_relative": "Sist synkronisert %1$s",
-    "watch_next": "NESTE",
+    "watch_next": "Neste",
     "watch_next_label": "Neste: %1$s · %2$s",
     "watch_no_courses_synced": "Ingen synkroniserte kurs.",
     "watch_no_upcoming_classes": "Ingen kommende timer.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "På grunn av plattformbegrensninger deaktiverer det å slå av dette også Live Activity og påminnelser om oppgavefrist.",
     "update_available_message": "En ny versjon (%1$@) er tilgjengelig i App Store. Vil du oppdatere nå?",
-    "update_check_failed_message": "Kunne ikke nå App Store. Prøv igjen senere."
+    "update_check_failed_message": "Kunne ikke nå App Store. Prøv igjen senere.",
+    "watch_in_class": "I time",
+    "watch_no_classes": "Ingen timer",
+    "watch_not_signed_in": "Ikke innlogget",
+    "watch_not_synced": "Ikke synkronisert"
   },
   "backend": {
     "notification_reauth_required_body": "Tilkoblingen til Moodle er utløpt. Åpne TigerDuck og logg inn på nytt for å gjenoppta synkroniseringen.",

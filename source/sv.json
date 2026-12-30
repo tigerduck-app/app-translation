@@ -1590,7 +1590,7 @@
     "watch_just_now": "Just nu",
     "watch_last_synced_never": "Aldrig synkroniserat",
     "watch_last_synced_relative": "Senast synkad %1$s",
-    "watch_next": "NÄSTA",
+    "watch_next": "Nästa",
     "watch_next_label": "Nästa: %1$s · %2$s",
     "watch_no_courses_synced": "Inga synkade kurser.",
     "watch_no_upcoming_classes": "Inga kommande lektioner.",
@@ -1784,7 +1784,11 @@
     "sync_content_live_activity": "Live Activity",
     "sync_courses_footer_platform_note": "På grund av plattformsbegränsningar inaktiverar avstängning av detta även Live Activity och påminnelser om uppgifter.",
     "update_available_message": "En ny version (%1$@) finns tillgänglig i App Store. Vill du uppdatera nu?",
-    "update_check_failed_message": "Det gick inte att nå App Store. Försök igen senare."
+    "update_check_failed_message": "Det gick inte att nå App Store. Försök igen senare.",
+    "watch_in_class": "På lektion",
+    "watch_no_classes": "Inga lektioner",
+    "watch_not_signed_in": "Inte inloggad",
+    "watch_not_synced": "Inte synkroniserat"
   },
   "backend": {
     "notification_reauth_required_body": "Anslutningen till Moodle har upphört att gälla. Öppna TigerDuck och logga in igen för att återuppta synkroniseringen.",
