@@ -854,6 +854,7 @@
   "inbox_mark_as_read_action": "읽음으로 표시",
   "inbox_mark_as_unread_action": "읽지 않음으로 표시",
   "inbox_no_unread_title": "읽지 않은 알림 없음",
+  "inbox_notifications_title": "수업 알림",
   "inbox_show_unread_only_action": "읽지 않은 항목만",
   "inbox_title": "알림",
   "inbox_unread_label": "읽지 않음",

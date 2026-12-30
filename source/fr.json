@@ -855,6 +855,7 @@
     "inbox_mark_as_read_action": "Marquer comme lue",
     "inbox_mark_as_unread_action": "Marquer comme non lue",
     "inbox_no_unread_title": "Aucune notification non lue",
+    "inbox_notifications_title": "Notifications des cours",
     "inbox_show_unread_only_action": "Non lues uniquement",
     "inbox_title": "Notifications",
     "inbox_unread_label": "Non lue",

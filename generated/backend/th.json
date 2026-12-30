@@ -854,6 +854,7 @@
   "inbox_mark_as_read_action": "ทำเครื่องหมายว่าอ่านแล้ว",
   "inbox_mark_as_unread_action": "ทำเครื่องหมายว่ายังไม่ได้อ่าน",
   "inbox_no_unread_title": "ไม่มีการแจ้งเตือนที่ยังไม่ได้อ่าน",
+  "inbox_notifications_title": "การแจ้งเตือนรายวิชา",
   "inbox_show_unread_only_action": "เฉพาะที่ยังไม่อ่าน",
   "inbox_title": "การแจ้งเตือน",
   "inbox_unread_label": "ยังไม่อ่าน",
