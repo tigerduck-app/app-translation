@@ -807,7 +807,7 @@
   "file_viewer_line_numbers": "Номера на редове",
   "file_viewer_open_elsewhere": "Отваряне в друго приложение",
   "file_viewer_share": "Сподели или запази",
-  "file_viewer_show_whitespace": "Показване на интервалите",
+  "file_viewer_show_whitespace": "Показване на празните знаци",
   "file_viewer_text_truncated": "Показани са първите %1$s от този файл.",
   "file_viewer_wrap_lines": "Пренасяне на редове",
   "first_trigger_flip_to_library_keep": "Запази включено",

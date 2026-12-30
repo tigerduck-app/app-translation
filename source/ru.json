@@ -808,7 +808,7 @@
     "file_viewer_line_numbers": "Номера строк",
     "file_viewer_open_elsewhere": "Открыть в другом приложении",
     "file_viewer_share": "Поделиться или сохранить",
-    "file_viewer_show_whitespace": "Показывать пробелы",
+    "file_viewer_show_whitespace": "Показывать пробельные символы",
     "file_viewer_text_truncated": "Показаны первые %1$s этого файла.",
     "file_viewer_wrap_lines": "Перенос строк",
     "first_trigger_flip_to_library_keep": "Оставить включённым",

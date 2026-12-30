@@ -807,7 +807,7 @@
   "file_viewer_line_numbers": "Eilučių numeriai",
   "file_viewer_open_elsewhere": "Atidaryti kitoje programoje",
   "file_viewer_share": "Bendrinti arba išsaugoti",
-  "file_viewer_show_whitespace": "Rodyti tarpus",
+  "file_viewer_show_whitespace": "Rodyti tuščius simbolius",
   "file_viewer_text_truncated": "Rodomi pirmieji šio failo %1$s.",
   "file_viewer_wrap_lines": "Laužyti eilutes",
   "first_trigger_flip_to_library_keep": "Palikti įjungtą",

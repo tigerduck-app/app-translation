@@ -808,7 +808,7 @@
     "file_viewer_line_numbers": "Номери рядків",
     "file_viewer_open_elsewhere": "Відкрити в іншому застосунку",
     "file_viewer_share": "Поділитися або зберегти",
-    "file_viewer_show_whitespace": "Показувати пробіли",
+    "file_viewer_show_whitespace": "Показувати пробільні символи",
     "file_viewer_text_truncated": "Показано перші %1$s цього файлу.",
     "file_viewer_wrap_lines": "Перенесення рядків",
     "first_trigger_flip_to_library_keep": "Залишити увімкненим",
