@@ -647,6 +647,7 @@
   {
     "reason": "Details is the word in these languages",
     "keys": [
+      "shared.pen_pal_report_details",
       "shared.tls_pin_mismatch_show_details"
     ],
     "locales": ["de", "nl"]
