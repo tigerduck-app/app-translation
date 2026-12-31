@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d 节",
   "course_search_reset_filters": "重置",
   "course_search_select_free_periods": "选择所有空堂",
+  "demo_account_unavailable": "演示账号无法使用这项功能",
   "desktop_about_copyright": "© TigerDuck 贡献者。本应用未与台科大有任何关联。",
   "desktop_about_subtitle": "国立台湾科技大学──社群打造的校园应用",
   "desktop_about_version_value": "版本 %1$s",

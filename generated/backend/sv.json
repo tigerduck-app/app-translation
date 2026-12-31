@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d perioder",
   "course_search_reset_filters": "Återställ",
   "course_search_select_free_periods": "Välj lediga perioder",
+  "demo_account_unavailable": "Inte tillgängligt på demokontot",
   "desktop_about_copyright": "© TigerDuck-bidragsgivare. Inte ansluten till NTUST.",
   "desktop_about_subtitle": "National Taiwan University of Science and Technology — campusapp gjord av community.",
   "desktop_about_version_value": "Version %1$s",

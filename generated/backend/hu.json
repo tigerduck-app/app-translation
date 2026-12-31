@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d óra",
   "course_search_reset_filters": "Visszaállítás",
   "course_search_select_free_periods": "Szabad órák kijelölése",
+  "demo_account_unavailable": "A demófiókban nem érhető el",
   "desktop_about_copyright": "© TigerDuck közreműködők. Nem áll kapcsolatban az NTUST-tal.",
   "desktop_about_subtitle": "Nemzeti Tajvani Tudományos és Technológiai Egyetem — közösség által épített kísérőalkalmazás.",
   "desktop_about_version_value": "Verzió: %1$s",

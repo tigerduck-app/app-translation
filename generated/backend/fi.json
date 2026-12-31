@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d tuntia",
   "course_search_reset_filters": "Nollaa",
   "course_search_select_free_periods": "Valitse vapaat tunnit",
+  "demo_account_unavailable": "Ei käytettävissä esittelytilillä",
   "desktop_about_copyright": "© TigerDuckin tekijät. Ei liity NTUSTiin.",
   "desktop_about_subtitle": "National Taiwan University of Science and Technology — yhteisön rakentama kampussovellus.",
   "desktop_about_version_value": "Versio %1$s",
