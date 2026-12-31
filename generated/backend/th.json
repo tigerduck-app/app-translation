@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d คาบ",
   "course_search_reset_filters": "รีเซ็ต",
   "course_search_select_free_periods": "เลือกคาบว่าง",
+  "demo_account_unavailable": "บัญชีสาธิตใช้ฟีเจอร์นี้ไม่ได้",
   "desktop_about_copyright": "© ผู้ร่วมพัฒนา TigerDuck ไม่ได้สังกัด NTUST",
   "desktop_about_subtitle": "National Taiwan University of Science and Technology — แอปสำหรับวิทยาเขตที่สร้างโดยชุมชน",
   "desktop_about_version_value": "เวอร์ชัน %1$s",

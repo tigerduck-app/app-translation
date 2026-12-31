@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d périodes",
   "course_search_reset_filters": "Réinitialiser",
   "course_search_select_free_periods": "Sélectionner les périodes libres",
+  "demo_account_unavailable": "Non disponible avec le compte de démonstration",
   "desktop_about_copyright": "© Contributeurs TigerDuck. Non affilié à NTUST.",
   "desktop_about_subtitle": "National Taiwan University of Science and Technology — application communautaire pour le campus.",
   "desktop_about_version_value": "Version %1$s",

@@ -638,6 +638,7 @@
   "course_search_periods_count": "%1$d コマ",
   "course_search_reset_filters": "リセット",
   "course_search_select_free_periods": "空きコマを選択",
+  "demo_account_unavailable": "デモアカウントではこの機能を利用できません",
   "desktop_about_copyright": "© TigerDuck 貢献者。NTUST との関連はありません。",
   "desktop_about_subtitle": "国立台湾科技大学 — コミュニティが作るキャンパスアプリ。",
   "desktop_about_version_value": "バージョン %1$s",
