@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Iespējots",
   "push_server_status_section": "Statuss",
   "push_server_status_waiting_token": "Gaida, kad sistēma piešķirs token",
+  "refresh_too_often_message": "Pārāk ātri. Uzgaidiet mirkli.",
   "refreshing_message": "Ielādē",
   "school_mail_account_title": "Skolas pasts",
   "school_mail_add_attachment": "Pievienot failu",

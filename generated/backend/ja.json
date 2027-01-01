@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "有効",
   "push_server_status_section": "状態",
   "push_server_status_waiting_token": "システムの token 割り当てを待機中",
+  "refresh_too_often_message": "更新の回数が多すぎます。少しお待ちください。",
   "refreshing_message": "読み込み中",
   "school_mail_account_title": "学内メール",
   "school_mail_add_attachment": "ファイルを添付",

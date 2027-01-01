@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ",
   "push_server_status_section": "ಸ್ಥಿತಿ",
   "push_server_status_waiting_token": "ಸಿಸ್ಟಮ್ token ನಿಯೋಜಿಸಲು ಕಾಯುತ್ತಿದೆ",
+  "refresh_too_often_message": "ತುಂಬಾ ವೇಗವಾಗಿದೆ. ಸ್ವಲ್ಪ ಕಾಯಿರಿ.",
   "refreshing_message": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
   "school_mail_account_title": "ಶಾಲಾ ಇಮೇಲ್",
   "school_mail_add_attachment": "ಫೈಲ್ ಲಗತ್ತಿಸಿ",

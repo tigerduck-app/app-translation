@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "ప్రారంభించబడింది",
     "push_server_status_section": "స్థితి",
     "push_server_status_waiting_token": "సిస్టమ్ token కేటాయించడం కోసం వేచి ఉంది",
+    "refresh_too_often_message": "చాలా వేగంగా ఉంది. కొంచెం వేచి ఉండండి.",
     "refreshing_message": "లోడ్ అవుతోంది",
     "school_mail_account_title": "స్కూల్ ఇమెయిల్",
     "school_mail_add_attachment": "ఫైల్ జోడించు",

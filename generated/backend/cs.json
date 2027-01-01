@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Povoleno",
   "push_server_status_section": "Postavení",
   "push_server_status_waiting_token": "Čeká, až systém přidělí token",
+  "refresh_too_often_message": "Příliš rychle. Chvíli počkejte.",
   "refreshing_message": "Načítání",
   "school_mail_account_title": "Školní pošta",
   "school_mail_add_attachment": "Přidat přílohu",

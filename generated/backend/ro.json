@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Activat",
   "push_server_status_section": "Stare",
   "push_server_status_waiting_token": "Se așteaptă ca sistemul să aloce un token",
+  "refresh_too_often_message": "Prea repede. Așteaptă puțin.",
   "refreshing_message": "Se încarcă",
   "school_mail_account_title": "E-mail universitar",
   "school_mail_add_attachment": "Atașează un fișier",

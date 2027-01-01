@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Käytössä",
   "push_server_status_section": "Tila",
   "push_server_status_waiting_token": "Odottaa järjestelmän tokenin määrittämistä",
+  "refresh_too_often_message": "Liian nopeasti. Odota hetki.",
   "refreshing_message": "Ladataan",
   "school_mail_account_title": "Koulusähköposti",
   "school_mail_add_attachment": "Liitä tiedosto",

@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "ਸਮਰੱਥ",
     "push_server_status_section": "ਸਥਿਤੀ",
     "push_server_status_waiting_token": "ਸਿਸਟਮ ਵੱਲੋਂ token ਨਿਰਧਾਰਿਤ ਕਰਨ ਦੀ ਉਡੀਕ",
+    "refresh_too_often_message": "ਬਹੁਤ ਤੇਜ਼ ਹੋ ਰਿਹਾ ਹੈ। ਥੋੜ੍ਹਾ ਇੰਤਜ਼ਾਰ ਕਰੋ।",
     "refreshing_message": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ",
     "school_mail_account_title": "ਸਕੂਲ ਮੇਲ",
     "school_mail_add_attachment": "ਫ਼ਾਈਲ ਜੋੜੋ",

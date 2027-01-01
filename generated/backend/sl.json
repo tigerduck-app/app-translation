@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Omogočeno",
   "push_server_status_section": "Stanje",
   "push_server_status_waiting_token": "Čakanje, da sistem dodeli token",
+  "refresh_too_often_message": "Prehitro. Počakaj trenutek.",
   "refreshing_message": "Nalaganje",
   "school_mail_account_title": "Šolska pošta",
   "school_mail_add_attachment": "Priloži datoteko",

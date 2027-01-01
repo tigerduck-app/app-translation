@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "Habilitat",
     "push_server_status_section": "Estat",
     "push_server_status_waiting_token": "Esperant que el sistema assigni un token",
+    "refresh_too_often_message": "Massa ràpid. Espera un moment.",
     "refreshing_message": "S'està carregant",
     "school_mail_account_title": "Correu universitari",
     "school_mail_add_attachment": "Adjunta un fitxer",

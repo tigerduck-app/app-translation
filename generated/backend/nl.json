@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Ingeschakeld",
   "push_server_status_section": "Status",
   "push_server_status_waiting_token": "Wachten tot het systeem een token toewijst",
+  "refresh_too_often_message": "Te snel. Wacht even.",
   "refreshing_message": "Laden",
   "school_mail_account_title": "Schoolmail",
   "school_mail_add_attachment": "Bestand bijvoegen",

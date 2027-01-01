@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "활성화됨",
     "push_server_status_section": "상태",
     "push_server_status_waiting_token": "시스템이 token을 할당하기를 기다리는 중",
+    "refresh_too_often_message": "너무 빨라요. 잠시 기다려 주세요.",
     "refreshing_message": "로드 중",
     "school_mail_account_title": "학교 메일",
     "school_mail_add_attachment": "파일 첨부",

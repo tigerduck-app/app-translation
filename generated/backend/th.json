@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "เปิดใช้งาน",
   "push_server_status_section": "สถานะ",
   "push_server_status_waiting_token": "รอให้ระบบกำหนด token",
+  "refresh_too_often_message": "เร็วเกินไป โปรดรอสักครู่",
   "refreshing_message": "กำลังโหลด",
   "school_mail_account_title": "อีเมลมหาวิทยาลัย",
   "school_mail_add_attachment": "แนบไฟล์",

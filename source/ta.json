@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "இயக்கப்பட்டது",
     "push_server_status_section": "நிலை",
     "push_server_status_waiting_token": "கணினி token வழங்குவதற்காக காத்திருக்கிறது",
+    "refresh_too_often_message": "மிக வேகமாக உள்ளது. சற்று காத்திருக்கவும்.",
     "refreshing_message": "ஏற்றுகிறது",
     "school_mail_account_title": "பள்ளி மின்னஞ்சல்",
     "school_mail_add_attachment": "கோப்பை இணை",

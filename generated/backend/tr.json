@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Etkin",
   "push_server_status_section": "Durum",
   "push_server_status_waiting_token": "Sistemin token ataması bekleniyor",
+  "refresh_too_often_message": "Çok hızlı. Biraz bekleyin.",
   "refreshing_message": "Yükleniyor",
   "school_mail_account_title": "Okul postası",
   "school_mail_add_attachment": "Dosya ekle",

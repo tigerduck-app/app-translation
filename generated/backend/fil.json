@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Pinagana",
   "push_server_status_section": "Katayuan",
   "push_server_status_waiting_token": "Naghihintay na mag-assign ng token ang system",
+  "refresh_too_often_message": "Masyadong mabilis. Maghintay sandali.",
   "refreshing_message": "Naglo-load",
   "school_mail_account_title": "Mail ng paaralan",
   "school_mail_add_attachment": "Mag-attach ng file",
