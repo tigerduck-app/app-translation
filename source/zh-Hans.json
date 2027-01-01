@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "%1$s 结束",
     "calendar_semester_start": "%1$s 开始",
     "color_name_wallpaper": "壁纸颜色",
+    "file_viewer_decoder_download": "下载",
+    "file_viewer_decoder_needed": "手机需要额外的解码器（约 %1$s）才能播放此文件。",
     "haptic_preset_long": "长",
     "haptic_preset_medium": "中",
     "haptic_preset_short": "短",

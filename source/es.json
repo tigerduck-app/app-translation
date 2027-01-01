@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "Fin de %1$s",
     "calendar_semester_start": "Inicio de %1$s",
     "color_name_wallpaper": "Colores del fondo de pantalla",
+    "file_viewer_decoder_download": "Descargar",
+    "file_viewer_decoder_needed": "El teléfono no puede reproducir este archivo sin un decodificador adicional (unos %1$s).",
     "haptic_preset_long": "Largo",
     "haptic_preset_medium": "Medio",
     "haptic_preset_short": "Corto",

@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "Крај %1$s",
     "calendar_semester_start": "Почетак %1$s",
     "color_name_wallpaper": "Боје позадине",
+    "file_viewer_decoder_download": "Преузми",
+    "file_viewer_decoder_needed": "Телефон не може да пусти ову датотеку без додатног декодера (око %1$s).",
     "haptic_preset_long": "Дуго",
     "haptic_preset_medium": "Средње",
     "haptic_preset_short": "Кратко",

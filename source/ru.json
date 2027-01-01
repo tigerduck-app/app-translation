@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "Конец %1$s",
     "calendar_semester_start": "Начало %1$s",
     "color_name_wallpaper": "Цвета обоев",
+    "file_viewer_decoder_download": "Скачать",
+    "file_viewer_decoder_needed": "Телефон не может воспроизвести этот файл без дополнительного декодера (около %1$s).",
     "haptic_preset_long": "Долгая",
     "haptic_preset_medium": "Средняя",
     "haptic_preset_short": "Короткая",

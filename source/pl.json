@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "Koniec %1$s",
     "calendar_semester_start": "Początek %1$s",
     "color_name_wallpaper": "Kolory tapety",
+    "file_viewer_decoder_download": "Pobierz",
+    "file_viewer_decoder_needed": "Telefon nie odtworzy tego pliku bez dodatkowego dekodera (około %1$s).",
     "haptic_preset_long": "Długi",
     "haptic_preset_medium": "Średni",
     "haptic_preset_short": "Krótki",

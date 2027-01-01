@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "Konec %1$s",
     "calendar_semester_start": "Začetek %1$s",
     "color_name_wallpaper": "Barve ozadja",
+    "file_viewer_decoder_download": "Prenesi",
+    "file_viewer_decoder_needed": "Telefon te datoteke ne more predvajati brez dodatnega dekodirnika (približno %1$s).",
     "haptic_preset_long": "Dolgo",
     "haptic_preset_medium": "Srednje",
     "haptic_preset_short": "Kratko",

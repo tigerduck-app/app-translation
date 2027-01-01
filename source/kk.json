@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "%1$s соңы",
     "calendar_semester_start": "%1$s басы",
     "color_name_wallpaper": "Тұсқағаз түстері",
+    "file_viewer_decoder_download": "Жүктеп алу",
+    "file_viewer_decoder_needed": "Телефон бұл файлды қосымша декодерсіз (шамамен %1$s) ойната алмайды.",
     "haptic_preset_long": "Ұзын",
     "haptic_preset_medium": "Орташа",
     "haptic_preset_short": "Қысқа",

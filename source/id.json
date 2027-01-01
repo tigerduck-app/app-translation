@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "Akhir %1$s",
     "calendar_semester_start": "Awal %1$s",
     "color_name_wallpaper": "Warna wallpaper",
+    "file_viewer_decoder_download": "Download",
+    "file_viewer_decoder_needed": "Ponselmu tidak dapat memutar file ini tanpa dekoder tambahan (sekitar %1$s).",
     "haptic_preset_long": "Panjang",
     "haptic_preset_medium": "Sedang",
     "haptic_preset_short": "Pendek",

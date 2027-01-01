@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "%1$s की समाप्ति",
     "calendar_semester_start": "%1$s की शुरुआत",
     "color_name_wallpaper": "वॉलपेपर के रंग",
+    "file_viewer_decoder_download": "डाउनलोड करें",
+    "file_viewer_decoder_needed": "अतिरिक्त डिकोडर (करीब %1$s) के बिना आपका फ़ोन यह फ़ाइल नहीं चला सकता.",
     "haptic_preset_long": "लंबा",
     "haptic_preset_medium": "मध्यम",
     "haptic_preset_short": "छोटा",

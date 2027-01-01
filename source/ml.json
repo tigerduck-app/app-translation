@@ -1741,6 +1741,8 @@
     "calendar_semester_end": "%1$s അവസാനം",
     "calendar_semester_start": "%1$s ആരംഭം",
     "color_name_wallpaper": "വാൾപേപ്പർ നിറങ്ങൾ",
+    "file_viewer_decoder_download": "ഡൗൺലോഡ് ചെയ്യുക",
+    "file_viewer_decoder_needed": "ഒരു അധിക ഡീകോഡർ (ഏകദേശം %1$s) ഇല്ലാതെ നിങ്ങളുടെ ഫോണിന് ഈ ഫയൽ പ്ലേ ചെയ്യാനാകില്ല.",
     "haptic_preset_long": "നീണ്ട",
     "haptic_preset_medium": "ഇടത്തരം",
     "haptic_preset_short": "ഹ്രസ്വ",
