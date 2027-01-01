@@ -233,6 +233,10 @@ _RELATED_LOCALE_PAIRS: frozenset[frozenset[str]] = frozenset(
         # Slavic
         ("cs", "sk"), ("hr", "sl"), ("sk", "sl"), ("hr", "sr"), ("bg", "ru"), ("bg", "sr"),
         ("bg", "uk"), ("ru", "uk"), ("ru", "sr"), ("kk", "ru"),
+        # West and South Slavic -- shared words such as Krava, Kreda, Linoryt
+        ("cs", "hr"), ("cs", "pl"), ("hr", "sk"),
+        # Bulgarian / Kazakh -- loanwords both took from Russian, such as Витраж, Неон, Акула
+        ("bg", "kk"),
         # Serbian / Ukrainian -- Cyrillic Slavic words such as Назад, Готово, Курс
         ("sr", "uk"),
         # Czech / Slovene -- Slavic words such as Čas, Barva, Konec, Komu

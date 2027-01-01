@@ -18,6 +18,14 @@
     "except": ["ja", "ko", "yue-HK", "zh-Hans", "zh-Hant"]
   },
   {
+    "reason": "The letters an app icon shows are its name",
+    "keys": [
+      "shared.app_icon_name_letter_lower",
+      "shared.app_icon_name_letter_td"
+    ],
+    "locales": "*"
+  },
+  {
     "reason": "Proper nouns every locale keeps: Moodle, NTUST, and the Android and Apple platforms",
     "keys": [
       "shared.calendar_source_moodle",
@@ -722,5 +730,95 @@
       "shared.action_scan"
     ],
     "locales": ["da"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_tiger_duck_sakura"
+    ],
+    "locales": ["ca", "cs", "da", "de", "es", "et", "fi", "fil", "fr", "hr", "id", "is", "it", "lt", "lv", "ms", "nl", "no", "pl", "pt-BR", "pt-PT", "ro", "sk", "sl", "sv", "tr"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_panda"
+    ],
+    "locales": ["ca", "cs", "da", "de", "es", "et", "fi", "fil", "fr", "hr", "hu", "id", "is", "it", "lt", "lv", "ms", "nl", "no", "pl", "pt-BR", "pt-PT", "ro", "sk", "sl", "sv", "tr"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_neon"
+    ],
+    "locales": ["cs", "da", "de", "fi", "fil", "hr", "hu", "id", "is", "it", "ms", "nl", "no", "pl", "pt-BR", "ro", "sl", "sv", "tr"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_geo_bauhaus"
+    ],
+    "locales": ["ca", "cs", "da", "de", "es", "et", "fi", "fil", "fr", "hr", "hu", "id", "is", "it", "ms", "nl", "no", "pl", "pt-BR", "pt-PT", "ro", "sk", "sl", "sv", "tr", "vi"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_pixel"
+    ],
+    "locales": ["da", "de", "fil", "hu", "it", "nl", "pt-BR", "sv"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_astronaut"
+    ],
+    "locales": ["cs", "da", "de", "et", "fil", "hr", "id", "nl", "no", "ro", "sk", "sv"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_low_poly"
+    ],
+    "locales": ["fil", "nl"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_handheld"
+    ],
+    "locales": ["de", "fil", "nl"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_tiger_duck_mint"
+    ],
+    "locales": ["fil", "id"]
+  },
+  {
+    "reason": "These app icon names are the words in Filipino, which borrows them from English",
+    "keys": [
+      "shared.app_icon_name_blueprint",
+      "shared.app_icon_name_linocut",
+      "shared.app_icon_name_penguin_emperor",
+      "shared.app_icon_name_penguin_gentoo",
+      "shared.app_icon_name_penguin_rockhopper",
+      "shared.app_icon_name_stained_glass",
+      "shared.app_icon_name_watercolor"
+    ],
+    "locales": ["fil"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_mosaic"
+    ],
+    "locales": ["ca", "fil"]
+  },
+  {
+    "reason": "These app icon names are the words in these languages",
+    "keys": [
+      "shared.app_icon_name_tiger_duck_flat"
+    ],
+    "locales": ["no"]
   }
 ]
