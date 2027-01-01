@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "সক্রিয়",
     "push_server_status_section": "স্ট্যাটাস",
     "push_server_status_waiting_token": "সিস্টেমের token বরাদ্দের জন্য অপেক্ষা করছে",
+    "refresh_too_often_message": "খুব দ্রুত হয়ে যাচ্ছে। একটু অপেক্ষা করুন।",
     "refreshing_message": "লোড হচ্ছে",
     "school_mail_account_title": "স্কুল মেইল",
     "school_mail_add_attachment": "ফাইল যুক্ত করুন",

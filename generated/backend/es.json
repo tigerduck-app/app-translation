@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Activado",
   "push_server_status_section": "Estado",
   "push_server_status_waiting_token": "Esperando que el sistema asigne un token",
+  "refresh_too_often_message": "Demasiado rápido. Espera un momento.",
   "refreshing_message": "Cargando",
   "school_mail_account_title": "Correo universitario",
   "school_mail_add_attachment": "Adjuntar archivo",

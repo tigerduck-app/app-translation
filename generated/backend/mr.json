@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "सक्षम",
   "push_server_status_section": "स्थिती",
   "push_server_status_waiting_token": "सिस्टमने token नियुक्त करण्याची प्रतीक्षा",
+  "refresh_too_often_message": "खूप वेगाने होत आहे. थोडी प्रतीक्षा करा.",
   "refreshing_message": "लोड होत आहे",
   "school_mail_account_title": "शाळा मेल",
   "school_mail_add_attachment": "फाइल अटॅच करा",

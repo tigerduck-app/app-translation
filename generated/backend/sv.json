@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Aktiverad",
   "push_server_status_section": "Status",
   "push_server_status_waiting_token": "Väntar på att systemet ska tilldela en token",
+  "refresh_too_often_message": "För snabbt. Vänta en stund.",
   "refreshing_message": "Läser in",
   "school_mail_account_title": "Skolmejl",
   "school_mail_add_attachment": "Bifoga fil",

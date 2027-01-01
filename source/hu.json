@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "Bekapcsolva",
     "push_server_status_section": "Állapot",
     "push_server_status_waiting_token": "Várakozás a rendszer token-hozzárendelésére",
+    "refresh_too_often_message": "Túl gyors. Várj egy pillanatot.",
     "refreshing_message": "Betöltés",
     "school_mail_account_title": "Iskolai posta",
     "school_mail_add_attachment": "Fájl csatolása",

@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Ermöglicht",
   "push_server_status_section": "Status",
   "push_server_status_waiting_token": "Warte auf Token-Zuweisung durch das System",
+  "refresh_too_often_message": "Zu schnell. Bitte kurz warten.",
   "refreshing_message": "Wird geladen",
   "school_mail_account_title": "Uni-Mail",
   "school_mail_add_attachment": "Datei anhängen",

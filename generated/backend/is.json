@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Virkt",
   "push_server_status_section": "Staða",
   "push_server_status_waiting_token": "Bíður eftir að kerfið úthluti token",
+  "refresh_too_often_message": "Of hratt. Bíddu augnablik.",
   "refreshing_message": "Hleður",
   "school_mail_account_title": "Skólapóstur",
   "school_mail_add_attachment": "Hengja skjal við",

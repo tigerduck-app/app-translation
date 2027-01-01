@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "Қосылған",
     "push_server_status_section": "Мәртебе",
     "push_server_status_waiting_token": "Жүйенің token тағайындауын күтуде",
+    "refresh_too_often_message": "Тым жылдам. Сәл күте тұрыңыз.",
     "refreshing_message": "Жүктелуде",
     "school_mail_account_title": "Мектеп поштасы",
     "school_mail_add_attachment": "Файл тіркеу",

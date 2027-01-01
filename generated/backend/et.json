@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Lubatud",
   "push_server_status_section": "Olek",
   "push_server_status_waiting_token": "Ootab, kuni süsteem määrab tokeni",
+  "refresh_too_often_message": "Liiga kiiresti. Oota hetk.",
   "refreshing_message": "Laadimine",
   "school_mail_account_title": "Kooli e-post",
   "school_mail_add_attachment": "Lisa manus",

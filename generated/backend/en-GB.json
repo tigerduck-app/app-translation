@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Enabled",
   "push_server_status_section": "Status",
   "push_server_status_waiting_token": "Waiting for System to assign a token",
+  "refresh_too_often_message": "Too many refreshes. Please wait a moment.",
   "refreshing_message": "Loading",
   "school_mail_account_title": "School Mail",
   "school_mail_add_attachment": "Attach file",

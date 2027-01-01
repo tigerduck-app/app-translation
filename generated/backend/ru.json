@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Включено",
   "push_server_status_section": "Статус",
   "push_server_status_waiting_token": "Ожидание назначения token системой",
+  "refresh_too_often_message": "Слишком часто. Подождите немного.",
   "refreshing_message": "Загрузка",
   "school_mail_account_title": "Университетская почта",
   "school_mail_add_attachment": "Прикрепить файл",

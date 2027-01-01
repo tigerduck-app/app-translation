@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Diaktifkan",
   "push_server_status_section": "Status",
   "push_server_status_waiting_token": "Menunggu Sistem menetapkan token",
+  "refresh_too_often_message": "Terlalu laju. Sila tunggu sebentar.",
   "refreshing_message": "Memuatkan",
   "school_mail_account_title": "E-mel sekolah",
   "school_mail_add_attachment": "Lampirkan fail",

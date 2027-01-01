@@ -1101,6 +1101,7 @@
     "push_server_status_enabled": "已启用",
     "push_server_status_section": "状态",
     "push_server_status_waiting_token": "等待系统分配 token",
+    "refresh_too_often_message": "速度太快了，请稍等一下",
     "refreshing_message": "正在加载",
     "school_mail_account_title": "邮箱",
     "school_mail_add_attachment": "添加附件",

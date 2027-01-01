@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Ενεργοποιημένο",
   "push_server_status_section": "Κατάσταση",
   "push_server_status_waiting_token": "Αναμονή για ανάθεση token από το σύστημα",
+  "refresh_too_often_message": "Πολύ γρήγορα. Περίμενε λίγο.",
   "refreshing_message": "Φόρτωση",
   "school_mail_account_title": "Πανεπιστημιακό email",
   "school_mail_add_attachment": "Επισύναψη αρχείου",

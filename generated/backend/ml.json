@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "പ്രവർത്തനക്ഷമം",
   "push_server_status_section": "നില",
   "push_server_status_waiting_token": "സിസ്റ്റം token നൽകുന്നതിനായി കാത്തിരിക്കുന്നു",
+  "refresh_too_often_message": "വളരെ വേഗത്തിലാണ്. അൽപ്പം കാത്തിരിക്കുക.",
   "refreshing_message": "ലോഡ് ചെയ്യുന്നു",
   "school_mail_account_title": "സ്കൂൾ ഇമെയിൽ",
   "school_mail_add_attachment": "ഫയൽ അറ്റാച്ച് ചെയ്യുക",

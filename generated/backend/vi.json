@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "Đã bật",
   "push_server_status_section": "Trạng thái",
   "push_server_status_waiting_token": "Đang chờ hệ thống gán token",
+  "refresh_too_often_message": "Nhanh quá. Vui lòng đợi một chút.",
   "refreshing_message": "Đang tải",
   "school_mail_account_title": "Email trường",
   "school_mail_add_attachment": "Đính kèm tệp",

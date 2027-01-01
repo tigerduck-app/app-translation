@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "已啟用",
   "push_server_status_section": "狀態",
   "push_server_status_waiting_token": "等系統指派 token",
+  "refresh_too_often_message": "速度太快了，請稍等一下",
   "refreshing_message": "正在載入",
   "school_mail_account_title": "信箱",
   "school_mail_add_attachment": "加入附件",

@@ -1104,6 +1104,7 @@
   "push_server_status_enabled": "સક્રિય",
   "push_server_status_section": "સ્ટેટ્સ",
   "push_server_status_waiting_token": "સિસ્ટમ token સોંપવાની રાહ જોઈ રહ્યા છીએ",
+  "refresh_too_often_message": "ખૂબ ઝડપથી થઈ રહ્યું છે. થોડી રાહ જુઓ.",
   "refreshing_message": "લોડ થઈ રહ્યું છે",
   "school_mail_account_title": "શાળા મેઇલ",
   "school_mail_add_attachment": "ફાઇલ જોડો",
