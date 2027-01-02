@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Farby tapety",
     "file_viewer_decoder_download": "Stiahnuť",
     "file_viewer_decoder_needed": "Telefón tento súbor neprehrá bez ďalšieho dekodéra (približne %1$s).",
+    "file_viewer_decoder_partly": "Časti tohto súboru vyžadujú ďalší dekodér (približne %1$s).",
     "haptic_preset_long": "Dlhý",
     "haptic_preset_medium": "Stredný",
     "haptic_preset_short": "Krátky",

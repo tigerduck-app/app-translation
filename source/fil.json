@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Mga kulay ng wallpaper",
     "file_viewer_decoder_download": "I-download",
     "file_viewer_decoder_needed": "Hindi mape-play ng phone mo ang file na ito nang walang dagdag na decoder (mga %1$s).",
+    "file_viewer_decoder_partly": "May mga bahagi ng file na ito na nangangailangan ng dagdag na decoder (mga %1$s).",
     "haptic_preset_long": "Mahaba",
     "haptic_preset_medium": "Katamtaman",
     "haptic_preset_short": "Maikli",

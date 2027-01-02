@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "สีวอลเปเปอร์",
     "file_viewer_decoder_download": "ดาวน์โหลด",
     "file_viewer_decoder_needed": "โทรศัพท์ของคุณเล่นไฟล์นี้ไม่ได้หากไม่มีตัวถอดรหัสเพิ่มเติม (ประมาณ %1$s)",
+    "file_viewer_decoder_partly": "บางส่วนของไฟล์นี้ต้องใช้ตัวถอดรหัสเพิ่มเติม (ประมาณ %1$s)",
     "haptic_preset_long": "ยาว",
     "haptic_preset_medium": "ปานกลาง",
     "haptic_preset_short": "สั้น",

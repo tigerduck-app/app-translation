@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Colori dello sfondo",
     "file_viewer_decoder_download": "Scarica",
     "file_viewer_decoder_needed": "Il telefono non può riprodurre questo file senza un decodificatore aggiuntivo (circa %1$s).",
+    "file_viewer_decoder_partly": "Alcune parti di questo file richiedono un decodificatore aggiuntivo (circa %1$s).",
     "haptic_preset_long": "Lungo",
     "haptic_preset_medium": "Medio",
     "haptic_preset_short": "Corto",

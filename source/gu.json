@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "વૉલપેપરના રંગો",
     "file_viewer_decoder_download": "ડાઉનલોડ કરો",
     "file_viewer_decoder_needed": "વધારાના ડીકોડર (આશરે %1$s) વિના તમારો ફોન આ ફાઇલ ચલાવી શકતો નથી.",
+    "file_viewer_decoder_partly": "આ ફાઇલના અમુક ભાગો માટે વધારાના ડીકોડર (આશરે %1$s)ની જરૂર છે.",
     "haptic_preset_long": "લાંબો",
     "haptic_preset_medium": "મધ્યમ",
     "haptic_preset_short": "ટૂંકો",

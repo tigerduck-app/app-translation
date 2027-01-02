@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Цветове на тапета",
     "file_viewer_decoder_download": "Изтегляне",
     "file_viewer_decoder_needed": "Телефонът не може да възпроизведе този файл без допълнителен декодер (около %1$s).",
+    "file_viewer_decoder_partly": "За части от този файл е нужен допълнителен декодер (около %1$s).",
     "haptic_preset_long": "Дълъг",
     "haptic_preset_medium": "Среден",
     "haptic_preset_short": "Кратък",

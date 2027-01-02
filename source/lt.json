@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Ekrano fono spalvos",
     "file_viewer_decoder_download": "Atsisiųsti",
     "file_viewer_decoder_needed": "Telefonas negali paleisti šio failo be papildomo dekoderio (apie %1$s).",
+    "file_viewer_decoder_partly": "Kai kurioms šio failo dalims reikia papildomo dekoderio (apie %1$s).",
     "haptic_preset_long": "Ilgas",
     "haptic_preset_medium": "Vidutinis",
     "haptic_preset_short": "Trumpas",

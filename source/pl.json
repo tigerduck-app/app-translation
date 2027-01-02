@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Kolory tapety",
     "file_viewer_decoder_download": "Pobierz",
     "file_viewer_decoder_needed": "Telefon nie odtworzy tego pliku bez dodatkowego dekodera (około %1$s).",
+    "file_viewer_decoder_partly": "Części tego pliku wymagają dodatkowego dekodera (około %1$s).",
     "haptic_preset_long": "Długi",
     "haptic_preset_medium": "Średni",
     "haptic_preset_short": "Krótki",

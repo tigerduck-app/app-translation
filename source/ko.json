@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "배경화면 색상",
     "file_viewer_decoder_download": "다운로드",
     "file_viewer_decoder_needed": "휴대폰에서 이 파일을 재생하려면 추가 디코더(약 %1$s)가 필요합니다.",
+    "file_viewer_decoder_partly": "이 파일의 일부를 재생하려면 추가 디코더(약 %1$s)가 필요합니다.",
     "haptic_preset_long": "길게",
     "haptic_preset_medium": "보통",
     "haptic_preset_short": "짧게",

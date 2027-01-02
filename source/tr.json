@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Duvar kağıdı renkleri",
     "file_viewer_decoder_download": "İndir",
     "file_viewer_decoder_needed": "Telefonunuz ek bir kod çözücü (yaklaşık %1$s) olmadan bu dosyayı oynatamaz.",
+    "file_viewer_decoder_partly": "Bu dosyanın bazı bölümleri için ek bir kod çözücü (yaklaşık %1$s) gerekiyor.",
     "haptic_preset_long": "Uzun",
     "haptic_preset_medium": "Orta",
     "haptic_preset_short": "Kısa",

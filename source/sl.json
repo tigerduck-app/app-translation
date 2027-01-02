@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Barve ozadja",
     "file_viewer_decoder_download": "Prenesi",
     "file_viewer_decoder_needed": "Telefon te datoteke ne more predvajati brez dodatnega dekodirnika (približno %1$s).",
+    "file_viewer_decoder_partly": "Deli te datoteke potrebujejo dodaten dekodirnik (približno %1$s).",
     "haptic_preset_long": "Dolgo",
     "haptic_preset_medium": "Srednje",
     "haptic_preset_short": "Kratko",

@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "वॉलपेपरचे रंग",
     "file_viewer_decoder_download": "डाउनलोड करा",
     "file_viewer_decoder_needed": "अतिरिक्त डीकोडरशिवाय (सुमारे %1$s) तुमचा फोन ही फाइल प्ले करू शकत नाही.",
+    "file_viewer_decoder_partly": "या फाइलच्या काही भागांसाठी अतिरिक्त डीकोडर (सुमारे %1$s) आवश्यक आहे.",
     "haptic_preset_long": "लांब",
     "haptic_preset_medium": "मध्यम",
     "haptic_preset_short": "लहान",

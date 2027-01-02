@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Couleurs du fond d'écran",
     "file_viewer_decoder_download": "Télécharger",
     "file_viewer_decoder_needed": "Votre téléphone ne peut pas lire ce fichier sans un décodeur supplémentaire (environ %1$s).",
+    "file_viewer_decoder_partly": "Certaines parties de ce fichier nécessitent un décodeur supplémentaire (environ %1$s).",
     "haptic_preset_long": "Long",
     "haptic_preset_medium": "Moyen",
     "haptic_preset_short": "Court",

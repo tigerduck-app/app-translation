@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "వాల్‌పేపర్ రంగులు",
     "file_viewer_decoder_download": "డౌన్‌లోడ్ చేయండి",
     "file_viewer_decoder_needed": "అదనపు డీకోడర్ (సుమారు %1$s) లేకుండా మీ ఫోన్ ఈ ఫైల్‌ను ప్లే చేయలేదు.",
+    "file_viewer_decoder_partly": "ఈ ఫైల్‌లోని కొన్ని భాగాలకు అదనపు డీకోడర్ (సుమారు %1$s) అవసరం.",
     "haptic_preset_long": "దీర్ఘ",
     "haptic_preset_medium": "మధ్యమ",
     "haptic_preset_short": "చిన్న",

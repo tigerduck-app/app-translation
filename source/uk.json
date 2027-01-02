@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Кольори шпалер",
     "file_viewer_decoder_download": "Завантажити",
     "file_viewer_decoder_needed": "Телефон не може відтворити цей файл без додаткового декодера (близько %1$s).",
+    "file_viewer_decoder_partly": "Для деяких частин цього файлу потрібен додатковий декодер (близько %1$s).",
     "haptic_preset_long": "Довга",
     "haptic_preset_medium": "Середня",
     "haptic_preset_short": "Коротка",

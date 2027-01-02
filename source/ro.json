@@ -1746,6 +1746,7 @@
     "color_name_wallpaper": "Culorile imaginii de fundal",
     "file_viewer_decoder_download": "Descarcă",
     "file_viewer_decoder_needed": "Telefonul nu poate reda acest fișier fără un decodor suplimentar (aproximativ %1$s).",
+    "file_viewer_decoder_partly": "Unele părți ale acestui fișier necesită un decodor suplimentar (aproximativ %1$s).",
     "haptic_preset_long": "Lung",
     "haptic_preset_medium": "Mediu",
     "haptic_preset_short": "Scurt",
