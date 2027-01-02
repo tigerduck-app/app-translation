@@ -123,6 +123,13 @@
     "locales": ["bg", "cs", "da", "de", "el", "et", "fi", "fil", "fr", "hu", "id", "it", "ja", "kk", "ms", "nl", "no", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk", "sv", "uk", "vi"]
   },
   {
+    "reason": "Download is the word in these languages",
+    "keys": [
+      "android.file_viewer_decoder_download"
+    ],
+    "locales": ["da", "id"]
+  },
+  {
     "reason": "Browser is the word in these languages",
     "keys": [
       "shared.browser_open_external_short",
